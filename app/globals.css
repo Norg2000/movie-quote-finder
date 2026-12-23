@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+/* Light theme tokens. Dark mode overrides them below. */
+:root {
+  --background: #f6f1e8;
+  --foreground: #1c1917;
+  --muted: #6b6258;
+  --card: #fffdf8;
+  --border: #e4d9c8;
+  --accent: #9a3412;
+  --accent-foreground: #fff7ed;
+  --ring: #c2410c;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-card: var(--card);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-ring: var(--ring);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #141210;
+    --foreground: #f5efe6;
+    --muted: #b3a89a;
+    --card: #1d1a17;
+    --border: #3a332c;
+    --accent: #fb923c;
+    --accent-foreground: #1c1917;
+    --ring: #fdba74;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Visible keyboard focus for links, buttons, and inputs. */
+:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
