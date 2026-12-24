@@ -45,7 +45,7 @@ async function SearchResults({ searchParams }: SearchPageProps) {
       <SearchForm defaultValue={query} />
 
       {!query ? (
-        <p className="text-muted">Type a quote, movie, character, or actor.</p>
+        <p className="text-muted">Type a quote, movie, character, actor, genre, or decade.</p>
       ) : results.length === 0 ? (
         <p className="surface p-5 text-muted">
           No quotes matched “{query}”. Try a shorter phrase or a movie title.

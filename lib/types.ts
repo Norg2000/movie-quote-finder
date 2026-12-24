@@ -17,6 +17,8 @@ export type Quote = {
   quoteText: string;
   movieTitle: string;
   year: number;
+  genre: string;
+  decade: string;
   character: string;
   actor: string;
   toneTags: string[];

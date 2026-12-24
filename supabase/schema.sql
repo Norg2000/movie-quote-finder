@@ -15,6 +15,8 @@ create table if not exists public.quotes (
   quote_text text not null,
   movie_title text not null,
   year integer not null,
+  genre text not null,
+  decade text not null,
   "character" text not null,
   actor text not null,
   tone_tags text[] not null default '{}',
@@ -24,8 +26,14 @@ create table if not exists public.quotes (
   constraint quotes_quote_text_length check (char_length(quote_text) <= 180)
 );
 
+-- Existing databases created before genre and decade were added.
+alter table public.quotes add column if not exists genre text not null default '';
+alter table public.quotes add column if not exists decade text not null default '';
+
 create index if not exists quotes_movie_title_idx on public.quotes (movie_title);
 create index if not exists quotes_year_idx on public.quotes (year);
+create index if not exists quotes_genre_idx on public.quotes (genre);
+create index if not exists quotes_decade_idx on public.quotes (decade);
 
 -- ---------------------------------------------------------------------------
 -- quizzes + quiz_questions
