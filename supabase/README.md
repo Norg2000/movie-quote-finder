@@ -1,6 +1,6 @@
 # Supabase setup
 
-Phase 1 of the website runs on local sample quotes. Use these files when you are ready to store the same data in Supabase.
+Search and the daily quiz run on local sample quotes. Use these files to store the same quotes in Supabase and to enable Phase 2 accounts, collections, and quiz progress.
 
 ## 1. Create the tables
 
@@ -19,7 +19,7 @@ Copy `.env.example` to `.env.local` and fill in:
 - `NEXT_PUBLIC_SUPABASE_URL`
 - `NEXT_PUBLIC_SUPABASE_ANON_KEY`
 
-The app does not read live data yet. `lib/data.ts` is the single place to switch from sample quotes to Supabase in a later phase.
+Search and the quiz still read sample quotes from `lib/data.ts`. After the keys are set, signed-in users can save collections and quiz progress. Add `/auth/callback` to the Supabase Auth redirect URLs.
 
 ## Copyright note
 

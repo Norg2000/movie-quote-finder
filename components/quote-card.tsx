@@ -1,11 +1,14 @@
+import { SaveQuoteButton } from "@/components/save-quote-button";
 import type { Quote } from "@/lib/types";
 
 type QuoteCardProps = {
   quote: Quote;
+  /** Search results can offer a save action. Collection pages already have one. */
+  allowSave?: boolean;
 };
 
 /** One search result: the short quote plus full attribution. */
-export function QuoteCard({ quote }: QuoteCardProps) {
+export function QuoteCard({ quote, allowSave = false }: QuoteCardProps) {
   return (
     <article className="surface p-5 sm:p-6">
       <blockquote className="text-xl leading-8 tracking-tight">
@@ -51,6 +54,7 @@ export function QuoteCard({ quote }: QuoteCardProps) {
           <dd className="mt-1 text-foreground">{quote.decade}</dd>
         </div>
       </dl>
+      {allowSave ? <SaveQuoteButton quoteId={quote.id} /> : null}
     </article>
   );
 }
