@@ -11,13 +11,12 @@ export function QuizReview({ quiz }: QuizReviewProps) {
   return (
     <ol className="grid gap-4">
       {quiz.questions.map((question, index) => (
-        <li
-          key={question.id}
-          className="rounded-2xl border border-border bg-card p-5"
-        >
+        <li key={question.id} className="surface p-5 sm:p-6">
           <div className="flex flex-wrap items-center justify-between gap-3">
-            <DifficultyBadge difficulty={question.difficulty} />
-            <p className="text-sm text-muted">Question {index + 1}</p>
+            <DifficultyBadge difficulty={question.difficulty} prominent />
+            <p className="text-sm text-muted">
+              Level {index + 1} of {quiz.questions.length}
+            </p>
           </div>
           <p className="mt-4 whitespace-pre-line text-lg leading-8">
             {question.questionText}

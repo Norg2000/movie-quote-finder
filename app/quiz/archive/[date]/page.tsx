@@ -56,10 +56,10 @@ async function ArchivedQuiz({ params }: ArchivedQuizPageProps) {
             Archive
           </Link>
         </p>
-        <h1 className="mt-2 text-3xl font-semibold tracking-tight">
+        <h1 className="mt-2 text-3xl font-semibold tracking-tight sm:text-4xl">
           {formatLongDate(date)}
         </h1>
-        <p className="mt-2 text-muted">Answers are shown for study and review.</p>
+        <p className="mt-3 text-muted">Answers are shown for study and review.</p>
       </div>
       <QuizReview quiz={quiz} />
     </div>

@@ -9,7 +9,11 @@ type SearchFormProps = {
  */
 export function SearchForm({ defaultValue = "", autoFocus = false }: SearchFormProps) {
   return (
-    <form action="/search" method="get" className="flex w-full flex-col gap-3 sm:flex-row">
+    <form
+      action="/search"
+      method="get"
+      className="surface flex w-full flex-col gap-2 p-2 sm:flex-row sm:items-center"
+    >
       <label htmlFor="quote-search" className="sr-only">
         Search movie quotes
       </label>
@@ -20,7 +24,7 @@ export function SearchForm({ defaultValue = "", autoFocus = false }: SearchFormP
         defaultValue={defaultValue}
         autoFocus={autoFocus}
         placeholder="Type a line you half-remember…"
-        className="min-h-12 w-full flex-1 rounded-2xl border border-border bg-card px-4 text-base text-foreground placeholder:text-muted"
+        className="min-h-12 w-full flex-1 rounded-2xl bg-transparent px-4 text-base text-foreground outline-none placeholder:text-muted"
         maxLength={120}
       />
       <button

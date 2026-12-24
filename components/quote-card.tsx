@@ -7,26 +7,36 @@ type QuoteCardProps = {
 /** One search result: the short quote plus full attribution. */
 export function QuoteCard({ quote }: QuoteCardProps) {
   return (
-    <article className="rounded-2xl border border-border bg-card p-5 shadow-sm">
-      <blockquote className="text-lg leading-8">“{quote.quoteText}”</blockquote>
-      <dl className="mt-4 grid gap-2 text-sm text-muted sm:grid-cols-2">
+    <article className="surface p-5 sm:p-6">
+      <blockquote className="text-xl leading-8 tracking-tight">
+        “{quote.quoteText}”
+      </blockquote>
+      <dl className="mt-5 grid gap-3 text-sm sm:grid-cols-2">
         <div>
-          <dt className="font-medium text-foreground">Movie</dt>
-          <dd>
+          <dt className="text-xs font-medium uppercase tracking-wide text-muted">
+            Movie
+          </dt>
+          <dd className="mt-1 text-foreground">
             {quote.movieTitle} ({quote.year})
           </dd>
         </div>
         <div>
-          <dt className="font-medium text-foreground">Character</dt>
-          <dd>{quote.character}</dd>
+          <dt className="text-xs font-medium uppercase tracking-wide text-muted">
+            Character
+          </dt>
+          <dd className="mt-1 text-foreground">{quote.character}</dd>
         </div>
         <div>
-          <dt className="font-medium text-foreground">Actor</dt>
-          <dd>{quote.actor}</dd>
+          <dt className="text-xs font-medium uppercase tracking-wide text-muted">
+            Actor
+          </dt>
+          <dd className="mt-1 text-foreground">{quote.actor}</dd>
         </div>
         <div>
-          <dt className="font-medium text-foreground">Year</dt>
-          <dd>{quote.year}</dd>
+          <dt className="text-xs font-medium uppercase tracking-wide text-muted">
+            Year
+          </dt>
+          <dd className="mt-1 text-foreground">{quote.year}</dd>
         </div>
       </dl>
     </article>
