@@ -714,3 +714,388 @@ where not exists (
   select 1 from public.quotes
   where quote_text = 'You is kind. You is smart. You is important.' and movie_title = 'The Help'
 );
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'Get in, loser. We''re going shopping.', 'Mean Girls', 2004, 'Regina George', 'Rachel McAdams', '{"funny"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Get in, loser. We''re going shopping.' and movie_title = 'Mean Girls'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'On Wednesdays we wear pink.', 'Mean Girls', 2004, 'Karen Smith', 'Amanda Seyfried', '{"funny"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'On Wednesdays we wear pink.' and movie_title = 'Mean Girls'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'That''s my secret, Captain. I''m always angry.', 'The Avengers', 2012, 'Bruce Banner', 'Mark Ruffalo', '{"witty","dramatic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'That''s my secret, Captain. I''m always angry.' and movie_title = 'The Avengers'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'Wakanda forever!', 'Black Panther', 2018, 'T''Challa', 'Chadwick Boseman', '{"dramatic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Wakanda forever!' and movie_title = 'Black Panther'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'Ogres are like onions.', 'Shrek', 2001, 'Shrek', 'Mike Myers', '{"funny"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Ogres are like onions.' and movie_title = 'Shrek'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'No capes!', 'The Incredibles', 2004, 'Edna Mode', 'Brad Bird', '{"funny"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'No capes!' and movie_title = 'The Incredibles'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'Anyone can cook.', 'Ratatouille', 2007, 'Auguste Gusteau', 'Brad Garrett', '{"inspirational"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Anyone can cook.' and movie_title = 'Ratatouille'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'Do you trust me?', 'Aladdin', 1992, 'Aladdin', 'Scott Weinger', '{"romantic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Do you trust me?' and movie_title = 'Aladdin'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'Snakes. Why''d it have to be snakes?', 'Raiders of the Lost Ark', 1981, 'Indiana Jones', 'Harrison Ford', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Snakes. Why''d it have to be snakes?' and movie_title = 'Raiders of the Lost Ark'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'It''s not the years, honey. It''s the mileage.', 'Raiders of the Lost Ark', 1981, 'Indiana Jones', 'Harrison Ford', '{"witty"}', 'hard'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'It''s not the years, honey. It''s the mileage.' and movie_title = 'Raiders of the Lost Ark'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'Welcome to the party, pal!', 'Die Hard', 1988, 'John McClane', 'Bruce Willis', '{"sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Welcome to the party, pal!' and movie_title = 'Die Hard'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'I know kung fu.', 'The Matrix', 1999, 'Neo', 'Keanu Reeves', '{"funny"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I know kung fu.' and movie_title = 'The Matrix'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'Game over, man! Game over!', 'Aliens', 1986, 'Hudson', 'Bill Paxton', '{"funny","dramatic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Game over, man! Game over!' and movie_title = 'Aliens'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'Get to the chopper!', 'Predator', 1987, 'Dutch', 'Arnold Schwarzenegger', '{"dramatic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Get to the chopper!' and movie_title = 'Predator'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'Yo, Adrian!', 'Rocky', 1976, 'Rocky Balboa', 'Sylvester Stallone', '{"dramatic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yo, Adrian!' and movie_title = 'Rocky'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'Funny how?', 'Goodfellas', 1990, 'Tommy DeVito', 'Joe Pesci', '{"tense"}', 'hard'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Funny how?' and movie_title = 'Goodfellas'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'As far back as I can remember, I always wanted to be a gangster.', 'Goodfellas', 1990, 'Henry Hill', 'Ray Liotta', '{"dramatic"}', 'hard'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'As far back as I can remember, I always wanted to be a gangster.' and movie_title = 'Goodfellas'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'Stupid is as stupid does.', 'Forrest Gump', 1994, 'Forrest Gump', 'Tom Hanks', '{"funny","wholesome"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Stupid is as stupid does.' and movie_title = 'Forrest Gump'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'Freedom!', 'Braveheart', 1995, 'William Wallace', 'Mel Gibson', '{"dramatic","inspirational"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Freedom!' and movie_title = 'Braveheart'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'One does not simply walk into Mordor.', 'The Lord of the Rings: The Fellowship of the Ring', 2001, 'Boromir', 'Sean Bean', '{"dramatic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'One does not simply walk into Mordor.' and movie_title = 'The Lord of the Rings: The Fellowship of the Ring'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'Some men just want to watch the world burn.', 'The Dark Knight', 2008, 'Alfred Pennyworth', 'Michael Caine', '{"dark"}', 'hard'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Some men just want to watch the world burn.' and movie_title = 'The Dark Knight'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'I''m flying, Jack!', 'Titanic', 1997, 'Rose DeWitt Bukater', 'Kate Winslet', '{"romantic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''m flying, Jack!' and movie_title = 'Titanic'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'Draw me like one of your French girls.', 'Titanic', 1997, 'Rose DeWitt Bukater', 'Kate Winslet', '{"romantic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Draw me like one of your French girls.' and movie_title = 'Titanic'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'I''m also just a girl, standing in front of a boy, asking him to love her.', 'Notting Hill', 1999, 'Anna Scott', 'Julia Roberts', '{"romantic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''m also just a girl, standing in front of a boy, asking him to love her.' and movie_title = 'Notting Hill'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'Big mistake. Big. Huge!', 'Pretty Woman', 1990, 'Vivian Ward', 'Julia Roberts', '{"funny"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Big mistake. Big. Huge!' and movie_title = 'Pretty Woman'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'What, like it''s hard?', 'Legally Blonde', 2001, 'Elle Woods', 'Reese Witherspoon', '{"funny"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'What, like it''s hard?' and movie_title = 'Legally Blonde'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'That''s all.', 'The Devil Wears Prada', 2006, 'Miranda Priestly', 'Meryl Streep', '{"cold"}', 'hard'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'That''s all.' and movie_title = 'The Devil Wears Prada'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'Stay classy, San Diego.', 'Anchorman: The Legend of Ron Burgundy', 2004, 'Ron Burgundy', 'Will Ferrell', '{"funny"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Stay classy, San Diego.' and movie_title = 'Anchorman: The Legend of Ron Burgundy'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'The best way to spread Christmas cheer is singing loud for all to hear.', 'Elf', 2003, 'Buddy', 'Will Ferrell', '{"funny","wholesome"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'The best way to spread Christmas cheer is singing loud for all to hear.' and movie_title = 'Elf'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'You killed my father. Prepare to die.', 'The Princess Bride', 1987, 'Inigo Montoya', 'Mandy Patinkin', '{"dramatic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You killed my father. Prepare to die.' and movie_title = 'The Princess Bride'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'Life moves pretty fast. If you don''t stop and look around once in a while, you could miss it.', 'Ferris Bueller''s Day Off', 1986, 'Ferris Bueller', 'Matthew Broderick', '{"witty"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Life moves pretty fast. If you don''t stop and look around once in a while, you could miss it.' and movie_title = 'Ferris Bueller''s Day Off'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'Bueller? Bueller?', 'Ferris Bueller''s Day Off', 1986, 'Economics Teacher', 'Ben Stein', '{"funny"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Bueller? Bueller?' and movie_title = 'Ferris Bueller''s Day Off'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'Ditto.', 'Ghost', 1990, 'Sam Wheat', 'Patrick Swayze', '{"romantic"}', 'hard'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Ditto.' and movie_title = 'Ghost'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'I''m an excellent driver.', 'Rain Man', 1988, 'Raymond Babbitt', 'Dustin Hoffman', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''m an excellent driver.' and movie_title = 'Rain Man'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'How do you like them apples?', 'Good Will Hunting', 1997, 'Will Hunting', 'Matt Damon', '{"sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'How do you like them apples?' and movie_title = 'Good Will Hunting'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'It''s not your fault.', 'Good Will Hunting', 1997, 'Sean Maguire', 'Robin Williams', '{"emotional"}', 'hard'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'It''s not your fault.' and movie_title = 'Good Will Hunting'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'Don''t ever let somebody tell you you can''t do something.', 'The Pursuit of Happyness', 2006, 'Chris Gardner', 'Will Smith', '{"inspirational"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Don''t ever let somebody tell you you can''t do something.' and movie_title = 'The Pursuit of Happyness'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select '1.21 gigawatts!', 'Back to the Future', 1985, 'Doc Brown', 'Christopher Lloyd', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = '1.21 gigawatts!' and movie_title = 'Back to the Future'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'I can do this all day.', 'Captain America: The First Avenger', 2011, 'Steve Rogers', 'Chris Evans', '{"defiant"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I can do this all day.' and movie_title = 'Captain America: The First Avenger'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'And why do we fall, Bruce? So we can learn to pick ourselves up.', 'Batman Begins', 2005, 'Thomas Wayne', 'Linus Roache', '{"inspirational"}', 'hard'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'And why do we fall, Bruce? So we can learn to pick ourselves up.' and movie_title = 'Batman Begins'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'A martini. Shaken, not stirred.', 'Goldfinger', 1964, 'James Bond', 'Sean Connery', '{"cool"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'A martini. Shaken, not stirred.' and movie_title = 'Goldfinger'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'Don''t cross the streams.', 'Ghostbusters', 1984, 'Egon Spengler', 'Harold Ramis', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Don''t cross the streams.' and movie_title = 'Ghostbusters'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'Adventure is out there!', 'Up', 2009, 'Charles Muntz', 'Christopher Plummer', '{"inspirational"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Adventure is out there!' and movie_title = 'Up'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'Some people are worth melting for.', 'Frozen', 2013, 'Olaf', 'Josh Gad', '{"wholesome"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Some people are worth melting for.' and movie_title = 'Frozen'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'The internet''s not written in pencil, Mark. It''s written in ink.', 'The Social Network', 2010, 'Erica Albright', 'Rooney Mara', '{"sharp"}', 'hard'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'The internet''s not written in pencil, Mark. It''s written in ink.' and movie_title = 'The Social Network'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'You know what the difference is between you and me? I make this look good.', 'Men in Black', 1997, 'Agent J', 'Will Smith', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You know what the difference is between you and me? I make this look good.' and movie_title = 'Men in Black'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'Never give up. Never surrender!', 'Galaxy Quest', 1999, 'Jason Nesmith', 'Tim Allen', '{"funny","inspirational"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Never give up. Never surrender!' and movie_title = 'Galaxy Quest'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'Good morning, and in case I don''t see ya, good afternoon, good evening, and good night!', 'The Truman Show', 1998, 'Truman Burbank', 'Jim Carrey', '{"funny","wholesome"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Good morning, and in case I don''t see ya, good afternoon, good evening, and good night!' and movie_title = 'The Truman Show'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'Today we celebrate our Independence Day!', 'Independence Day', 1996, 'President Whitmore', 'Bill Pullman', '{"inspirational","dramatic"}', 'hard'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Today we celebrate our Independence Day!' and movie_title = 'Independence Day'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'Not quite my tempo.', 'Whiplash', 2014, 'Terence Fletcher', 'J.K. Simmons', '{"tense"}', 'hard'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Not quite my tempo.' and movie_title = 'Whiplash'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'What''s the most you ever lost on a coin toss?', 'No Country for Old Men', 2007, 'Anton Chigurh', 'Javier Bardem', '{"tense"}', 'extra_hard'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'What''s the most you ever lost on a coin toss?' and movie_title = 'No Country for Old Men'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'I drink your milkshake!', 'There Will Be Blood', 2007, 'Daniel Plainview', 'Daniel Day-Lewis', '{"dramatic"}', 'extra_hard'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I drink your milkshake!' and movie_title = 'There Will Be Blood'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'Witness me.', 'Mad Max: Fury Road', 2015, 'Nux', 'Nicholas Hoult', '{"dramatic"}', 'hard'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Witness me.' and movie_title = 'Mad Max: Fury Road'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, what a day... what a lovely day!', 'Mad Max: Fury Road', 2015, 'Nux', 'Nicholas Hoult', '{"funny","dramatic"}', 'hard'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, what a day... what a lovely day!' and movie_title = 'Mad Max: Fury Road'
+);
+
+insert into public.quotes (quote_text, movie_title, year, "character", actor, tone_tags, difficulty_hint)
+select 'Welcome to Earth!', 'Independence Day', 1996, 'Captain Steven Hiller', 'Will Smith', '{"witty"}', 'extra_hard'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Welcome to Earth!' and movie_title = 'Independence Day'
+);
