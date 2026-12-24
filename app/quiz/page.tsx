@@ -13,9 +13,15 @@ export default function QuizPage() {
   return (
     <div className="flex flex-col gap-6">
       <div>
-        <h1 className="text-3xl font-semibold tracking-tight">Daily quiz</h1>
-        <p className="mt-2 text-muted">
-          Work through Easy, Medium, Hard, Extra Hard, and Genius.
+        <p className="text-sm font-medium uppercase tracking-[0.18em] text-muted">
+          Five levels, one sitting
+        </p>
+        <h1 className="mt-2 text-3xl font-semibold tracking-tight sm:text-4xl">
+          Daily quiz
+        </h1>
+        <p className="mt-3 max-w-2xl leading-7 text-muted">
+          Start with Easy and finish with Genius. Each question shows its level
+          before you answer.
         </p>
       </div>
 

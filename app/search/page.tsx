@@ -20,9 +20,11 @@ export default function SearchPage({ searchParams }: SearchPageProps) {
   return (
     <div className="flex flex-col gap-6">
       <div>
-        <h1 className="text-3xl font-semibold tracking-tight">Search quotes</h1>
-        <p className="mt-2 text-muted">
-          Exact matches rank first. Small typos can still find a line.
+        <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">
+          Search quotes
+        </h1>
+        <p className="mt-3 text-muted">
+          Exact matches rank first. Common typos can still find a line.
         </p>
       </div>
 
@@ -45,7 +47,7 @@ async function SearchResults({ searchParams }: SearchPageProps) {
       {!query ? (
         <p className="text-muted">Type a quote, movie, character, or actor.</p>
       ) : results.length === 0 ? (
-        <p className="rounded-2xl border border-border bg-card p-5 text-muted">
+        <p className="surface p-5 text-muted">
           No quotes matched “{query}”. Try a shorter phrase or a movie title.
         </p>
       ) : (

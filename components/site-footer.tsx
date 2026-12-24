@@ -1,13 +1,16 @@
-/** Footer with the copyright and discovery-tool note. */
+/** Footer with a short copyright-safe note. */
 export function SiteFooter() {
   return (
-    <footer className="mt-auto border-t border-border">
-      <div className="mx-auto flex w-full max-w-3xl flex-col gap-2 px-4 py-6 text-sm text-muted">
+    <footer className="mt-auto border-t border-border/80">
+      <div className="mx-auto flex w-full max-w-3xl flex-col gap-2 px-4 py-6 text-sm leading-6 text-muted sm:px-6">
         <p>
           A text-only discovery tool. Every quote is short and attributed to its
           movie and character.
         </p>
-        <p>Phase 1 uses sample quotes so you can try search and the daily quiz right away.</p>
+        <p>
+          No video, audio, or full scenes. Sample quotes are included so search
+          and the daily quiz work right away.
+        </p>
       </div>
     </footer>
   );

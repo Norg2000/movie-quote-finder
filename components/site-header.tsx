@@ -9,8 +9,8 @@ const NAV_LINKS = [
 /** Top navigation shared by every page. */
 export function SiteHeader() {
   return (
-    <header className="border-b border-border bg-card/80 backdrop-blur">
-      <div className="mx-auto flex w-full max-w-3xl flex-col gap-3 px-4 py-4 sm:flex-row sm:items-center sm:justify-between">
+    <header className="sticky top-0 z-20 border-b border-border/80 bg-card/85 backdrop-blur-md">
+      <div className="mx-auto flex w-full max-w-3xl flex-col gap-3 px-4 py-3 sm:flex-row sm:items-center sm:justify-between sm:px-6">
         <Link href="/" className="text-lg font-semibold tracking-tight">
           Movie Quote Finder
         </Link>
@@ -19,7 +19,7 @@ export function SiteHeader() {
             <Link
               key={link.href}
               href={link.href}
-              className="rounded-full border border-border px-3 py-1.5 text-muted transition-colors hover:border-accent hover:text-foreground"
+              className="rounded-full border border-border bg-background/70 px-3.5 py-1.5 text-muted transition-colors hover:border-accent hover:text-foreground"
             >
               {link.label}
             </Link>

@@ -1,11 +1,11 @@
 import type { Quote } from "@/lib/types";
 
 /**
- * Quote search for Phase 1.
+ * Quote search.
  *
  * Matching happens in two passes:
  * 1. Exact / substring match on the quote, movie, character, or actor
- * 2. Basic fuzzy match so small typos still find a line
+ * 2. Fuzzy match so common typos still find a line
  *
  * Results are sorted from strongest match to weakest.
  */
@@ -29,36 +29,41 @@ function tokenize(value: string): string[] {
 }
 
 /**
- * Levenshtein distance: how many single-letter edits turn `a` into `b`.
- * Used only for short words so search stays fast.
+ * Damerau-Levenshtein distance.
+ * Adjacent swapped letters, such as "grrot" for "groot", count as one edit.
  */
-function levenshtein(a: string, b: string): number {
-  if (a === b) return 0;
-  if (!a.length) return b.length;
-  if (!b.length) return a.length;
+function damerauLevenshtein(a: string, b: string): number {
+  const rows = a.length + 1;
+  const cols = b.length + 1;
+  const distance = Array.from({ length: rows }, () => Array<number>(cols).fill(0));
 
-  const previous = Array.from({ length: b.length + 1 }, (_, index) => index);
+  for (let i = 0; i < rows; i += 1) distance[i][0] = i;
+  for (let j = 0; j < cols; j += 1) distance[0][j] = j;
 
-  for (let i = 0; i < a.length; i += 1) {
-    let diagonal = previous[0];
-    previous[0] = i + 1;
-
-    for (let j = 0; j < b.length; j += 1) {
-      const nextDiagonal = previous[j + 1];
-      const substitutionCost = a[i] === b[j] ? 0 : 1;
-      previous[j + 1] = Math.min(
-        previous[j + 1] + 1,
-        previous[j] + 1,
-        diagonal + substitutionCost,
+  for (let i = 1; i < rows; i += 1) {
+    for (let j = 1; j < cols; j += 1) {
+      const substitutionCost = a[i - 1] === b[j - 1] ? 0 : 1;
+      distance[i][j] = Math.min(
+        distance[i - 1][j] + 1,
+        distance[i][j - 1] + 1,
+        distance[i - 1][j - 1] + substitutionCost,
       );
-      diagonal = nextDiagonal;
+
+      const swapped =
+        i > 1 &&
+        j > 1 &&
+        a[i - 1] === b[j - 2] &&
+        a[i - 2] === b[j - 1];
+      if (swapped) {
+        distance[i][j] = Math.min(distance[i][j], distance[i - 2][j - 2] + 1);
+      }
     }
   }
 
-  return previous[b.length];
+  return distance[a.length][b.length];
 }
 
-/** True when two words are the same or only one or two letters apart. */
+/** True when two words are the same or close enough to count as a typo. */
 function wordsAreClose(queryWord: string, candidateWord: string): boolean {
   if (queryWord === candidateWord) return true;
   if (candidateWord.startsWith(queryWord) || queryWord.startsWith(candidateWord)) {
@@ -66,10 +71,19 @@ function wordsAreClose(queryWord: string, candidateWord: string): boolean {
   }
 
   const longest = Math.max(queryWord.length, candidateWord.length);
-  if (longest < 4) return false;
+  if (longest < 3) return false;
 
-  const allowedEdits = longest >= 8 ? 2 : 1;
-  return levenshtein(queryWord, candidateWord) <= allowedEdits;
+  // Short words only match a typo when they start with the same letter.
+  // That lets "teh" find "the" without matching every three-letter word.
+  if (longest === 3) {
+    return (
+      queryWord[0] === candidateWord[0] &&
+      damerauLevenshtein(queryWord, candidateWord) <= 1
+    );
+  }
+
+  const allowedEdits = longest >= 7 ? 2 : 1;
+  return damerauLevenshtein(queryWord, candidateWord) <= allowedEdits;
 }
 
 /** Build one searchable string from every attributed field. */

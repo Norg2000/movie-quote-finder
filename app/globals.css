@@ -2,14 +2,20 @@
 
 /* Light theme tokens. Dark mode overrides them below. */
 :root {
-  --background: #f6f1e8;
-  --foreground: #1c1917;
-  --muted: #6b6258;
-  --card: #fffdf8;
-  --border: #e4d9c8;
+  --background: #f4efe6;
+  --foreground: #1a1613;
+  --muted: #6f655c;
+  --card: #fffdf9;
+  --border: #e3d8c8;
   --accent: #9a3412;
-  --accent-foreground: #fff7ed;
+  --accent-foreground: #fff8f1;
+  --accent-soft: #f3e0d2;
   --ring: #c2410c;
+  --success: #3f6212;
+  --success-soft: #ecfccb;
+  --danger: #9f1239;
+  --danger-soft: #ffe4e6;
+  --shadow: 0 10px 30px rgba(48, 36, 24, 0.06);
 }
 
 @theme inline {
@@ -20,28 +26,53 @@
   --color-border: var(--border);
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
+  --color-accent-soft: var(--accent-soft);
   --color-ring: var(--ring);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #141210;
-    --foreground: #f5efe6;
-    --muted: #b3a89a;
-    --card: #1d1a17;
+    --background: #12100e;
+    --foreground: #f6f0e8;
+    --muted: #b7ab9e;
+    --card: #1c1916;
     --border: #3a332c;
     --accent: #fb923c;
     --accent-foreground: #1c1917;
+    --accent-soft: #3b2718;
     --ring: #fdba74;
+    --success: #bef264;
+    --success-soft: #1f2a12;
+    --danger: #fda4af;
+    --danger-soft: #3f1d24;
+    --shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
   }
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
-  background: var(--background);
+  background:
+    radial-gradient(circle at top, color-mix(in srgb, var(--accent) 8%, transparent), transparent 32%),
+    var(--background);
   color: var(--foreground);
   font-family: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Shared surface used by cards, quiz panels, and empty states. */
+.surface {
+  border: 1px solid var(--border);
+  background: var(--card);
+  border-radius: 1.25rem;
+  box-shadow: var(--shadow);
 }
 
 /* Visible keyboard focus for links, buttons, and inputs. */
