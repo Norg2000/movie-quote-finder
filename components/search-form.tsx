@@ -1,19 +1,25 @@
 type SearchFormProps = {
   defaultValue?: string;
   autoFocus?: boolean;
+  tone?: string;
 };
 
 /**
  * Search box that submits with a normal GET request.
  * The results page reads the `q` value from the URL.
  */
-export function SearchForm({ defaultValue = "", autoFocus = false }: SearchFormProps) {
+export function SearchForm({
+  defaultValue = "",
+  autoFocus = false,
+  tone,
+}: SearchFormProps) {
   return (
     <form
       action="/search"
       method="get"
       className="surface flex w-full flex-col gap-2 p-2 sm:flex-row sm:items-center"
     >
+      {tone ? <input type="hidden" name="tone" value={tone} /> : null}
       <label htmlFor="quote-search" className="sr-only">
         Search movie quotes
       </label>

@@ -43,7 +43,7 @@ async function ProfileDashboard() {
 
   const { data: profile } = await supabase
     .from("profiles")
-    .select("streak_count, rank")
+    .select("streak_count, rank, subscription_status")
     .eq("id", user.id)
     .maybeSingle();
 
@@ -123,6 +123,18 @@ async function ProfileDashboard() {
             </li>
           ))}
         </ul>
+      </section>
+
+      <section className="surface p-5">
+        <h2 className="text-xl font-semibold">Plan</h2>
+        <p className="mt-2 text-muted">
+          {profile?.subscription_status === "paid"
+            ? "Paid plan: unlimited situation searches."
+            : "Free plan: situation searches are limited each day."}
+        </p>
+        <Link href="/pricing" className="mt-3 inline-block text-sm underline underline-offset-4">
+          See plans
+        </Link>
       </section>
 
       <Link
