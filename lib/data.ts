@@ -20,6 +20,10 @@ export function findQuotes(query: string): Quote[] {
   return searchQuotes(query, SAMPLE_QUOTES);
 }
 
+export function getQuote(id: string): Quote | undefined {
+  return SAMPLE_QUOTES.find((quote) => quote.id === id);
+}
+
 export function getDailyQuiz(date: string): Quiz {
   return getQuizForDate(date);
 }

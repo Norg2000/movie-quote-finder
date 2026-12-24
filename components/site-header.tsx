@@ -4,6 +4,7 @@ import { AccountNav } from "@/components/account-nav";
 
 const NAV_LINKS = [
   { href: "/", label: "Search" },
+  { href: "/situations", label: "Situations" },
   { href: "/quiz", label: "Daily Quiz" },
   { href: "/quiz/archive", label: "Archive" },
   { href: "/collections/public", label: "Public lists" },

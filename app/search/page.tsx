@@ -1,8 +1,10 @@
 import { Suspense } from "react";
 import { QuoteCard } from "@/components/quote-card";
 import { SearchForm } from "@/components/search-form";
-import { findQuotes } from "@/lib/data";
+import { ToneFilters } from "@/components/tone-filters";
+import { findQuotes, getAllQuotes } from "@/lib/data";
 import { cleanQuery } from "@/lib/search";
+import { cleanTone, filterQuotesByTone } from "@/lib/tones";
 
 export const metadata = {
   title: "Search",
@@ -13,7 +15,7 @@ export const metadata = {
  * searchParams is request-time data, so the results sit inside Suspense.
  */
 type SearchPageProps = {
-  searchParams: Promise<{ q?: string | string[] }>;
+  searchParams: Promise<{ q?: string | string[]; tone?: string | string[] }>;
 };
 
 export default function SearchPage({ searchParams }: SearchPageProps) {
@@ -38,25 +40,35 @@ export default function SearchPage({ searchParams }: SearchPageProps) {
 async function SearchResults({ searchParams }: SearchPageProps) {
   const params = await searchParams;
   const query = cleanQuery(params.q);
-  const results = query ? findQuotes(query) : [];
+  const tone = cleanTone(params.tone);
+  const matched = query ? findQuotes(query) : tone ? getAllQuotes() : [];
+  const results = filterQuotesByTone(matched, tone);
+  const visible = tone && !query ? results.slice(0, 40) : results;
 
   return (
     <>
-      <SearchForm defaultValue={query} />
+      <SearchForm defaultValue={query} tone={tone ?? undefined} />
+      <ToneFilters basePath="/search" query={query} activeTone={tone} />
 
-      {!query ? (
+      {!query && !tone ? (
         <p className="text-muted">Type a quote, movie, character, actor, genre, or decade.</p>
-      ) : results.length === 0 ? (
+      ) : visible.length === 0 ? (
         <p className="surface p-5 text-muted">
-          No quotes matched “{query}”. Try a shorter phrase or a movie title.
+          No quotes matched{query ? ` “${query}”` : ""}
+          {tone ? ` with a ${tone} tone` : ""}. Try a shorter phrase or another tone.
         </p>
       ) : (
         <div className="flex flex-col gap-4">
           <p className="text-sm text-muted">
-            {results.length} {results.length === 1 ? "result" : "results"} for “
-            {query}”
+            {visible.length}
+            {tone && !query && results.length > visible.length
+              ? ` of ${results.length}`
+              : ""}{" "}
+            {visible.length === 1 ? "result" : "results"}
+            {query ? ` for “${query}”` : ""}
+            {tone ? ` · ${tone}` : ""}
           </p>
-          {results.map((quote) => (
+          {visible.map((quote) => (
             <QuoteCard key={quote.id} quote={quote} allowSave />
           ))}
         </div>

@@ -385,3 +385,32 @@ $$;
 
 revoke all on function public.record_daily_quiz(date, integer, text[], text[]) from public;
 grant execute on function public.record_daily_quiz(date, integer, text[], text[]) to authenticated;
+
+-- ---------------------------------------------------------------------------
+-- Phase 3: daily situation-search usage for signed-in users
+-- Guests are counted with a cookie until they create an account.
+-- ---------------------------------------------------------------------------
+create table if not exists public.situation_search_usage (
+  user_id uuid not null references public.profiles (id) on delete cascade,
+  day date not null,
+  search_count integer not null default 0 check (search_count >= 0),
+  primary key (user_id, day)
+);
+
+alter table public.situation_search_usage enable row level security;
+
+drop policy if exists "Users can read their own situation usage" on public.situation_search_usage;
+create policy "Users can read their own situation usage"
+  on public.situation_search_usage for select
+  using (auth.uid() = user_id);
+
+drop policy if exists "Users can insert their own situation usage" on public.situation_search_usage;
+create policy "Users can insert their own situation usage"
+  on public.situation_search_usage for insert
+  with check (auth.uid() = user_id);
+
+drop policy if exists "Users can update their own situation usage" on public.situation_search_usage;
+create policy "Users can update their own situation usage"
+  on public.situation_search_usage for update
+  using (auth.uid() = user_id)
+  with check (auth.uid() = user_id);

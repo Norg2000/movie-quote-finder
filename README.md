@@ -77,10 +77,18 @@ Try a few remembered words, such as `bigger boat` or `shall not pass`. Search al
 
 Search and the quiz still read sample data from `lib/data.ts`. Accounts store profiles, collections, streaks, and ranks in Supabase.
 
+## Situation search, tones, and cards
+
+- `/situations` finds short quotes for a real-life description and explains why each line fits.
+- Tone filters on search and situation search can be combined with the current query.
+- Each quote card links to a share page with copyable text and a downloadable image.
+- Free use allows 5 situation searches per day. Paid status is read from the profile. Stripe checkout is stubbed until `STRIPE_SECRET_KEY` and `STRIPE_PRICE_ID` are set.
+- Re-run `supabase/schema.sql` after pulling Phase 3 so the situation usage table exists.
+
 ## Deploy
 
 The planned host is Vercel. Connect this GitHub repository in Vercel and it will build with `npm run build`.
 
 ## Later phases
 
-- Phase 3: situation search, tone filters, share cards, and Stripe subscriptions
+- Connect Stripe checkout and mark profiles as paid after a successful subscription.

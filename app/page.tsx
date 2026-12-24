@@ -19,6 +19,12 @@ export default function HomePage() {
           year, genre, decade, character, and actor.
         </p>
         <SearchForm autoFocus />
+        <Link
+          href="/situations"
+          className="text-sm font-medium text-accent underline-offset-4 hover:underline"
+        >
+          Or describe a situation instead
+        </Link>
         <div className="flex flex-wrap gap-2">
           {SAMPLE_SEARCHES.map((query) => (
             <Link
