@@ -246,33 +246,16 @@ create policy "Users can update their own difficulty mastery"
   with check (auth.uid() = user_id);
 
 -- Create a profile row when someone signs up.
+-- Accounts are identified by email. Existing username values are left unchanged.
 create or replace function public.handle_new_user()
 returns trigger
 language plpgsql
 security definer
 set search_path = public
 as $$
-declare
-  base_name text;
-  final_name text;
 begin
-  base_name := coalesce(
-    nullif(trim(new.raw_user_meta_data ->> 'username'), ''),
-    split_part(coalesce(new.email, 'reader'), '@', 1),
-    'reader'
-  );
-  base_name := left(regexp_replace(base_name, '[^a-zA-Z0-9_]+', '', 'g'), 24);
-  if base_name = '' then
-    base_name := 'reader';
-  end if;
-
-  final_name := base_name;
-  if exists (select 1 from public.profiles where username = final_name) then
-    final_name := left(base_name, 16) || '_' || substr(new.id::text, 1, 6);
-  end if;
-
-  insert into public.profiles (id, username)
-  values (new.id, final_name)
+  insert into public.profiles (id)
+  values (new.id)
   on conflict (id) do nothing;
 
   return new;
@@ -316,8 +299,8 @@ begin
     raise exception 'Score must be between 0 and 5.';
   end if;
 
-  insert into public.profiles (id, username)
-  values (current_user_id, 'reader_' || substr(current_user_id::text, 1, 8))
+  insert into public.profiles (id)
+  values (current_user_id)
   on conflict (id) do nothing;
 
   insert into public.quizzes (date)

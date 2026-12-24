@@ -66,16 +66,6 @@ export function AuthForm({ mode, configured }: AuthFormProps) {
 
       {method === "password" ? (
         <form action={passwordFormAction} className="surface flex flex-col gap-4 p-5">
-          {mode === "signup" ? (
-            <label className="flex flex-col gap-2 text-sm">
-              Username
-              <input
-                name="username"
-                autoComplete="username"
-                className="min-h-12 rounded-2xl border border-border bg-background px-4"
-              />
-            </label>
-          ) : null}
           <label className="flex flex-col gap-2 text-sm">
             Email
             <input

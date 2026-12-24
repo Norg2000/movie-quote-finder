@@ -29,7 +29,7 @@ async function PublicCollectionList() {
   const { data: collections } = supabase
     ? await supabase
         .from("collections")
-        .select("id, title, profiles(username)")
+        .select("id, title")
         .eq("is_public", true)
         .order("created_at", { ascending: false })
     : { data: [] };
@@ -49,25 +49,14 @@ async function PublicCollectionList() {
         <p className="text-muted">No public collections yet.</p>
       ) : (
         <ul className="grid gap-3">
-          {collections.map((collection) => {
-            const profile = collection.profiles as
-              | { username: string | null }
-              | { username: string | null }[]
-              | null;
-            const username = Array.isArray(profile)
-              ? profile[0]?.username
-              : profile?.username;
-            return (
-              <li key={collection.id}>
-                <Link href={`/collections/${collection.id}`} className="surface block p-5">
-                  <span className="font-medium">{collection.title}</span>
-                  <span className="mt-1 block text-sm text-muted">
-                    {username ? `By ${username}` : "Public collection"}
-                  </span>
-                </Link>
-              </li>
-            );
-          })}
+          {collections.map((collection) => (
+            <li key={collection.id}>
+              <Link href={`/collections/${collection.id}`} className="surface block p-5">
+                <span className="font-medium">{collection.title}</span>
+                <span className="mt-1 block text-sm text-muted">Public collection</span>
+              </Link>
+            </li>
+          ))}
         </ul>
       )}
     </div>
