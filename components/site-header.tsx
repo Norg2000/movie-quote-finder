@@ -1,9 +1,12 @@
 import Link from "next/link";
+import { Suspense } from "react";
+import { AccountNav } from "@/components/account-nav";
 
 const NAV_LINKS = [
   { href: "/", label: "Search" },
   { href: "/quiz", label: "Daily Quiz" },
   { href: "/quiz/archive", label: "Archive" },
+  { href: "/collections/public", label: "Public lists" },
 ];
 
 /** Top navigation shared by every page. */
@@ -24,6 +27,15 @@ export function SiteHeader() {
               {link.label}
             </Link>
           ))}
+          <Suspense
+            fallback={
+              <span className="rounded-full border border-border px-3.5 py-1.5 text-muted">
+                Account
+              </span>
+            }
+          >
+            <AccountNav />
+          </Suspense>
         </nav>
       </div>
     </header>

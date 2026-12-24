@@ -57,7 +57,7 @@ async function SearchResults({ searchParams }: SearchPageProps) {
             {query}”
           </p>
           {results.map((quote) => (
-            <QuoteCard key={quote.id} quote={quote} />
+            <QuoteCard key={quote.id} quote={quote} allowSave />
           ))}
         </div>
       )}

@@ -2,7 +2,9 @@
 
 A clean, text-only site for finding short movie quotes and taking a daily quiz.
 
-This repository currently contains **Phase 1**:
+This repository contains Phase 1 and Phase 2.
+
+Phase 1, still open to guests:
 
 - Homepage with a search bar
 - Quote search with exact and basic fuzzy matching
@@ -10,7 +12,14 @@ This repository currently contains **Phase 1**:
 - Daily quiz with five levels: Easy, Medium, Hard, Extra Hard, Genius
 - Quiz archive for the last 14 days, with answers
 
-Phase 1 uses sample quotes in `lib/quotes.ts`, so the site runs before Supabase is connected.
+Phase 2, optional accounts:
+
+- Sign up or log in with email and password, or a magic link
+- Private and public quote collections
+- Daily quiz streak, difficulty mastery, and ranks from Curious to Expert
+- A profile page with streak and rank
+
+Search and the daily quiz use sample quotes in `lib/quotes.ts`, so guests can use the site before Supabase is connected. Accounts, collections, and saved progress need the Supabase URL and anon key.
 
 ## Copyright rules
 
@@ -43,12 +52,13 @@ Useful scripts:
 ## Project layout
 
 ```text
-app/                  Pages: home, search, quiz, archive
+app/                  Pages: home, search, quiz, archive, login, profile, collections
 components/           Shared UI
 lib/quotes.ts         Sample quote data
 lib/search.ts         Exact + fuzzy search
 lib/quizzes.ts        Daily quiz builder
 lib/data.ts           Data access used by pages
+lib/supabase/         Cookie-aware Supabase clients
 supabase/schema.sql   Database tables for this project
 supabase/seed.sql     Optional sample quote insert
 ```
@@ -57,13 +67,15 @@ supabase/seed.sql     Optional sample quote insert
 
 Try a few remembered words, such as `bigger boat` or `shall not pass`. Search also looks at movie titles, characters, actors, genres, and decades. A small typo like `biger boat` can still match.
 
-## Supabase (optional for Phase 1)
+## Supabase (required for accounts)
 
-1. Run `supabase/schema.sql` in the Supabase SQL editor.
-2. Optionally run `supabase/seed.sql`.
+1. Run `supabase/schema.sql` in the Supabase SQL editor. Re-run it after pulling Phase 2 so the new columns, mastery table, and quiz function exist.
+2. Optionally run `supabase/seed.sql`. Collections can save sample quotes without the seed.
 3. Copy `.env.example` to `.env.local` and add your project URL and anon key.
+4. In Supabase Auth, add `http://localhost:3000/auth/callback` and the production `/auth/callback` URL to the redirect allow list.
+5. Enable Email auth. Turn on magic links if you want passwordless login.
 
-The pages still read sample data from `lib/data.ts`. That file is the swap point for live database queries in a later phase.
+Search and the quiz still read sample data from `lib/data.ts`. Accounts store profiles, collections, streaks, and ranks in Supabase.
 
 ## Deploy
 
@@ -71,5 +83,4 @@ The planned host is Vercel. Connect this GitHub repository in Vercel and it will
 
 ## Later phases
 
-- Phase 2: optional accounts, collections, streaks, and ranks
 - Phase 3: situation search, tone filters, share cards, and Stripe subscriptions

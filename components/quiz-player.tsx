@@ -1,7 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { saveDailyQuizProgress } from "@/app/actions/quiz-progress";
 import { DifficultyBadge } from "@/components/difficulty-badge";
 import { getQuestionAttribution } from "@/lib/quizzes";
 import { DIFFICULTY_LABELS, type Quiz } from "@/lib/types";
@@ -26,6 +27,7 @@ export function QuizPlayer({ quiz }: QuizPlayerProps) {
   const [selectedAnswer, setSelectedAnswer] = useState<string | null>(null);
   const [answers, setAnswers] = useState<AnswerRecord[]>([]);
   const [finished, setFinished] = useState(false);
+  const [saveMessage, setSaveMessage] = useState<string | null>(null);
 
   const question = quiz.questions[questionIndex];
   const isLastQuestion = questionIndex === quiz.questions.length - 1;
@@ -62,7 +64,27 @@ export function QuizPlayer({ quiz }: QuizPlayerProps) {
     setSelectedAnswer(null);
     setAnswers([]);
     setFinished(false);
+    setSaveMessage(null);
   }
+
+  useEffect(() => {
+    if (!finished) return;
+
+    let cancelled = false;
+    saveDailyQuizProgress(
+      quiz.date,
+      answers.map((answer) => ({
+        difficulty: answer.difficulty,
+        correct: answer.selectedAnswer === answer.correctAnswer,
+      })),
+    ).then((result) => {
+      if (!cancelled) setSaveMessage(result.message);
+    });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [answers, finished, quiz.date]);
 
   if (finished) {
     const perfect = score === quiz.questions.length;
@@ -83,6 +105,9 @@ export function QuizPlayer({ quiz }: QuizPlayerProps) {
             ? "Strong work across the harder levels."
             : "Review the answers below, then come back tomorrow for a new set."}
         </p>
+        {saveMessage ? (
+          <p className="mt-2 text-sm leading-6 text-muted">{saveMessage}</p>
+        ) : null}
 
         <ol className="mt-6 grid gap-3">
           {answers.map((answer, index) => {
