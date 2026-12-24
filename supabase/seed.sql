@@ -5489,3 +5489,14853 @@ where not exists (
 update public.quotes
 set genre = 'Romance', decade = '1990s'
 where quote_text = 'Help me help you.' and movie_title = 'Jerry Maguire';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Wha... I could beat you with one arm!', 'Caddyshack', 1980, 'Comedy', '1980s', 'Judge Elihu Smails', 'Ted Knight', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Wha... I could beat you with one arm!' and movie_title = 'Caddyshack'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Wha... I could beat you with one arm!' and movie_title = 'Caddyshack';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'He was in intensive care for eight weeks!', 'Fletch', 1985, 'Comedy', '1980s', 'Dr. Joseph Dolan', 'M. Emmet Walsh', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'He was in intensive care for eight weeks!' and movie_title = 'Fletch'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'He was in intensive care for eight weeks!' and movie_title = 'Fletch';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well, obviously something had to break the window, something had to hit the stereo!', 'National Lampoon''s Christmas Vacation', 1989, 'Comedy', '1980s', 'Todd Chester', 'Nicholas Guest', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well, obviously something had to break the window, something had to hit the stereo!' and movie_title = 'National Lampoon''s Christmas Vacation'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Well, obviously something had to break the window, something had to hit the stereo!' and movie_title = 'National Lampoon''s Christmas Vacation';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You''re an amazing woman - what a feeling having you inside my head!', 'Broadcast News', 1987, 'Comedy', '1980s', 'Tom Grunick', 'William Hurt', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You''re an amazing woman - what a feeling having you inside my head!' and movie_title = 'Broadcast News'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'You''re an amazing woman - what a feeling having you inside my head!' and movie_title = 'Broadcast News';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Those men wanted to have sex with me!', 'Trading Places', 1983, 'Comedy', '1980s', 'Louis Winthorpe III', 'Dan Aykroyd', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Those men wanted to have sex with me!' and movie_title = 'Trading Places'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Those men wanted to have sex with me!' and movie_title = 'Trading Places';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'No I don''t want to go over the list! OK let''s go over the list.', 'Mr. Mom', 1983, 'Comedy', '1980s', 'Jack Butler', 'Michael Keaton', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'No I don''t want to go over the list! OK let''s go over the list.' and movie_title = 'Mr. Mom'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'No I don''t want to go over the list! OK let''s go over the list.' and movie_title = 'Mr. Mom';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I don''t even consider that I went to bed with him!', 'Roxanne', 1987, 'Comedy', '1980s', 'Roxanne Kowalski', 'Daryl Hannah', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I don''t even consider that I went to bed with him!' and movie_title = 'Roxanne'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'I don''t even consider that I went to bed with him!' and movie_title = 'Roxanne';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'We came, we saw, we kicked its ass!', 'Ghostbusters', 1984, 'Comedy', '1980s', 'Dr. Peter Venkman', 'Bill Murray', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'We came, we saw, we kicked its ass!' and movie_title = 'Ghostbusters'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'We came, we saw, we kicked its ass!' and movie_title = 'Ghostbusters';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'To be with another woman, that is French. To be caught, that is American.', 'Dirty Rotten Scoundrels', 1988, 'Comedy', '1980s', 'Inspector Andre', 'Anton Rodgers', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'To be with another woman, that is French. To be caught, that is American.' and movie_title = 'Dirty Rotten Scoundrels'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'To be with another woman, that is French. To be caught, that is American.' and movie_title = 'Dirty Rotten Scoundrels';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, obviously! The moment I sat down I thought I was looking into a mirror.', 'Twins', 1988, 'Comedy', '1980s', 'Vincent Benedict', 'Danny DeVito', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, obviously! The moment I sat down I thought I was looking into a mirror.' and movie_title = 'Twins'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Oh, obviously! The moment I sat down I thought I was looking into a mirror.' and movie_title = 'Twins';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well, you should have seen the cover they *wanted* to do! It wasn''t a glove, believe me.', 'This Is Spinal Tap', 1984, 'Comedy', '1980s', 'Ian Faith', 'Tony Hendra', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well, you should have seen the cover they *wanted* to do! It wasn''t a glove, believe me.' and movie_title = 'This Is Spinal Tap'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Well, you should have seen the cover they *wanted* to do! It wasn''t a glove, believe me.' and movie_title = 'This Is Spinal Tap';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Am I going mad, or did the word think escape your lips?! You were not hired for your brains, you hippopotamic land mass!', 'The Princess Bride', 1987, 'Comedy', '1980s', 'Vizzini', 'Wallace Shawn', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Am I going mad, or did the word think escape your lips?! You were not hired for your brains, you hippopotamic land mass!' and movie_title = 'The Princess Bride'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Am I going mad, or did the word think escape your lips?! You were not hired for your brains, you hippopotamic land mass!' and movie_title = 'The Princess Bride';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I suppose you''re just some harmless beachcomber who happens to wear a tuxedo! How dare you try and horn in on someone else''s research!', 'Splash', 1984, 'Comedy', '1980s', 'Dr. Walter Kornbluth', 'Eugene Levy', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I suppose you''re just some harmless beachcomber who happens to wear a tuxedo! How dare you try and horn in on someone else''s research!' and movie_title = 'Splash'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'I suppose you''re just some harmless beachcomber who happens to wear a tuxedo! How dare you try and horn in on someone else''s research!' and movie_title = 'Splash';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'One of those men reminded me of your Grandpa. God bless him!', 'Parenthood', 1989, 'Comedy', '1980s', 'Grandma', 'Helen Shaw', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'One of those men reminded me of your Grandpa. God bless him!' and movie_title = 'Parenthood'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'One of those men reminded me of your Grandpa. God bless him!' and movie_title = 'Parenthood';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'At the very least, the absolute minimum, you''ve got a woman you love to grow old with, right?', 'Planes, Trains and Automobiles', 1987, 'Comedy', '1980s', 'Neal Page', 'Steve Martin', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'At the very least, the absolute minimum, you''ve got a woman you love to grow old with, right?' and movie_title = 'Planes, Trains and Automobiles'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'At the very least, the absolute minimum, you''ve got a woman you love to grow old with, right?' and movie_title = 'Planes, Trains and Automobiles';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Never have that damn thing down in front of me! How do I know that you''re not making faces at me under that thing?', 'Spaceballs', 1987, 'Comedy', '1980s', 'President Skroob', 'Mel Brooks', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Never have that damn thing down in front of me! How do I know that you''re not making faces at me under that thing?' and movie_title = 'Spaceballs'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Never have that damn thing down in front of me! How do I know that you''re not making faces at me under that thing?' and movie_title = 'Spaceballs';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You''re the ones who sent me the fruitcake for Christmas. It made me so sick!', 'National Lampoon''s Vacation', 1983, 'Comedy', '1980s', 'Aunt Edna', 'Imogene Coca', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You''re the ones who sent me the fruitcake for Christmas. It made me so sick!' and movie_title = 'National Lampoon''s Vacation'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'You''re the ones who sent me the fruitcake for Christmas. It made me so sick!' and movie_title = 'National Lampoon''s Vacation';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'If you believe that that joker could do anything solid, the gag''s on you pal!', 'Who Framed Roger Rabbit', 1988, 'Comedy', '1980s', 'Eddie Valiant', 'Bob Hoskins', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'If you believe that that joker could do anything solid, the gag''s on you pal!' and movie_title = 'Who Framed Roger Rabbit'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'If you believe that that joker could do anything solid, the gag''s on you pal!' and movie_title = 'Who Framed Roger Rabbit';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You should see the toast. I couldn''t even get it through the door!', 'Uncle Buck', 1989, 'Comedy', '1980s', 'Buck Russell', 'John Candy', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You should see the toast. I couldn''t even get it through the door!' and movie_title = 'Uncle Buck'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'You should see the toast. I couldn''t even get it through the door!' and movie_title = 'Uncle Buck';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'She''s seen me in all of these!', 'Tootsie', 1982, 'Comedy', '1980s', 'Michael Dorsey', 'Dustin Hoffman', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'She''s seen me in all of these!' and movie_title = 'Tootsie'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'She''s seen me in all of these!' and movie_title = 'Tootsie';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'That''s it! That''s the reason!', 'Moonstruck', 1987, 'Comedy', '1980s', 'Rose Castorini', 'Olympia Dukakis', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'That''s it! That''s the reason!' and movie_title = 'Moonstruck'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'That''s it! That''s the reason!' and movie_title = 'Moonstruck';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'The bitch hit me with a toaster! I love a girl with spirit.', 'Scrooged', 1988, 'Comedy', '1980s', 'Francis Xavier "Frank" Cross', 'Bill Murray', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'The bitch hit me with a toaster! I love a girl with spirit.' and movie_title = 'Scrooged'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'The bitch hit me with a toaster! I love a girl with spirit.' and movie_title = 'Scrooged';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'No, our favorite game there is football, but I believe you call it SOCCER!!!', 'Coming to America', 1988, 'Comedy', '1980s', 'Prince Akeem', 'Eddie Murphy', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'No, our favorite game there is football, but I believe you call it SOCCER!!!' and movie_title = 'Coming to America'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'No, our favorite game there is football, but I believe you call it SOCCER!!!' and movie_title = 'Coming to America';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Eddie, Eddie, Eddie, I swear to God, don''t start with me now or I will shoot him and I will dump him in a fuckin'' swamp!', 'Midnight Run', 1988, 'Comedy', '1980s', 'Jack Walsh', 'Robert De Niro', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Eddie, Eddie, Eddie, I swear to God, don''t start with me now or I will shoot him and I will dump him in a fuckin'' swamp!' and movie_title = 'Midnight Run'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Eddie, Eddie, Eddie, I swear to God, don''t start with me now or I will shoot him and I will dump him in a fuckin'' swamp!' and movie_title = 'Midnight Run';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'What do you mean, no? He was correct; if a slave decks a Roman citizen, the slave is lion-chow!', 'History of the World, Part I', 1981, 'Comedy', '1980s', 'Roman officer', 'Paul Mazursky', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'What do you mean, no? He was correct; if a slave decks a Roman citizen, the slave is lion-chow!' and movie_title = 'History of the World, Part I'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'What do you mean, no? He was correct; if a slave decks a Roman citizen, the slave is lion-chow!' and movie_title = 'History of the World, Part I';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Up North in the Never Never / Where the land is harsh and bare / Lives a mighty hunter named Mick Dundee / Who can dance like Fred Astaire!', 'Crocodile Dundee', 1986, 'Comedy', '1980s', 'Michael J. ''Crocodile'' Dundee', 'Paul Hogan', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Up North in the Never Never / Where the land is harsh and bare / Lives a mighty hunter named Mick Dundee / Who can dance like Fred Astaire!' and movie_title = 'Crocodile Dundee'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Up North in the Never Never / Where the land is harsh and bare / Lives a mighty hunter named Mick Dundee / Who can dance like Fred Astaire!' and movie_title = 'Crocodile Dundee';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'My husband worships the ground I walk on! When he hears about this, he will explode!', 'Ruthless People', 1986, 'Comedy', '1980s', 'Barbara Stone', 'Bette Midler', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'My husband worships the ground I walk on! When he hears about this, he will explode!' and movie_title = 'Ruthless People'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'My husband worships the ground I walk on! When he hears about this, he will explode!' and movie_title = 'Ruthless People';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You know, I must really like you, because I don''t like horses and I hate guns!', 'Spies Like Us', 1985, 'Comedy', '1980s', 'Austin Millbarge', 'Dan Aykroyd', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You know, I must really like you, because I don''t like horses and I hate guns!' and movie_title = 'Spies Like Us'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'You know, I must really like you, because I don''t like horses and I hate guns!' and movie_title = 'Spies Like Us';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I wouldn''t sell my bike for all the money in the world. Not for 100 billion-million-TRILLION dollars!', 'Pee-wee''s Big Adventure', 1985, 'Comedy', '1980s', 'Pee-wee Herman', 'Paul Reubens', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I wouldn''t sell my bike for all the money in the world. Not for 100 billion-million-TRILLION dollars!' and movie_title = 'Pee-wee''s Big Adventure'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'I wouldn''t sell my bike for all the money in the world. Not for 100 billion-million-TRILLION dollars!' and movie_title = 'Pee-wee''s Big Adventure';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Sea Point Park? Way to go, Josh!', 'Big', 1988, 'Comedy', '1980s', 'Billy Kopecki', 'Jared Rushton', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Sea Point Park? Way to go, Josh!' and movie_title = 'Big'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Sea Point Park? Way to go, Josh!' and movie_title = 'Big';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''m tellin'' you, baby, they kicked your little ass there! Boy, they whooped yer hide real good!', 'A Fish Called Wanda', 1988, 'Comedy', '1980s', 'Archie Leach', 'John Cleese', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''m tellin'' you, baby, they kicked your little ass there! Boy, they whooped yer hide real good!' and movie_title = 'A Fish Called Wanda'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'I''m tellin'' you, baby, they kicked your little ass there! Boy, they whooped yer hide real good!' and movie_title = 'A Fish Called Wanda';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'We have six witnesses that say you broke in and started tearing up the place, then jumped out the window!', 'Beverly Hills Cop', 1984, 'Comedy', '1980s', 'Sergeant John Taggart', 'John Ashton', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'We have six witnesses that say you broke in and started tearing up the place, then jumped out the window!' and movie_title = 'Beverly Hills Cop'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'We have six witnesses that say you broke in and started tearing up the place, then jumped out the window!' and movie_title = 'Beverly Hills Cop';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'DOES THIS LOOK INANIMATE TO YOU, PUNK?! If I can talk and I can move, who''s to say I can''t do anything I want?!', 'Little Shop of Horrors', 1986, 'Comedy', '1980s', 'The voice of Audrey II', 'Levi Stubbs', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'DOES THIS LOOK INANIMATE TO YOU, PUNK?! If I can talk and I can move, who''s to say I can''t do anything I want?!' and movie_title = 'Little Shop of Horrors'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'DOES THIS LOOK INANIMATE TO YOU, PUNK?! If I can talk and I can move, who''s to say I can''t do anything I want?!' and movie_title = 'Little Shop of Horrors';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'They''re not gonna catch us! We''re on a mission from God!', 'The Blues Brothers', 1980, 'Comedy', '1980s', 'Elwood Blues', 'Dan Aykroyd', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'They''re not gonna catch us! We''re on a mission from God!' and movie_title = 'The Blues Brothers'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'They''re not gonna catch us! We''re on a mission from God!' and movie_title = 'The Blues Brothers';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'He''s got you for poisoning him, and me for roping him, and you for acting like he was first prize at a turkey shoot!', '9 to 5', 1980, 'Comedy', '1980s', 'Doralee Rhodes', 'Dolly Parton', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'He''s got you for poisoning him, and me for roping him, and you for acting like he was first prize at a turkey shoot!' and movie_title = '9 to 5'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'He''s got you for poisoning him, and me for roping him, and you for acting like he was first prize at a turkey shoot!' and movie_title = '9 to 5';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'That is why I have got to catch him this time. To show these kids that the example he sets is a first-class ticket to nowhere.', 'Ferris Bueller''s Day Off', 1986, 'Comedy', '1980s', 'Ed Rooney', 'Jeffrey Jones', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'That is why I have got to catch him this time. To show these kids that the example he sets is a first-class ticket to nowhere.' and movie_title = 'Ferris Bueller''s Day Off'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'That is why I have got to catch him this time. To show these kids that the example he sets is a first-class ticket to nowhere.' and movie_title = 'Ferris Bueller''s Day Off';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Tomorrow I will take fifty men with me, find these three gringos, open their stomachs, grab their intestines, and squeeze the shit out of them!', 'Three Amigos', 1986, 'Comedy', '1980s', 'El Guapo', 'Alfonso Arau', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Tomorrow I will take fifty men with me, find these three gringos, open their stomachs, grab their intestines, and squeeze the shit out of them!' and movie_title = 'Three Amigos'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Tomorrow I will take fifty men with me, find these three gringos, open their stomachs, grab their intestines, and squeeze the shit out of them!' and movie_title = 'Three Amigos';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'That is why we need Eddie Van Halen!', 'Bill & Ted''s Excellent Adventure', 1989, 'Comedy', '1980s', 'Bill S. Preston', 'Alex Winter', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'That is why we need Eddie Van Halen!' and movie_title = 'Bill & Ted''s Excellent Adventure'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'That is why we need Eddie Van Halen!' and movie_title = 'Bill & Ted''s Excellent Adventure';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You''ll get nothing and like it!', 'Caddyshack', 1980, 'Comedy', '1980s', 'Judge Elihu Smails', 'Ted Knight', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You''ll get nothing and like it!' and movie_title = 'Caddyshack'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'You''ll get nothing and like it!' and movie_title = 'Caddyshack';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well let''s go! We''ll run the pictures!', 'Fletch', 1985, 'Comedy', '1980s', 'Frank Walker', 'Richard Libertini', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well let''s go! We''ll run the pictures!' and movie_title = 'Fletch'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Well let''s go! We''ll run the pictures!' and movie_title = 'Fletch';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'They didn''t move into a new house!', 'National Lampoon''s Christmas Vacation', 1989, 'Comedy', '1980s', 'Uncle Lewis', 'William Hickey', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'They didn''t move into a new house!' and movie_title = 'National Lampoon''s Christmas Vacation'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'They didn''t move into a new house!' and movie_title = 'National Lampoon''s Christmas Vacation';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well, wait a minute, that changes everything!', 'Broadcast News', 1987, 'Comedy', '1980s', 'Aaron Altman', 'Albert Brooks', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well, wait a minute, that changes everything!' and movie_title = 'Broadcast News'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Well, wait a minute, that changes everything!' and movie_title = 'Broadcast News';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'They wasn''t no friends of mine, Coleman. Just a bunch''a freeloaders treatin'' my house like it was a goddamn zoo.', 'Trading Places', 1983, 'Comedy', '1980s', 'Billy Ray Valentine', 'Eddie Murphy', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'They wasn''t no friends of mine, Coleman. Just a bunch''a freeloaders treatin'' my house like it was a goddamn zoo.' and movie_title = 'Trading Places'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'They wasn''t no friends of mine, Coleman. Just a bunch''a freeloaders treatin'' my house like it was a goddamn zoo.' and movie_title = 'Trading Places';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yeah, well be sure to take pride in some of that FAT, Porky!', 'Mr. Mom', 1983, 'Comedy', '1980s', 'Caroline Butler', 'Teri Garr', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yeah, well be sure to take pride in some of that FAT, Porky!' and movie_title = 'Mr. Mom'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Yeah, well be sure to take pride in some of that FAT, Porky!' and movie_title = 'Mr. Mom';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I think it''s really good!', 'Roxanne', 1987, 'Comedy', '1980s', 'Chris McConnell', 'Rick Rossovich', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I think it''s really good!' and movie_title = 'Roxanne'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'I think it''s really good!' and movie_title = 'Roxanne';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Try to imagine all life as you know it stopping instantaneously, and every molecule in your body exploding at the speed of light.', 'Ghostbusters', 1984, 'Comedy', '1980s', 'Dr. Egon Spengler', 'Harold Ramis', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Try to imagine all life as you know it stopping instantaneously, and every molecule in your body exploding at the speed of light.' and movie_title = 'Ghostbusters'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Try to imagine all life as you know it stopping instantaneously, and every molecule in your body exploding at the speed of light.' and movie_title = 'Ghostbusters';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Do you ever have a single thought that originates from above the waist?', 'Dirty Rotten Scoundrels', 1988, 'Comedy', '1980s', 'Lawrence Jamieson', 'Michael Caine', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Do you ever have a single thought that originates from above the waist?' and movie_title = 'Dirty Rotten Scoundrels'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Do you ever have a single thought that originates from above the waist?' and movie_title = 'Dirty Rotten Scoundrels';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'For the first time in my life, I''m... pissed off!', 'Twins', 1988, 'Comedy', '1980s', 'Julius Benedict', 'Arnold Schwarzenegger', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'For the first time in my life, I''m... pissed off!' and movie_title = 'Twins'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'For the first time in my life, I''m... pissed off!' and movie_title = 'Twins';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'This is 1982, Bobbi, c''mon!', 'This Is Spinal Tap', 1984, 'Comedy', '1980s', 'Ian Faith', 'Tony Hendra', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'This is 1982, Bobbi, c''mon!' and movie_title = 'This Is Spinal Tap'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'This is 1982, Bobbi, c''mon!' and movie_title = 'This Is Spinal Tap';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I hired you to help me start a war. It''s a prestigious line of work with a long and glorious tradition!', 'The Princess Bride', 1987, 'Comedy', '1980s', 'Vizzini', 'Wallace Shawn', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I hired you to help me start a war. It''s a prestigious line of work with a long and glorious tradition!' and movie_title = 'The Princess Bride'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'I hired you to help me start a war. It''s a prestigious line of work with a long and glorious tradition!' and movie_title = 'The Princess Bride';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'All right, Madison, now this is getting scary. If you don''t open this door, I''m going to break it down!', 'Splash', 1984, 'Comedy', '1980s', 'Allen Bauer', 'Tom Hanks', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'All right, Madison, now this is getting scary. If you don''t open this door, I''m going to break it down!' and movie_title = 'Splash'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'All right, Madison, now this is getting scary. If you don''t open this door, I''m going to break it down!' and movie_title = 'Splash';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Gran, this isn''t mine. I don''t watch this!', 'Parenthood', 1989, 'Comedy', '1980s', 'Helen Buckman-Lampkin', 'Dianne Wiest', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Gran, this isn''t mine. I don''t watch this!' and movie_title = 'Parenthood'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Gran, this isn''t mine. I don''t watch this!' and movie_title = 'Parenthood';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Bears got a great team this year. They''re gonna go all the way.', 'Planes, Trains and Automobiles', 1987, 'Comedy', '1980s', 'Neal Page', 'Steve Martin', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Bears got a great team this year. They''re gonna go all the way.' and movie_title = 'Planes, Trains and Automobiles'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Bears got a great team this year. They''re gonna go all the way.' and movie_title = 'Planes, Trains and Automobiles';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'We''re not just doing it for money...We''re doing it for a shitload of money!', 'Spaceballs', 1987, 'Comedy', '1980s', 'Lone Starr', 'Bill Pullman', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'We''re not just doing it for money...We''re doing it for a shitload of money!' and movie_title = 'Spaceballs'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'We''re not just doing it for money...We''re doing it for a shitload of money!' and movie_title = 'Spaceballs';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You''re the gourmet around here, Ed! No meat in this?', 'National Lampoon''s Vacation', 1983, 'Comedy', '1980s', 'Clark Griswold', 'Chevy Chase', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You''re the gourmet around here, Ed! No meat in this?' and movie_title = 'National Lampoon''s Vacation'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'You''re the gourmet around here, Ed! No meat in this?' and movie_title = 'National Lampoon''s Vacation';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Scotch on the rocks. And I mean ice!', 'Who Framed Roger Rabbit', 1988, 'Comedy', '1980s', 'Eddie Valiant', 'Bob Hoskins', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Scotch on the rocks. And I mean ice!' and movie_title = 'Who Framed Roger Rabbit'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Scotch on the rocks. And I mean ice!' and movie_title = 'Who Framed Roger Rabbit';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'C''mon I''m getting mad Bob. Yo, Bobby!!', 'Uncle Buck', 1989, 'Comedy', '1980s', 'Buck Russell', 'John Candy', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'C''mon I''m getting mad Bob. Yo, Bobby!!' and movie_title = 'Uncle Buck'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'C''mon I''m getting mad Bob. Yo, Bobby!!' and movie_title = 'Uncle Buck';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'No. I don''t have the right shoes for it, I don''t like the way the horizontal lines make me look too hippy, and it cuts me across the bust.', 'Tootsie', 1982, 'Comedy', '1980s', 'Michael Dorsey', 'Dustin Hoffman', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'No. I don''t have the right shoes for it, I don''t like the way the horizontal lines make me look too hippy, and it cuts me across the bust.' and movie_title = 'Tootsie'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'No. I don''t have the right shoes for it, I don''t like the way the horizontal lines make me look too hippy, and it cuts me across the bust.' and movie_title = 'Tootsie';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'We could go to my apartment. You could see how the other half lives.', 'Moonstruck', 1987, 'Comedy', '1980s', 'Perry', 'John Mahoney', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'We could go to my apartment. You could see how the other half lives.' and movie_title = 'Moonstruck'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'We could go to my apartment. You could see how the other half lives.' and movie_title = 'Moonstruck';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, well, that''s a really nice attitude on Christmas Eve!', 'Scrooged', 1988, 'Comedy', '1980s', 'Claire Phillips', 'Karen Allen', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, well, that''s a really nice attitude on Christmas Eve!' and movie_title = 'Scrooged'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Oh, well, that''s a really nice attitude on Christmas Eve!' and movie_title = 'Scrooged';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Fuck you, fuck you, and fuck you! Who''s next?', 'Coming to America', 1988, 'Comedy', '1980s', 'Clarence', 'Eddie Murphy', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Fuck you, fuck you, and fuck you! Who''s next?' and movie_title = 'Coming to America'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Fuck you, fuck you, and fuck you! Who''s next?' and movie_title = 'Coming to America';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Fuck the bus! I wanna know what happened to the goddamn plane!', 'Midnight Run', 1988, 'Comedy', '1980s', 'Eddie Moscone', 'Joe Pantoliano', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Fuck the bus! I wanna know what happened to the goddamn plane!' and movie_title = 'Midnight Run'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Fuck the bus! I wanna know what happened to the goddamn plane!' and movie_title = 'Midnight Run';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I have come on the most urgent of business. It is said that the people are revolting!', 'History of the World, Part I', 1981, 'Comedy', '1980s', 'Count de Monet', 'Harvey Korman', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I have come on the most urgent of business. It is said that the people are revolting!' and movie_title = 'History of the World, Part I'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'I have come on the most urgent of business. It is said that the people are revolting!' and movie_title = 'History of the World, Part I';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'No wonder you have so many accidents around here, the steering wheel''s on the wrong side of the car!', 'Crocodile Dundee', 1986, 'Comedy', '1980s', 'Michael J. ''Crocodile'' Dundee', 'Paul Hogan', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'No wonder you have so many accidents around here, the steering wheel''s on the wrong side of the car!' and movie_title = 'Crocodile Dundee'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'No wonder you have so many accidents around here, the steering wheel''s on the wrong side of the car!' and movie_title = 'Crocodile Dundee';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh my God! I''ve been kidnapped by Huey and Dewey!', 'Ruthless People', 1986, 'Comedy', '1980s', 'Barbara Stone', 'Bette Midler', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh my God! I''ve been kidnapped by Huey and Dewey!' and movie_title = 'Ruthless People'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Oh my God! I''ve been kidnapped by Huey and Dewey!' and movie_title = 'Ruthless People';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well... wouldn''t you feel more comfortable being fully relieved of any excess fluids that might be building up immediately, now?', 'Spies Like Us', 1985, 'Comedy', '1980s', 'Austin Millbarge', 'Dan Aykroyd', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well... wouldn''t you feel more comfortable being fully relieved of any excess fluids that might be building up immediately, now?' and movie_title = 'Spies Like Us'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Well... wouldn''t you feel more comfortable being fully relieved of any excess fluids that might be building up immediately, now?' and movie_title = 'Spies Like Us';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Go ahead and scream your head off! We''re MILES from where anyone can hear you!', 'Pee-wee''s Big Adventure', 1985, 'Comedy', '1980s', 'Pee-wee Herman', 'Paul Reubens', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Go ahead and scream your head off! We''re MILES from where anyone can hear you!' and movie_title = 'Pee-wee''s Big Adventure'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Go ahead and scream your head off! We''re MILES from where anyone can hear you!' and movie_title = 'Pee-wee''s Big Adventure';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Josh, you heard your mother!', 'Big', 1988, 'Comedy', '1980s', 'Mr. Baskin', 'Josh Clark', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Josh, you heard your mother!' and movie_title = 'Big'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Josh, you heard your mother!' and movie_title = 'Big';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You''re the vulgarian, you fuck!', 'A Fish Called Wanda', 1988, 'Comedy', '1980s', 'Otto', 'Kevin Kline', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You''re the vulgarian, you fuck!' and movie_title = 'A Fish Called Wanda'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'You''re the vulgarian, you fuck!' and movie_title = 'A Fish Called Wanda';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Don''t do a DAMN thing; it''s Rand''s case. Yo'' ass is SKATING on thin ice as it is!', 'Beverly Hills Cop', 1984, 'Comedy', '1980s', 'Inspector Douglas Todd', 'Gil Hill', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Don''t do a DAMN thing; it''s Rand''s case. Yo'' ass is SKATING on thin ice as it is!' and movie_title = 'Beverly Hills Cop'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Don''t do a DAMN thing; it''s Rand''s case. Yo'' ass is SKATING on thin ice as it is!' and movie_title = 'Beverly Hills Cop';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'We''re not talking about one hungry plant here. We''re talking about world conquest!', 'Little Shop of Horrors', 1986, 'Comedy', '1980s', 'Seymour Krelborn', 'Rick Moranis', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'We''re not talking about one hungry plant here. We''re talking about world conquest!' and movie_title = 'Little Shop of Horrors'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'We''re not talking about one hungry plant here. We''re talking about world conquest!' and movie_title = 'Little Shop of Horrors';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Cut it out, you fat penguin! Fuck this noise, man!', 'The Blues Brothers', 1980, 'Comedy', '1980s', 'Elwood Blues', 'Dan Aykroyd', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Cut it out, you fat penguin! Fuck this noise, man!' and movie_title = 'The Blues Brothers'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Cut it out, you fat penguin! Fuck this noise, man!' and movie_title = 'The Blues Brothers';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''m no fool, I''ve killed the boss! Do you think they''re not gonna fire me for a thing like that?', '9 to 5', 1980, 'Comedy', '1980s', 'Violet Newstead', 'Lily Tomlin', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''m no fool, I''ve killed the boss! Do you think they''re not gonna fire me for a thing like that?' and movie_title = '9 to 5'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'I''m no fool, I''ve killed the boss! Do you think they''re not gonna fire me for a thing like that?' and movie_title = '9 to 5';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yeah, that''s right, just, uh, roll her old bones on over here, and I''ll dig up your daughter. You know, that''s school policy.', 'Ferris Bueller''s Day Off', 1986, 'Comedy', '1980s', 'Ed Rooney', 'Jeffrey Jones', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yeah, that''s right, just, uh, roll her old bones on over here, and I''ll dig up your daughter. You know, that''s school policy.' and movie_title = 'Ferris Bueller''s Day Off'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Yeah, that''s right, just, uh, roll her old bones on over here, and I''ll dig up your daughter. You know, that''s school policy.' and movie_title = 'Ferris Bueller''s Day Off';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'We have many beautiful piñatas for your birthday celebration, each one filled with little surprises!', 'Three Amigos', 1986, 'Comedy', '1980s', 'Jefe', 'Tony Plana', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'We have many beautiful piñatas for your birthday celebration, each one filled with little surprises!' and movie_title = 'Three Amigos'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'We have many beautiful piñatas for your birthday celebration, each one filled with little surprises!' and movie_title = 'Three Amigos';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I am a lawyer, you know!', 'Bill & Ted''s Excellent Adventure', 1989, 'Comedy', '1980s', 'Abraham Lincoln', 'Robert V. Barron', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I am a lawyer, you know!' and movie_title = 'Bill & Ted''s Excellent Adventure'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'I am a lawyer, you know!' and movie_title = 'Bill & Ted''s Excellent Adventure';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yes, sir! I''m your pal!', 'Caddyshack', 1980, 'Comedy', '1980s', 'Danny Noonan', 'Michael O''Keefe', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yes, sir! I''m your pal!' and movie_title = 'Caddyshack'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Yes, sir! I''m your pal!' and movie_title = 'Caddyshack';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You know, it''s an odd name, Babar...I don''t recall seeing it on the club register.', 'Fletch', 1985, 'Comedy', '1980s', 'Dr. Joseph Dolan', 'M. Emmet Walsh', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You know, it''s an odd name, Babar...I don''t recall seeing it on the club register.' and movie_title = 'Fletch'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'You know, it''s an odd name, Babar...I don''t recall seeing it on the club register.' and movie_title = 'Fletch';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Aunt Bethany, why don''t you go with Frances and Catherine into the living room and say hello to everybody?', 'National Lampoon''s Christmas Vacation', 1989, 'Comedy', '1980s', 'Ellen Griswold', 'Beverly D''Angelo', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Aunt Bethany, why don''t you go with Frances and Catherine into the living room and say hello to everybody?' and movie_title = 'National Lampoon''s Christmas Vacation'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Aunt Bethany, why don''t you go with Frances and Catherine into the living room and say hello to everybody?' and movie_title = 'National Lampoon''s Christmas Vacation';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'And in the middle of all this, I started to think about the one thing that makes me feel really good and makes immediate sense... and it''s you.', 'Broadcast News', 1987, 'Comedy', '1980s', 'Aaron Altman', 'Albert Brooks', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'And in the middle of all this, I started to think about the one thing that makes me feel really good and makes immediate sense... and it''s you.' and movie_title = 'Broadcast News'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'And in the middle of all this, I started to think about the one thing that makes me feel really good and makes immediate sense... and it''s you.' and movie_title = 'Broadcast News';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'That''s called the quart of blood technique. You do that, a quart of blood will drop out of a person''s body.', 'Trading Places', 1983, 'Comedy', '1980s', 'Billy Ray Valentine', 'Eddie Murphy', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'That''s called the quart of blood technique. You do that, a quart of blood will drop out of a person''s body.' and movie_title = 'Trading Places'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'That''s called the quart of blood technique. You do that, a quart of blood will drop out of a person''s body.' and movie_title = 'Trading Places';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You yell at my kid like that again, I''m knockin'' you out!', 'Mr. Mom', 1983, 'Comedy', '1980s', 'Jack Butler', 'Michael Keaton', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You yell at my kid like that again, I''m knockin'' you out!' and movie_title = 'Mr. Mom'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'You yell at my kid like that again, I''m knockin'' you out!' and movie_title = 'Mr. Mom';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'When you''re getting love letters, you don''t go around trying to compare the signature to the handwriting.', 'Roxanne', 1987, 'Comedy', '1980s', 'Roxanne Kowalski', 'Daryl Hannah', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'When you''re getting love letters, you don''t go around trying to compare the signature to the handwriting.' and movie_title = 'Roxanne'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'When you''re getting love letters, you don''t go around trying to compare the signature to the handwriting.' and movie_title = 'Roxanne';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Why worry? Each one of us is wearing an unlicensed nuclear accelerator on his back.', 'Ghostbusters', 1984, 'Comedy', '1980s', 'Dr. Peter Venkman', 'Bill Murray', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Why worry? Each one of us is wearing an unlicensed nuclear accelerator on his back.' and movie_title = 'Ghostbusters'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Why worry? Each one of us is wearing an unlicensed nuclear accelerator on his back.' and movie_title = 'Ghostbusters';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'A poacher who shoots at rabbits may scare big game away.', 'Dirty Rotten Scoundrels', 1988, 'Comedy', '1980s', 'Lawrence Jamieson', 'Michael Caine', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'A poacher who shoots at rabbits may scare big game away.' and movie_title = 'Dirty Rotten Scoundrels'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'A poacher who shoots at rabbits may scare big game away.' and movie_title = 'Dirty Rotten Scoundrels';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Money talks and bullshit walks!', 'Twins', 1988, 'Comedy', '1980s', 'Vincent Benedict', 'Danny DeVito', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Money talks and bullshit walks!' and movie_title = 'Twins'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Money talks and bullshit walks!' and movie_title = 'Twins';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I believe virtually everything I read, and I think that is what makes me more of a selective human than someone who doesn''t believe anything.', 'This Is Spinal Tap', 1984, 'Comedy', '1980s', 'David St. Hubbins', 'Michael McKean', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I believe virtually everything I read, and I think that is what makes me more of a selective human than someone who doesn''t believe anything.' and movie_title = 'This Is Spinal Tap'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'I believe virtually everything I read, and I think that is what makes me more of a selective human than someone who doesn''t believe anything.' and movie_title = 'This Is Spinal Tap';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You never said anything about killing anyone?!', 'The Princess Bride', 1987, 'Comedy', '1980s', 'Fezzik', 'André the Giant', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You never said anything about killing anyone?!' and movie_title = 'The Princess Bride'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'You never said anything about killing anyone?!' and movie_title = 'The Princess Bride';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'She''s not coming! What, do you want your money back?!', 'Splash', 1984, 'Comedy', '1980s', 'Allen Bauer', 'Tom Hanks', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'She''s not coming! What, do you want your money back?!' and movie_title = 'Splash'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'She''s not coming! What, do you want your money back?!' and movie_title = 'Splash';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Up, down, up, down. Oh, what a ride!', 'Parenthood', 1989, 'Comedy', '1980s', 'Grandma', 'Helen Shaw', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Up, down, up, down. Oh, what a ride!' and movie_title = 'Parenthood'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Up, down, up, down. Oh, what a ride!' and movie_title = 'Parenthood';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'But, uh, after all is said and done, you did get me home.', 'Planes, Trains and Automobiles', 1987, 'Comedy', '1980s', 'Neal Page', 'Steve Martin', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'But, uh, after all is said and done, you did get me home.' and movie_title = 'Planes, Trains and Automobiles'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'But, uh, after all is said and done, you did get me home.' and movie_title = 'Planes, Trains and Automobiles';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'There''s only one man who would dare give me the raspberry: Lone Starr!', 'Spaceballs', 1987, 'Comedy', '1980s', 'Dark Helmet', 'Rick Moranis', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'There''s only one man who would dare give me the raspberry: Lone Starr!' and movie_title = 'Spaceballs'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'There''s only one man who would dare give me the raspberry: Lone Starr!' and movie_title = 'Spaceballs';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'The idea of a family vacation is to be together as a family. On a plane, you put on earphones and you''re lost in your own world.', 'National Lampoon''s Vacation', 1983, 'Comedy', '1980s', 'Clark Griswold', 'Chevy Chase', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'The idea of a family vacation is to be together as a family. On a plane, you put on earphones and you''re lost in your own world.' and movie_title = 'National Lampoon''s Vacation'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'The idea of a family vacation is to be together as a family. On a plane, you put on earphones and you''re lost in your own world.' and movie_title = 'National Lampoon''s Vacation';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, my God! It''s DIP!!!', 'Who Framed Roger Rabbit', 1988, 'Comedy', '1980s', 'Jessica Rabbit', 'Kathleen Turner', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, my God! It''s DIP!!!' and movie_title = 'Who Framed Roger Rabbit'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Oh, my God! It''s DIP!!!' and movie_title = 'Who Framed Roger Rabbit';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Hey, Mom. Next time you take off in the middle of the night, why don''t you hire a murderer to watch the house?', 'Uncle Buck', 1989, 'Comedy', '1980s', 'Tia Russell', 'Jean Louisa Kelly', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Hey, Mom. Next time you take off in the middle of the night, why don''t you hire a murderer to watch the house?' and movie_title = 'Uncle Buck'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Hey, Mom. Next time you take off in the middle of the night, why don''t you hire a murderer to watch the house?' and movie_title = 'Uncle Buck';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I think I''m gonna give every nurse on this floor an electric cattle prod, and just instruct them to just zap him in his badoobies.', 'Tootsie', 1982, 'Comedy', '1980s', 'Dorothy Michaels', 'Dustin Hoffman', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I think I''m gonna give every nurse on this floor an electric cattle prod, and just instruct them to just zap him in his badoobies.' and movie_title = 'Tootsie'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'I think I''m gonna give every nurse on this floor an electric cattle prod, and just instruct them to just zap him in his badoobies.' and movie_title = 'Tootsie';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Bring me the big knife, I''m gonna cut my throat.', 'Moonstruck', 1987, 'Comedy', '1980s', 'Ronny Cammareri', 'Nicolas Cage', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Bring me the big knife, I''m gonna cut my throat.' and movie_title = 'Moonstruck'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Bring me the big knife, I''m gonna cut my throat.' and movie_title = 'Moonstruck';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'No, you are a hallucination, brought on by alcohol. Russian Vodka, poisoned by Chernobyl.', 'Scrooged', 1988, 'Comedy', '1980s', 'Francis Xavier "Frank" Cross', 'Bill Murray', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'No, you are a hallucination, brought on by alcohol. Russian Vodka, poisoned by Chernobyl.' and movie_title = 'Scrooged'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'No, you are a hallucination, brought on by alcohol. Russian Vodka, poisoned by Chernobyl.' and movie_title = 'Scrooged';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yes, yes. Fuck you too!', 'Coming to America', 1988, 'Comedy', '1980s', 'Prince Akeem', 'Eddie Murphy', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yes, yes. Fuck you too!' and movie_title = 'Coming to America'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Yes, yes. Fuck you too!' and movie_title = 'Coming to America';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'What the - -YOU LIED TO ME FIRST!', 'Midnight Run', 1988, 'Comedy', '1980s', 'Jack Walsh', 'Robert De Niro', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'What the - -YOU LIED TO ME FIRST!' and movie_title = 'Midnight Run'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'What the - -YOU LIED TO ME FIRST!' and movie_title = 'Midnight Run';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Could you please step on the same foot at the same time?! My tits are falling off!', 'History of the World, Part I', 1981, 'Comedy', '1980s', 'Empress Nympho', 'Madeline Kahn', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Could you please step on the same foot at the same time?! My tits are falling off!' and movie_title = 'History of the World, Part I'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Could you please step on the same foot at the same time?! My tits are falling off!' and movie_title = 'History of the World, Part I';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, I''m sorry! you believe it will take your spirit away.', 'Crocodile Dundee', 1986, 'Comedy', '1980s', 'Sue Charlton', 'Linda Kozlowski', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, I''m sorry! you believe it will take your spirit away.' and movie_title = 'Crocodile Dundee'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Oh, I''m sorry! you believe it will take your spirit away.' and movie_title = 'Crocodile Dundee';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'So, if I look like his mother and you look like his father, this is what our son would look like. Pretty strong argument for birth control.', 'Ruthless People', 1986, 'Comedy', '1980s', 'Barbara Stone', 'Bette Midler', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'So, if I look like his mother and you look like his father, this is what our son would look like. Pretty strong argument for birth control.' and movie_title = 'Ruthless People'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'So, if I look like his mother and you look like his father, this is what our son would look like. Pretty strong argument for birth control.' and movie_title = 'Ruthless People';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'It''s a Sat Scrambler Terminal - sophisticated system for sending, scrambling, receiving and unscrambling satellite messages.', 'Spies Like Us', 1985, 'Comedy', '1980s', 'Austin Millbarge', 'Dan Aykroyd', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'It''s a Sat Scrambler Terminal - sophisticated system for sending, scrambling, receiving and unscrambling satellite messages.' and movie_title = 'Spies Like Us'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'It''s a Sat Scrambler Terminal - sophisticated system for sending, scrambling, receiving and unscrambling satellite messages.' and movie_title = 'Spies Like Us';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'What would I do with that old relic? I can have any bike in the world!', 'Pee-wee''s Big Adventure', 1985, 'Comedy', '1980s', 'Francis Buxton', 'Mark Holton', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'What would I do with that old relic? I can have any bike in the world!' and movie_title = 'Pee-wee''s Big Adventure'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'What would I do with that old relic? I can have any bike in the world!' and movie_title = 'Pee-wee''s Big Adventure';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Josh, take out the garbage!', 'Big', 1988, 'Comedy', '1980s', 'Mrs. Baskin', 'Mercedes Ruehl', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Josh, take out the garbage!' and movie_title = 'Big'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Josh, take out the garbage!' and movie_title = 'Big';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You make me feel free!', 'A Fish Called Wanda', 1988, 'Comedy', '1980s', 'Archie Leach', 'John Cleese', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You make me feel free!' and movie_title = 'A Fish Called Wanda'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'You make me feel free!' and movie_title = 'A Fish Called Wanda';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Hey, look, we''re talkin'' about a FRIEND OF MINE HERE!', 'Beverly Hills Cop', 1984, 'Comedy', '1980s', 'Axel Foley', 'Eddie Murphy', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Hey, look, we''re talkin'' about a FRIEND OF MINE HERE!' and movie_title = 'Beverly Hills Cop'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Hey, look, we''re talkin'' about a FRIEND OF MINE HERE!' and movie_title = 'Beverly Hills Cop';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''m just a mean, green mother from outer space and I''m bad!', 'Little Shop of Horrors', 1986, 'Comedy', '1980s', 'The voice of Audrey II', 'Levi Stubbs', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''m just a mean, green mother from outer space and I''m bad!' and movie_title = 'Little Shop of Horrors'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'I''m just a mean, green mother from outer space and I''m bad!' and movie_title = 'Little Shop of Horrors';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'And Jake! Shit, the Blues Brothers!', 'The Blues Brothers', 1980, 'Comedy', '1980s', 'Matt ''Guitar'' Murphy', '{{w|Matt Murphy}}', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'And Jake! Shit, the Blues Brothers!' and movie_title = 'The Blues Brothers'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'And Jake! Shit, the Blues Brothers!' and movie_title = 'The Blues Brothers';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Mr. Hart, Violet didn''t mean to kill you, she just accidently put rat poison in your coffee!', '9 to 5', 1980, 'Comedy', '1980s', 'Judy Bernly', 'Jane Fonda', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Mr. Hart, Violet didn''t mean to kill you, she just accidently put rat poison in your coffee!' and movie_title = '9 to 5'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Mr. Hart, Violet didn''t mean to kill you, she just accidently put rat poison in your coffee!' and movie_title = '9 to 5';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Are you also aware, Mrs. Bueller, that Ferris does not have what we consider to be an exemplary attendance record?', 'Ferris Bueller''s Day Off', 1986, 'Comedy', '1980s', 'Ed Rooney', 'Jeffrey Jones', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Are you also aware, Mrs. Bueller, that Ferris does not have what we consider to be an exemplary attendance record?' and movie_title = 'Ferris Bueller''s Day Off'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Are you also aware, Mrs. Bueller, that Ferris does not have what we consider to be an exemplary attendance record?' and movie_title = 'Ferris Bueller''s Day Off';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Not so fast, El Guapo! Or I''ll fill you so full of lead that you''ll be using your dick for a pencil!', 'Three Amigos', 1986, 'Comedy', '1980s', 'Lucky Day', 'Steve Martin', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Not so fast, El Guapo! Or I''ll fill you so full of lead that you''ll be using your dick for a pencil!' and movie_title = 'Three Amigos'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Not so fast, El Guapo! Or I''ll fill you so full of lead that you''ll be using your dick for a pencil!' and movie_title = 'Three Amigos';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'It is indeed a pleasure to introduce to you a gentleman we picked up in medieval Mongolia in the year 1269.', 'Bill & Ted''s Excellent Adventure', 1989, 'Comedy', '1980s', 'Bill S. Preston', 'Alex Winter', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'It is indeed a pleasure to introduce to you a gentleman we picked up in medieval Mongolia in the year 1269.' and movie_title = 'Bill & Ted''s Excellent Adventure'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'It is indeed a pleasure to introduce to you a gentleman we picked up in medieval Mongolia in the year 1269.' and movie_title = 'Bill & Ted''s Excellent Adventure';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'So I jump ship in Hong Kong and make my way over to Tibet, and I get on as a looper at a course over in the Himalayas.', 'Caddyshack', 1980, 'Comedy', '1980s', 'Carl Spackler', 'Bill Murray', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'So I jump ship in Hong Kong and make my way over to Tibet, and I get on as a looper at a course over in the Himalayas.' and movie_title = 'Caddyshack'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'So I jump ship in Hong Kong and make my way over to Tibet, and I get on as a looper at a course over in the Himalayas.' and movie_title = 'Caddyshack';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'One thousand just to listen. I don''t see how you can pass that up, Mister...?', 'Fletch', 1985, 'Comedy', '1980s', 'Alan Stanwyk', 'Tim Matheson', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'One thousand just to listen. I don''t see how you can pass that up, Mister...?' and movie_title = 'Fletch'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'One thousand just to listen. I don''t see how you can pass that up, Mister...?' and movie_title = 'Fletch';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Talk about pissing your money away. I hope you kids see what a silly waste of resources this was.', 'National Lampoon''s Christmas Vacation', 1989, 'Comedy', '1980s', 'Frances Smith', 'Doris Roberts', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Talk about pissing your money away. I hope you kids see what a silly waste of resources this was.' and movie_title = 'National Lampoon''s Christmas Vacation'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Talk about pissing your money away. I hope you kids see what a silly waste of resources this was.' and movie_title = 'National Lampoon''s Christmas Vacation';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'No, I think anyone who puckers up their lips and presses it against their boss'' buttocks and then smooches is an ass-kisser.', 'Broadcast News', 1987, 'Comedy', '1980s', 'Aaron Altman', 'Albert Brooks', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'No, I think anyone who puckers up their lips and presses it against their boss'' buttocks and then smooches is an ass-kisser.' and movie_title = 'Broadcast News'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'No, I think anyone who puckers up their lips and presses it against their boss'' buttocks and then smooches is an ass-kisser.' and movie_title = 'Broadcast News';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Didn''t I tell you that the phone in my limousine is busted, and I can''t get in contact with my bitches?', 'Trading Places', 1983, 'Comedy', '1980s', 'Billy Ray Valentine', 'Eddie Murphy', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Didn''t I tell you that the phone in my limousine is busted, and I can''t get in contact with my bitches?' and movie_title = 'Trading Places'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Didn''t I tell you that the phone in my limousine is busted, and I can''t get in contact with my bitches?' and movie_title = 'Trading Places';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Kenny, don''t paint your sister!', 'Mr. Mom', 1983, 'Comedy', '1980s', 'Jack Butler', 'Michael Keaton', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Kenny, don''t paint your sister!' and movie_title = 'Mr. Mom'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Kenny, don''t paint your sister!' and movie_title = 'Mr. Mom';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Only because you seduced me. I would have never gone to bed with him otherwise.', 'Roxanne', 1987, 'Comedy', '1980s', 'Roxanne Kowalski', 'Daryl Hannah', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Only because you seduced me. I would have never gone to bed with him otherwise.' and movie_title = 'Roxanne'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Only because you seduced me. I would have never gone to bed with him otherwise.' and movie_title = 'Roxanne';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''d call that a big yes. Uh, are you habitually using drugs, stimulants, alcohol?', 'Ghostbusters', 1984, 'Comedy', '1980s', 'Dr. Peter Venkman', 'Bill Murray', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''d call that a big yes. Uh, are you habitually using drugs, stimulants, alcohol?' and movie_title = 'Ghostbusters'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'I''d call that a big yes. Uh, are you habitually using drugs, stimulants, alcohol?' and movie_title = 'Ghostbusters';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Excuse me. May I go to the bathroom first?', 'Dirty Rotten Scoundrels', 1988, 'Comedy', '1980s', 'Freddy Benson', 'Steve Martin', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Excuse me. May I go to the bathroom first?' and movie_title = 'Dirty Rotten Scoundrels'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Excuse me. May I go to the bathroom first?' and movie_title = 'Dirty Rotten Scoundrels';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Due this morning. Come on!', 'Twins', 1988, 'Comedy', '1980s', 'Vincent Benedict', 'Danny DeVito', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Due this morning. Come on!' and movie_title = 'Twins'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Due this morning. Come on!' and movie_title = 'Twins';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Certainly, in the topsy-turvy world of heavy rock, having a good solid piece of wood in your hand is often useful.', 'This Is Spinal Tap', 1984, 'Comedy', '1980s', 'Ian Faith', 'Tony Hendra', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Certainly, in the topsy-turvy world of heavy rock, having a good solid piece of wood in your hand is often useful.' and movie_title = 'This Is Spinal Tap'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Certainly, in the topsy-turvy world of heavy rock, having a good solid piece of wood in your hand is often useful.' and movie_title = 'This Is Spinal Tap';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'No more rhymes now, I mean it!', 'The Princess Bride', 1987, 'Comedy', '1980s', 'Vizzini', 'Wallace Shawn', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'No more rhymes now, I mean it!' and movie_title = 'The Princess Bride'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'No more rhymes now, I mean it!' and movie_title = 'The Princess Bride';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Bartender! Another round for my friend and I here!', 'Splash', 1984, 'Comedy', '1980s', 'Freddie Bauer', 'John Candy', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Bartender! Another round for my friend and I here!' and movie_title = 'Splash'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Bartender! Another round for my friend and I here!' and movie_title = 'Splash';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'She needs a man now!', 'Parenthood', 1989, 'Comedy', '1980s', 'Grandma', 'Helen Shaw', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'She needs a man now!' and movie_title = 'Parenthood'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'She needs a man now!' and movie_title = 'Parenthood';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I really don''t care for the way you''re speaking to me.', 'Planes, Trains and Automobiles', 1987, 'Comedy', '1980s', 'Car Rental Agent', 'Edie McClurg', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I really don''t care for the way you''re speaking to me.' and movie_title = 'Planes, Trains and Automobiles'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'I really don''t care for the way you''re speaking to me.' and movie_title = 'Planes, Trains and Automobiles';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I told you never to call me on this wall! This is an unlisted wall!', 'Spaceballs', 1987, 'Comedy', '1980s', 'President Skroob', 'Mel Brooks', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I told you never to call me on this wall! This is an unlisted wall!' and movie_title = 'Spaceballs'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'I told you never to call me on this wall! This is an unlisted wall!' and movie_title = 'Spaceballs';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well, I didn''t want to ask you, Clark, you know, but could you maybe spare a little extra cash?', 'National Lampoon''s Vacation', 1983, 'Comedy', '1980s', 'Cousin Eddie', 'Randy Quaid', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well, I didn''t want to ask you, Clark, you know, but could you maybe spare a little extra cash?' and movie_title = 'National Lampoon''s Vacation'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Well, I didn''t want to ask you, Clark, you know, but could you maybe spare a little extra cash?' and movie_title = 'National Lampoon''s Vacation';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I just figured since you were the one who got my pal in trouble, you might want to help get him out. I can pay ya.', 'Who Framed Roger Rabbit', 1988, 'Comedy', '1980s', 'Baby Herman', 'Lou Hirsch', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I just figured since you were the one who got my pal in trouble, you might want to help get him out. I can pay ya.' and movie_title = 'Who Framed Roger Rabbit'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'I just figured since you were the one who got my pal in trouble, you might want to help get him out. I can pay ya.' and movie_title = 'Who Framed Roger Rabbit';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Chanice, I''ll be honest with you; if I could think of an excuse that you would buy, I''d use it.', 'Uncle Buck', 1989, 'Comedy', '1980s', 'Buck Russell', 'John Candy', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Chanice, I''ll be honest with you; if I could think of an excuse that you would buy, I''d use it.' and movie_title = 'Uncle Buck'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Chanice, I''ll be honest with you; if I could think of an excuse that you would buy, I''d use it.' and movie_title = 'Uncle Buck';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Because it''s a downer, that''s why. Because nobody wants to produce a play about a couple that moved back to Love Canal.', 'Tootsie', 1982, 'Comedy', '1980s', 'George Fields', 'Sydney Pollack', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Because it''s a downer, that''s why. Because nobody wants to produce a play about a couple that moved back to Love Canal.' and movie_title = 'Tootsie'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Because it''s a downer, that''s why. Because nobody wants to produce a play about a couple that moved back to Love Canal.' and movie_title = 'Tootsie';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'But why would a man need more than one woman?', 'Moonstruck', 1987, 'Comedy', '1980s', 'Rose Castorini', 'Olympia Dukakis', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'But why would a man need more than one woman?' and movie_title = 'Moonstruck'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'But why would a man need more than one woman?' and movie_title = 'Moonstruck';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You know what they say about people who treat other people bad on the way up?', 'Scrooged', 1988, 'Comedy', '1980s', 'James Cross', 'John Murray', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You know what they say about people who treat other people bad on the way up?' and movie_title = 'Scrooged'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'You know what they say about people who treat other people bad on the way up?' and movie_title = 'Scrooged';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'We will take the room!', 'Coming to America', 1988, 'Comedy', '1980s', 'Prince Akeem', 'Eddie Murphy', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'We will take the room!' and movie_title = 'Coming to America'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'We will take the room!' and movie_title = 'Coming to America';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I can''t keep you cuffed on a commercial flight, and I gotta check my gun with my luggage, but you fuck with me once and I''m gonna break your neck.', 'Midnight Run', 1988, 'Comedy', '1980s', 'Jack Walsh', 'Robert De Niro', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I can''t keep you cuffed on a commercial flight, and I gotta check my gun with my luggage, but you fuck with me once and I''m gonna break your neck.' and movie_title = 'Midnight Run'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'I can''t keep you cuffed on a commercial flight, and I gotta check my gun with my luggage, but you fuck with me once and I''m gonna break your neck.' and movie_title = 'Midnight Run';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Aha! But to fill the tub, behind curtain number two, treasure from the Orient!', 'History of the World, Part I', 1981, 'Comedy', '1980s', 'Marcus Vindictus', 'Shecky Greene', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Aha! But to fill the tub, behind curtain number two, treasure from the Orient!' and movie_title = 'History of the World, Part I'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Aha! But to fill the tub, behind curtain number two, treasure from the Orient!' and movie_title = 'History of the World, Part I';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Get on the right side of the road, you pelican!', 'Crocodile Dundee', 1986, 'Comedy', '1980s', 'Michael J. ''Crocodile'' Dundee', 'Paul Hogan', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Get on the right side of the road, you pelican!' and movie_title = 'Crocodile Dundee'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Get on the right side of the road, you pelican!' and movie_title = 'Crocodile Dundee';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well, what''s the problem? What is the ransom?', 'Ruthless People', 1986, 'Comedy', '1980s', 'Barbara Stone', 'Bette Midler', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well, what''s the problem? What is the ransom?' and movie_title = 'Ruthless People'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Well, what''s the problem? What is the ransom?' and movie_title = 'Ruthless People';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You mean you don''t feel a certain degree of urgent pressure on the inner wall of your bladder, now, right at this moment?', 'Spies Like Us', 1985, 'Comedy', '1980s', 'Austin Millbarge', 'Dan Aykroyd', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You mean you don''t feel a certain degree of urgent pressure on the inner wall of your bladder, now, right at this moment?' and movie_title = 'Spies Like Us'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'You mean you don''t feel a certain degree of urgent pressure on the inner wall of your bladder, now, right at this moment?' and movie_title = 'Spies Like Us';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Because I don''t make monkeys. I just train ''em!', 'Pee-wee''s Big Adventure', 1985, 'Comedy', '1980s', 'Pee-wee Herman', 'Paul Reubens', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Because I don''t make monkeys. I just train ''em!' and movie_title = 'Pee-wee''s Big Adventure'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Because I don''t make monkeys. I just train ''em!' and movie_title = 'Pee-wee''s Big Adventure';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yes, as well as Fisher Price and Worlds of Wonder. None of these places reported ever having a Josh Baskin on their payroll.', 'Big', 1988, 'Comedy', '1980s', 'Susan Lawrence', 'Elizabeth Perkins', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yes, as well as Fisher Price and Worlds of Wonder. None of these places reported ever having a Josh Baskin on their payroll.' and movie_title = 'Big'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Yes, as well as Fisher Price and Worlds of Wonder. None of these places reported ever having a Josh Baskin on their payroll.' and movie_title = 'Big';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You pompous, stuck-up, snot-nosed, English, giant, twerp, scumbag, fuck-face, dickhead, asshole.', 'A Fish Called Wanda', 1988, 'Comedy', '1980s', 'Otto', 'Kevin Kline', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You pompous, stuck-up, snot-nosed, English, giant, twerp, scumbag, fuck-face, dickhead, asshole.' and movie_title = 'A Fish Called Wanda'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'You pompous, stuck-up, snot-nosed, English, giant, twerp, scumbag, fuck-face, dickhead, asshole.' and movie_title = 'A Fish Called Wanda';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Because I was minding my own business. Where the fuck do you guys get off on arresting somebody for getting thrown out of a window?', 'Beverly Hills Cop', 1984, 'Comedy', '1980s', 'Axel Foley', 'Eddie Murphy', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Because I was minding my own business. Where the fuck do you guys get off on arresting somebody for getting thrown out of a window?' and movie_title = 'Beverly Hills Cop'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Because I was minding my own business. Where the fuck do you guys get off on arresting somebody for getting thrown out of a window?' and movie_title = 'Beverly Hills Cop';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Wait for me, Audrey. This is between me and the vegetable!', 'Little Shop of Horrors', 1986, 'Comedy', '1980s', 'Seymour Krelborn', 'Rick Moranis', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Wait for me, Audrey. This is between me and the vegetable!' and movie_title = 'Little Shop of Horrors'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Wait for me, Audrey. This is between me and the vegetable!' and movie_title = 'Little Shop of Horrors';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well...I got a couple of leads, a few phone numbers, but I mean, how many of them visited or even wrote you, huh?', 'The Blues Brothers', 1980, 'Comedy', '1980s', 'Elwood Blues', 'Dan Aykroyd', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well...I got a couple of leads, a few phone numbers, but I mean, how many of them visited or even wrote you, huh?' and movie_title = 'The Blues Brothers'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Well...I got a couple of leads, a few phone numbers, but I mean, how many of them visited or even wrote you, huh?' and movie_title = 'The Blues Brothers';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'And if I wanna have an affair, or play sex games, or do M&M''s, you can''t stop me!', '9 to 5', 1980, 'Comedy', '1980s', 'Judy Bernly', 'Jane Fonda', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'And if I wanna have an affair, or play sex games, or do M&M''s, you can''t stop me!' and movie_title = '9 to 5'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'And if I wanna have an affair, or play sex games, or do M&M''s, you can''t stop me!' and movie_title = '9 to 5';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'It''s alright, Grace, it''s Ferris Bueller, the little twerp. I''m gonna set a trap, and let him fall right into it.', 'Ferris Bueller''s Day Off', 1986, 'Comedy', '1980s', 'Ed Rooney', 'Jeffrey Jones', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'It''s alright, Grace, it''s Ferris Bueller, the little twerp. I''m gonna set a trap, and let him fall right into it.' and movie_title = 'Ferris Bueller''s Day Off'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'It''s alright, Grace, it''s Ferris Bueller, the little twerp. I''m gonna set a trap, and let him fall right into it.' and movie_title = 'Ferris Bueller''s Day Off';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well you slime eating dogs, you scum-sucking pigs, you sons of a motherless goat!', 'Three Amigos', 1986, 'Comedy', '1980s', 'Lucky Day', 'Steve Martin', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well you slime eating dogs, you scum-sucking pigs, you sons of a motherless goat!' and movie_title = 'Three Amigos'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Well you slime eating dogs, you scum-sucking pigs, you sons of a motherless goat!' and movie_title = 'Three Amigos';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Ted, it''s pointless to have a triumphant video before we have decent instruments.', 'Bill & Ted''s Excellent Adventure', 1989, 'Comedy', '1980s', 'Bill S. Preston', 'Alex Winter', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Ted, it''s pointless to have a triumphant video before we have decent instruments.' and movie_title = 'Bill & Ted''s Excellent Adventure'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Ted, it''s pointless to have a triumphant video before we have decent instruments.' and movie_title = 'Bill & Ted''s Excellent Adventure';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I have a little poem I''d like to read in honor of this occasion, if I may. Spaulding, get your foot off the boat.', 'Caddyshack', 1980, 'Comedy', '1980s', 'Judge Elihu Smails', 'Ted Knight', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I have a little poem I''d like to read in honor of this occasion, if I may. Spaulding, get your foot off the boat.' and movie_title = 'Caddyshack'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'I have a little poem I''d like to read in honor of this occasion, if I may. Spaulding, get your foot off the boat.' and movie_title = 'Caddyshack';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'If you reject the proposition, you keep the thousand - and your mouth shut.', 'Fletch', 1985, 'Comedy', '1980s', 'Alan Stanwyk', 'Tim Matheson', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'If you reject the proposition, you keep the thousand - and your mouth shut.' and movie_title = 'Fletch'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'If you reject the proposition, you keep the thousand - and your mouth shut.' and movie_title = 'Fletch';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I have nightmares about what he does in his bed alone when I''m not lying right next to him.', 'National Lampoon''s Christmas Vacation', 1989, 'Comedy', '1980s', 'Audrey Griswold', 'Juliette Lewis', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I have nightmares about what he does in his bed alone when I''m not lying right next to him.' and movie_title = 'National Lampoon''s Christmas Vacation'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'I have nightmares about what he does in his bed alone when I''m not lying right next to him.' and movie_title = 'National Lampoon''s Christmas Vacation';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Wouldn''t this be a great world if insecurity and desperation made us more attractive? If needy were a turn-on?', 'Broadcast News', 1987, 'Comedy', '1980s', 'Aaron Altman', 'Albert Brooks', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Wouldn''t this be a great world if insecurity and desperation made us more attractive? If needy were a turn-on?' and movie_title = 'Broadcast News'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Wouldn''t this be a great world if insecurity and desperation made us more attractive? If needy were a turn-on?' and movie_title = 'Broadcast News';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'By the way, food and rent aren''t the only things around here that cost money. You sleep on the couch.', 'Trading Places', 1983, 'Comedy', '1980s', 'Ophelia', 'Jamie Lee Curtis', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'By the way, food and rent aren''t the only things around here that cost money. You sleep on the couch.' and movie_title = 'Trading Places'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'By the way, food and rent aren''t the only things around here that cost money. You sleep on the couch.' and movie_title = 'Trading Places';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Me and my wife went to the movies the other day, we saw Rocky. While I''m watching it, I''m thinking ''This guy has taken some falls you know.', 'Mr. Mom', 1983, 'Comedy', '1980s', 'Jack Butler', 'Michael Keaton', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Me and my wife went to the movies the other day, we saw Rocky. While I''m watching it, I''m thinking ''This guy has taken some falls you know.' and movie_title = 'Mr. Mom'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Me and my wife went to the movies the other day, we saw Rocky. While I''m watching it, I''m thinking ''This guy has taken some falls you know.' and movie_title = 'Mr. Mom';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'None of us would. But you get there, and you feel yourself not staring.', 'Roxanne', 1987, 'Comedy', '1980s', 'Jerry', 'Damon Wayans', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'None of us would. But you get there, and you feel yourself not staring.' and movie_title = 'Roxanne'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'None of us would. But you get there, and you feel yourself not staring.' and movie_title = 'Roxanne';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well, that''s all right. We can just put it right back in there.', 'Ghostbusters', 1984, 'Comedy', '1980s', 'Dr. Peter Venkman', 'Bill Murray', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well, that''s all right. We can just put it right back in there.' and movie_title = 'Ghostbusters'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Well, that''s all right. We can just put it right back in there.' and movie_title = 'Ghostbusters';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You are the student. You get knowledge.', 'Dirty Rotten Scoundrels', 1988, 'Comedy', '1980s', 'Lawrence Jamieson', 'Michael Caine', '{"funny"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You are the student. You get knowledge.' and movie_title = 'Dirty Rotten Scoundrels'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'You are the student. You get knowledge.' and movie_title = 'Dirty Rotten Scoundrels';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'But you''re so good at it!', 'Twins', 1988, 'Comedy', '1980s', 'Vincent Benedict', 'Danny DeVito', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'But you''re so good at it!' and movie_title = 'Twins'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'But you''re so good at it!' and movie_title = 'Twins';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yeah, listen, we''d love to stand around and chat, but we''ve gotta... sit down in the lobby and wait for the limo.', 'This Is Spinal Tap', 1984, 'Comedy', '1980s', 'Terry Ladd', 'Howard Hesseman', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yeah, listen, we''d love to stand around and chat, but we''ve gotta... sit down in the lobby and wait for the limo.' and movie_title = 'This Is Spinal Tap'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Yeah, listen, we''d love to stand around and chat, but we''ve gotta... sit down in the lobby and wait for the limo.' and movie_title = 'This Is Spinal Tap';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Despite what you think, you will get caught. And when you are, the prince will see you all hanged.', 'The Princess Bride', 1987, 'Comedy', '1980s', 'Buttercup', 'Robin Wright', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Despite what you think, you will get caught. And when you are, the prince will see you all hanged.' and movie_title = 'The Princess Bride'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Despite what you think, you will get caught. And when you are, the prince will see you all hanged.' and movie_title = 'The Princess Bride';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'No, no, Freddie! I don''t want to get drunk!', 'Splash', 1984, 'Comedy', '1980s', 'Allen Bauer', 'Tom Hanks', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'No, no, Freddie! I don''t want to get drunk!' and movie_title = 'Splash'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'No, no, Freddie! I don''t want to get drunk!' and movie_title = 'Splash';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Gil, you have a good memory. Uh, was it yours or Helen''s or Susan''s wedding I got drunk at?', 'Parenthood', 1989, 'Comedy', '1980s', 'Frank Buckman', 'Jason Robards', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Gil, you have a good memory. Uh, was it yours or Helen''s or Susan''s wedding I got drunk at?' and movie_title = 'Parenthood'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Gil, you have a good memory. Uh, was it yours or Helen''s or Susan''s wedding I got drunk at?' and movie_title = 'Parenthood';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Do you feel this vehicle is safe for highway travel?', 'Planes, Trains and Automobiles', 1987, 'Comedy', '1980s', 'State Trooper', 'Michael McKean', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Do you feel this vehicle is safe for highway travel?' and movie_title = 'Planes, Trains and Automobiles'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Do you feel this vehicle is safe for highway travel?' and movie_title = 'Planes, Trains and Automobiles';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You know something, Princess? You''re ugly when you''re angry!', 'Spaceballs', 1987, 'Comedy', '1980s', 'Lone Starr', 'Bill Pullman', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You know something, Princess? You''re ugly when you''re angry!' and movie_title = 'Spaceballs'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'You know something, Princess? You''re ugly when you''re angry!' and movie_title = 'Spaceballs';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, it''s not so bad. Eddie says after the baby comes, I can quit one of my night jobs.', 'National Lampoon''s Vacation', 1983, 'Comedy', '1980s', 'Cousin Catherine', 'Miriam Flynn', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, it''s not so bad. Eddie says after the baby comes, I can quit one of my night jobs.' and movie_title = 'National Lampoon''s Vacation'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Oh, it''s not so bad. Eddie says after the baby comes, I can quit one of my night jobs.' and movie_title = 'National Lampoon''s Vacation';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'A laugh can be a very powerful thing. Why, sometimes in life, it is the only weapon we have.', 'Who Framed Roger Rabbit', 1988, 'Comedy', '1980s', 'Roger Rabbit', 'Charles Fleischer', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'A laugh can be a very powerful thing. Why, sometimes in life, it is the only weapon we have.' and movie_title = 'Who Framed Roger Rabbit'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'A laugh can be a very powerful thing. Why, sometimes in life, it is the only weapon we have.' and movie_title = 'Who Framed Roger Rabbit';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'All those medical terms huh? What is it, an infarction or something like that?', 'Uncle Buck', 1989, 'Comedy', '1980s', 'Buck Russell', 'John Candy', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'All those medical terms huh? What is it, an infarction or something like that?' and movie_title = 'Uncle Buck'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'All those medical terms huh? What is it, an infarction or something like that?' and movie_title = 'Uncle Buck';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''d like to make her look a little more attractive, how far can you pull back?', 'Tootsie', 1982, 'Comedy', '1980s', 'Rita Marshall', 'Doris Belack', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''d like to make her look a little more attractive, how far can you pull back?' and movie_title = 'Tootsie'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'I''d like to make her look a little more attractive, how far can you pull back?' and movie_title = 'Tootsie';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You''re a little boy and you like to be bad.', 'Moonstruck', 1987, 'Comedy', '1980s', 'Rose Castorini', 'Olympia Dukakis', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You''re a little boy and you like to be bad.' and movie_title = 'Moonstruck'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'You''re a little boy and you like to be bad.' and movie_title = 'Moonstruck';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You still spend the next fifteen years sitting on your ass watching TV.', 'Scrooged', 1988, 'Comedy', '1980s', 'Ghost of Christmas Past', 'David Johansen', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You still spend the next fifteen years sitting on your ass watching TV.' and movie_title = 'Scrooged'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'You still spend the next fifteen years sitting on your ass watching TV.' and movie_title = 'Scrooged';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'What is going on? And why have you become nice to Akeem all of a sudden?', 'Coming to America', 1988, 'Comedy', '1980s', 'Lisa McDowell', 'Shari Headley', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'What is going on? And why have you become nice to Akeem all of a sudden?' and movie_title = 'Coming to America'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'What is going on? And why have you become nice to Akeem all of a sudden?' and movie_title = 'Coming to America';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Can I ask you something? These sunglasses, they''re really nice: are they government-issued, or all you guys go to the same store to get them?', 'Midnight Run', 1988, 'Comedy', '1980s', 'Jack Walsh', 'Robert De Niro', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Can I ask you something? These sunglasses, they''re really nice: are they government-issued, or all you guys go to the same store to get them?' and movie_title = 'Midnight Run'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Can I ask you something? These sunglasses, they''re really nice: are they government-issued, or all you guys go to the same store to get them?' and movie_title = 'Midnight Run';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'That''s it! Your Majesty, you look like the piss boy!', 'History of the World, Part I', 1981, 'Comedy', '1980s', 'Count de Monet', 'Harvey Korman', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'That''s it! Your Majesty, you look like the piss boy!' and movie_title = 'History of the World, Part I'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'That''s it! Your Majesty, you look like the piss boy!' and movie_title = 'History of the World, Part I';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh well, I wouldn''t hold that against him. Thought crossed my mind once or twice.', 'Crocodile Dundee', 1986, 'Comedy', '1980s', 'Michael J. ''Crocodile'' Dundee', 'Paul Hogan', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh well, I wouldn''t hold that against him. Thought crossed my mind once or twice.' and movie_title = 'Crocodile Dundee'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Oh well, I wouldn''t hold that against him. Thought crossed my mind once or twice.' and movie_title = 'Crocodile Dundee';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'My objective? Well I object to taking a girl out, you know, and buying her dinner and then she won''t put out for you.', 'Spies Like Us', 1985, 'Comedy', '1980s', 'Emmett Fitz-Hume', 'Chevy Chase', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'My objective? Well I object to taking a girl out, you know, and buying her dinner and then she won''t put out for you.' and movie_title = 'Spies Like Us'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'My objective? Well I object to taking a girl out, you know, and buying her dinner and then she won''t put out for you.' and movie_title = 'Spies Like Us';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, really? Where are they hosin'' him down?!', 'Pee-wee''s Big Adventure', 1985, 'Comedy', '1980s', 'Pee-wee Herman', 'Paul Reubens', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, really? Where are they hosin'' him down?!' and movie_title = 'Pee-wee''s Big Adventure'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Oh, really? Where are they hosin'' him down?!' and movie_title = 'Pee-wee''s Big Adventure';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well, he''s got to come from somewhere. The guy just does not come into the executive offices out of the blue.', 'Big', 1988, 'Comedy', '1980s', 'Paul Davenport', 'John Heard', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well, he''s got to come from somewhere. The guy just does not come into the executive offices out of the blue.' and movie_title = 'Big'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Well, he''s got to come from somewhere. The guy just does not come into the executive offices out of the blue.' and movie_title = 'Big';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Ms Gershwitz, do you remember where you were on the evening of the 7th?', 'A Fish Called Wanda', 1988, 'Comedy', '1980s', 'Archie Leach', 'John Cleese', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Ms Gershwitz, do you remember where you were on the evening of the 7th?' and movie_title = 'A Fish Called Wanda'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Ms Gershwitz, do you remember where you were on the evening of the 7th?' and movie_title = 'A Fish Called Wanda';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Look, I heard a rumor that you''re gonna use Rand on this case, and between the 2 of us, the guy doesn''t know the time of day.', 'Beverly Hills Cop', 1984, 'Comedy', '1980s', 'Axel Foley', 'Eddie Murphy', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Look, I heard a rumor that you''re gonna use Rand on this case, and between the 2 of us, the guy doesn''t know the time of day.' and movie_title = 'Beverly Hills Cop'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Look, I heard a rumor that you''re gonna use Rand on this case, and between the 2 of us, the guy doesn''t know the time of day.' and movie_title = 'Beverly Hills Cop';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Ah, cut the crap! Bring on the meat!', 'Little Shop of Horrors', 1986, 'Comedy', '1980s', 'The voice of Audrey II', 'Levi Stubbs', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Ah, cut the crap! Bring on the meat!' and movie_title = 'Little Shop of Horrors'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Ah, cut the crap! Bring on the meat!' and movie_title = 'Little Shop of Horrors';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Be up in a minute. We got two honkies out there dressed like Hasidic diamond merchants.', 'The Blues Brothers', 1980, 'Comedy', '1980s', 'Mrs. Murphy', 'Aretha Franklin', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Be up in a minute. We got two honkies out there dressed like Hasidic diamond merchants.' and movie_title = 'The Blues Brothers'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Be up in a minute. We got two honkies out there dressed like Hasidic diamond merchants.' and movie_title = 'The Blues Brothers';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You''re foul, Hart. A wart on the nose of humanity, and I''m gonna blast it off!', '9 to 5', 1980, 'Comedy', '1980s', 'Judy Bernly', 'Jane Fonda', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You''re foul, Hart. A wart on the nose of humanity, and I''m gonna blast it off!' and movie_title = '9 to 5'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'You''re foul, Hart. A wart on the nose of humanity, and I''m gonna blast it off!' and movie_title = '9 to 5';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'What is so dangerous about a character like Ferris Bueller is he gives good kids bad ideas.', 'Ferris Bueller''s Day Off', 1986, 'Comedy', '1980s', 'Ed Rooney', 'Jeffrey Jones', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'What is so dangerous about a character like Ferris Bueller is he gives good kids bad ideas.' and movie_title = 'Ferris Bueller''s Day Off'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'What is so dangerous about a character like Ferris Bueller is he gives good kids bad ideas.' and movie_title = 'Ferris Bueller''s Day Off';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'El Guapo only kills men. He does not kill crying women!', 'Three Amigos', 1986, 'Comedy', '1980s', 'El Guapo', 'Alfonso Arau', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'El Guapo only kills men. He does not kill crying women!' and movie_title = 'Three Amigos'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'El Guapo only kills men. He does not kill crying women!' and movie_title = 'Three Amigos';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'The only true wisdom consists in knowing that you know nothing.', 'Bill & Ted''s Excellent Adventure', 1989, 'Comedy', '1980s', 'Bill S. Preston', 'Alex Winter', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'The only true wisdom consists in knowing that you know nothing.' and movie_title = 'Bill & Ted''s Excellent Adventure'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'The only true wisdom consists in knowing that you know nothing.' and movie_title = 'Bill & Ted''s Excellent Adventure';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Check me if I''m wrong, Sandy, but if I kill all the golfers, they''ll lock me up and throw away the key.', 'Caddyshack', 1980, 'Comedy', '1980s', 'Carl Spackler', 'Bill Murray', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Check me if I''m wrong, Sandy, but if I kill all the golfers, they''ll lock me up and throw away the key.' and movie_title = 'Caddyshack'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Check me if I''m wrong, Sandy, but if I kill all the golfers, they''ll lock me up and throw away the key.' and movie_title = 'Caddyshack';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'What about this guy, ''Fat Sam''? You said you had pictures of him.', 'Fletch', 1985, 'Comedy', '1980s', 'Frank Walker', 'Richard Libertini', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'What about this guy, ''Fat Sam''? You said you had pictures of him.' and movie_title = 'Fletch'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'What about this guy, ''Fat Sam''? You said you had pictures of him.' and movie_title = 'Fletch';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Do you sleep with your brother? Do you know how sick and twisted that is?', 'National Lampoon''s Christmas Vacation', 1989, 'Comedy', '1980s', 'Audrey Griswold', 'Juliette Lewis', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Do you sleep with your brother? Do you know how sick and twisted that is?' and movie_title = 'National Lampoon''s Christmas Vacation'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Do you sleep with your brother? Do you know how sick and twisted that is?' and movie_title = 'National Lampoon''s Christmas Vacation';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I think we have the kind of friendship where if I were the devil, you''d be the only one I would tell.', 'Broadcast News', 1987, 'Comedy', '1980s', 'Aaron Altman', 'Albert Brooks', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I think we have the kind of friendship where if I were the devil, you''d be the only one I would tell.' and movie_title = 'Broadcast News'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'I think we have the kind of friendship where if I were the devil, you''d be the only one I would tell.' and movie_title = 'Broadcast News';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I wish my bitches would get here. I ain''t got time to be sitting in this cell with you.', 'Trading Places', 1983, 'Comedy', '1980s', 'Billy Ray Valentine', 'Eddie Murphy', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I wish my bitches would get here. I ain''t got time to be sitting in this cell with you.' and movie_title = 'Trading Places'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'I wish my bitches would get here. I ain''t got time to be sitting in this cell with you.' and movie_title = 'Trading Places';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Honey, you gave me some real good advice once, so let me give you some of my own. It''s real easy to forget what''s important, so don''t.', 'Mr. Mom', 1983, 'Comedy', '1980s', 'Jack Butler', 'Michael Keaton', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Honey, you gave me some real good advice once, so let me give you some of my own. It''s real easy to forget what''s important, so don''t.' and movie_title = 'Mr. Mom'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Honey, you gave me some real good advice once, so let me give you some of my own. It''s real easy to forget what''s important, so don''t.' and movie_title = 'Mr. Mom';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'We just ran out of gas. I guess I mistook sex for love.', 'Roxanne', 1987, 'Comedy', '1980s', 'Roxanne Kowalski', 'Daryl Hannah', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'We just ran out of gas. I guess I mistook sex for love.' and movie_title = 'Roxanne'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'We just ran out of gas. I guess I mistook sex for love.' and movie_title = 'Roxanne';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''m fuzzy on the whole good/bad thing. What do you mean, bad?', 'Ghostbusters', 1984, 'Comedy', '1980s', 'Dr. Peter Venkman', 'Bill Murray', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''m fuzzy on the whole good/bad thing. What do you mean, bad?' and movie_title = 'Ghostbusters'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'I''m fuzzy on the whole good/bad thing. What do you mean, bad?' and movie_title = 'Ghostbusters';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''ve got culture coming out of my ass.', 'Dirty Rotten Scoundrels', 1988, 'Comedy', '1980s', 'Freddy Benson', 'Steve Martin', '{"funny"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''ve got culture coming out of my ass.' and movie_title = 'Dirty Rotten Scoundrels'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'I''ve got culture coming out of my ass.' and movie_title = 'Dirty Rotten Scoundrels';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'We weren''t making milkshakes. We were making the most fully developed human the world has ever seen.', 'Twins', 1988, 'Comedy', '1980s', 'Professor Mitchell Traven', 'Nehemiah Persoff', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'We weren''t making milkshakes. We were making the most fully developed human the world has ever seen.' and movie_title = 'Twins'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'We weren''t making milkshakes. We were making the most fully developed human the world has ever seen.' and movie_title = 'Twins';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Why don''t you make 10 a little louder, make that the top number and make that a little louder?', 'This Is Spinal Tap', 1984, 'Comedy', '1980s', 'Marty DiBergi', 'Rob Reiner', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Why don''t you make 10 a little louder, make that the top number and make that a little louder?' and movie_title = 'This Is Spinal Tap'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Why don''t you make 10 a little louder, make that the top number and make that a little louder?' and movie_title = 'This Is Spinal Tap';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Of all the necks on this boat, your Highness, the one you should be worrying about is your own.', 'The Princess Bride', 1987, 'Comedy', '1980s', 'Vizzini', 'Wallace Shawn', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Of all the necks on this boat, your Highness, the one you should be worrying about is your own.' and movie_title = 'The Princess Bride'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Of all the necks on this boat, your Highness, the one you should be worrying about is your own.' and movie_title = 'The Princess Bride';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I was right. Behold, the mermaid!', 'Splash', 1984, 'Comedy', '1980s', 'Dr. Walter Kornbluth', 'Eugene Levy', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I was right. Behold, the mermaid!' and movie_title = 'Splash'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'I was right. Behold, the mermaid!' and movie_title = 'Splash';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Patty, your mother and I will be gone for two minutes. How many seconds is that?', 'Parenthood', 1989, 'Comedy', '1980s', 'Nathan Huffner', 'Rick Moranis', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Patty, your mother and I will be gone for two minutes. How many seconds is that?' and movie_title = 'Parenthood'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Patty, your mother and I will be gone for two minutes. How many seconds is that?' and movie_title = 'Parenthood';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Say hello to Marie for me. I feel like I know her.', 'Planes, Trains and Automobiles', 1987, 'Comedy', '1980s', 'Neal Page', 'Steve Martin', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Say hello to Marie for me. I feel like I know her.' and movie_title = 'Planes, Trains and Automobiles'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Say hello to Marie for me. I feel like I know her.' and movie_title = 'Planes, Trains and Automobiles';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'It''s either the 4th of July or someone''s trying to kill us!', 'Spaceballs', 1987, 'Comedy', '1980s', 'Dot Matrix', 'Joan Rivers', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'It''s either the 4th of July or someone''s trying to kill us!' and movie_title = 'Spaceballs'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'It''s either the 4th of July or someone''s trying to kill us!' and movie_title = 'Spaceballs';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You know, Clark, it''s not too late to fly out to California. We only have two weeks.', 'National Lampoon''s Vacation', 1983, 'Comedy', '1980s', 'Ellen Griswold', 'Beverly D''Angelo', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You know, Clark, it''s not too late to fly out to California. We only have two weeks.' and movie_title = 'National Lampoon''s Vacation'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'You know, Clark, it''s not too late to fly out to California. We only have two weeks.' and movie_title = 'National Lampoon''s Vacation';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Take comfort, son. You''re not the first man whose wife played patty cake on him.', 'Who Framed Roger Rabbit', 1988, 'Comedy', '1980s', 'R.K. Maroon', 'Alan Tilvern', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Take comfort, son. You''re not the first man whose wife played patty cake on him.' and movie_title = 'Who Framed Roger Rabbit'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Take comfort, son. You''re not the first man whose wife played patty cake on him.' and movie_title = 'Who Framed Roger Rabbit';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Do you have any idea how many big white houses there are on this street?', 'Uncle Buck', 1989, 'Comedy', '1980s', 'Buck Russell', 'John Candy', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Do you have any idea how many big white houses there are on this street?' and movie_title = 'Uncle Buck'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Do you have any idea how many big white houses there are on this street?' and movie_title = 'Uncle Buck';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'What kind of mother would I be if I didn''t give my girls tits... tips?', 'Tootsie', 1982, 'Comedy', '1980s', 'Dorothy Michaels', 'Dustin Hoffman', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'What kind of mother would I be if I didn''t give my girls tits... tips?' and movie_title = 'Tootsie'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'What kind of mother would I be if I didn''t give my girls tits... tips?' and movie_title = 'Tootsie';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I don''t know. Maybe because he fears death.', 'Moonstruck', 1987, 'Comedy', '1980s', 'Mr. Johnny Cammareri', 'Danny Aiello', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I don''t know. Maybe because he fears death.' and movie_title = 'Moonstruck'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'I don''t know. Maybe because he fears death.' and movie_title = 'Moonstruck';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'This is Rhinelander. Who''s the idiot that put that nut on the air?', 'Scrooged', 1988, 'Comedy', '1980s', 'Preston Rhinelander', 'Robert Mitchum', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'This is Rhinelander. Who''s the idiot that put that nut on the air?' and movie_title = 'Scrooged'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'This is Rhinelander. Who''s the idiot that put that nut on the air?' and movie_title = 'Scrooged';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I told her the truth, that Akeem cannot be interested in her.', 'Coming to America', 1988, 'Comedy', '1980s', 'King Jaffe Joffer', 'James Earl Jones', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I told her the truth, that Akeem cannot be interested in her.' and movie_title = 'Coming to America'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'I told her the truth, that Akeem cannot be interested in her.' and movie_title = 'Coming to America';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Don''t say a word to me, Sidney, don''t say a fucking word to me. I''ll get up and I''ll bury this telephone in your head.', 'Midnight Run', 1988, 'Comedy', '1980s', 'Jimmy Serrano', 'Dennis Farina', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Don''t say a word to me, Sidney, don''t say a fucking word to me. I''ll get up and I''ll bury this telephone in your head.' and movie_title = 'Midnight Run'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Don''t say a word to me, Sidney, don''t say a fucking word to me. I''ll get up and I''ll bury this telephone in your head.' and movie_title = 'Midnight Run';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You flunked flank! Get the flunk out of here!', 'History of the World, Part I', 1981, 'Comedy', '1980s', 'Marcus Vindictus', 'Shecky Greene', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You flunked flank! Get the flunk out of here!' and movie_title = 'History of the World, Part I'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'You flunked flank! Get the flunk out of here!' and movie_title = 'History of the World, Part I';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'If I give my heart to you... then I''ll have none and you''ll have two.', 'Crocodile Dundee', 1986, 'Comedy', '1980s', 'Michael J. ''Crocodile'' Dundee', 'Paul Hogan', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'If I give my heart to you... then I''ll have none and you''ll have two.' and movie_title = 'Crocodile Dundee'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'If I give my heart to you... then I''ll have none and you''ll have two.' and movie_title = 'Crocodile Dundee';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'What are you my mother? Don''t you think I''m capable of determining my own time to go to the bathroom?', 'Spies Like Us', 1985, 'Comedy', '1980s', 'Emmett Fitz-Hume', 'Chevy Chase', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'What are you my mother? Don''t you think I''m capable of determining my own time to go to the bathroom?' and movie_title = 'Spies Like Us'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'What are you my mother? Don''t you think I''m capable of determining my own time to go to the bathroom?' and movie_title = 'Spies Like Us';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, Pee-wee, listen to reason! Come on!', 'Pee-wee''s Big Adventure', 1985, 'Comedy', '1980s', 'Francis Buxton', 'Mark Holton', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, Pee-wee, listen to reason! Come on!' and movie_title = 'Pee-wee''s Big Adventure'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Oh, Pee-wee, listen to reason! Come on!' and movie_title = 'Pee-wee''s Big Adventure';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Look, if you touch one hair on his head, I swear I will spend the rest of my life making sure you suffer.', 'Big', 1988, 'Comedy', '1980s', 'Mrs. Baskin', 'Mercedes Ruehl', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Look, if you touch one hair on his head, I swear I will spend the rest of my life making sure you suffer.' and movie_title = 'Big'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Look, if you touch one hair on his head, I swear I will spend the rest of my life making sure you suffer.' and movie_title = 'Big';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Not unless you''re congenitally insane or irretrievably stupid, no.', 'A Fish Called Wanda', 1988, 'Comedy', '1980s', 'Wendy', 'Maria Aitken', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Not unless you''re congenitally insane or irretrievably stupid, no.' and movie_title = 'A Fish Called Wanda'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Not unless you''re congenitally insane or irretrievably stupid, no.' and movie_title = 'A Fish Called Wanda';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I don''t think cost is the issue here, sir. I think the issue should be my blatant disregard for proper procedure.', 'Beverly Hills Cop', 1984, 'Comedy', '1980s', 'Axel Foley', 'Eddie Murphy', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I don''t think cost is the issue here, sir. I think the issue should be my blatant disregard for proper procedure.' and movie_title = 'Beverly Hills Cop'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'I don''t think cost is the issue here, sir. I think the issue should be my blatant disregard for proper procedure.' and movie_title = 'Beverly Hills Cop';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'More, more, more, more, more!', 'Little Shop of Horrors', 1986, 'Comedy', '1980s', 'The voice of Audrey II', 'Levi Stubbs', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'More, more, more, more, more!' and movie_title = 'Little Shop of Horrors'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'More, more, more, more, more!' and movie_title = 'Little Shop of Horrors';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yeah, well, getting the band back together might not that be that easy, Jake.', 'The Blues Brothers', 1980, 'Comedy', '1980s', 'Elwood Blues', 'Dan Aykroyd', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yeah, well, getting the band back together might not that be that easy, Jake.' and movie_title = 'The Blues Brothers'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Yeah, well, getting the band back together might not that be that easy, Jake.' and movie_title = 'The Blues Brothers';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Mr. Hart, if you touch that phone, I''m gonna jerk it out of the wall!', '9 to 5', 1980, 'Comedy', '1980s', 'Doralee Rhodes', 'Dolly Parton', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Mr. Hart, if you touch that phone, I''m gonna jerk it out of the wall!' and movie_title = '9 to 5'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Mr. Hart, if you touch that phone, I''m gonna jerk it out of the wall!' and movie_title = '9 to 5';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh it''s so hard to tell these days. I do see her with Ferris Bueller quite a little bit.', 'Ferris Bueller''s Day Off', 1986, 'Comedy', '1980s', 'Grace', 'Edie McClurg', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh it''s so hard to tell these days. I do see her with Ferris Bueller quite a little bit.' and movie_title = 'Ferris Bueller''s Day Off'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Oh it''s so hard to tell these days. I do see her with Ferris Bueller quite a little bit.' and movie_title = 'Ferris Bueller''s Day Off';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I know each one of you, like I know my own smell!', 'Three Amigos', 1986, 'Comedy', '1980s', 'El Guapo', 'Alfonso Arau', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I know each one of you, like I know my own smell!' and movie_title = 'Three Amigos'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'I know each one of you, like I know my own smell!' and movie_title = 'Three Amigos';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'We''ve, uh... We''ve learned that the world has a great history.', 'Bill & Ted''s Excellent Adventure', 1989, 'Comedy', '1980s', 'Bill S. Preston', 'Alex Winter', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'We''ve, uh... We''ve learned that the world has a great history.' and movie_title = 'Bill & Ted''s Excellent Adventure'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'We''ve, uh... We''ve learned that the world has a great history.' and movie_title = 'Bill & Ted''s Excellent Adventure';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I smell varmint poontang. And the only good varmint poontang is dead varmint poontang, I think.', 'Caddyshack', 1980, 'Comedy', '1980s', 'Carl Spackler', 'Bill Murray', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I smell varmint poontang. And the only good varmint poontang is dead varmint poontang, I think.' and movie_title = 'Caddyshack'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'I smell varmint poontang. And the only good varmint poontang is dead varmint poontang, I think.' and movie_title = 'Caddyshack';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well, I can''t seem to find anything wrong with you, Mr. Babar.', 'Fletch', 1985, 'Comedy', '1980s', 'Dr. Joseph Dolan', 'M. Emmet Walsh', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well, I can''t seem to find anything wrong with you, Mr. Babar.' and movie_title = 'Fletch'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Well, I can''t seem to find anything wrong with you, Mr. Babar.' and movie_title = 'Fletch';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'This house is bigger than your old one. Is Rusty still in the Navy?', 'National Lampoon''s Christmas Vacation', 1989, 'Comedy', '1980s', 'Aunt Bethany', 'Mae Questel', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'This house is bigger than your old one. Is Rusty still in the Navy?' and movie_title = 'National Lampoon''s Christmas Vacation'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'This house is bigger than your old one. Is Rusty still in the Navy?' and movie_title = 'National Lampoon''s Christmas Vacation';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, you think anyone who''s proud of the work we do is an ass-kisser.', 'Broadcast News', 1987, 'Comedy', '1980s', 'Blair Litton', 'Joan Cusack', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, you think anyone who''s proud of the work we do is an ass-kisser.' and movie_title = 'Broadcast News'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Oh, you think anyone who''s proud of the work we do is an ass-kisser.' and movie_title = 'Broadcast News';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Hey that''s the motherf- I mean... that''s the gentleman that had me busted.', 'Trading Places', 1983, 'Comedy', '1980s', 'Billy Ray Valentine', 'Eddie Murphy', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Hey that''s the motherf- I mean... that''s the gentleman that had me busted.' and movie_title = 'Trading Places'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Hey that''s the motherf- I mean... that''s the gentleman that had me busted.' and movie_title = 'Trading Places';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You''re not exactly walking out of here empty handed. You got your pension and I''ll give you this month''s gas money.', 'Mr. Mom', 1983, 'Comedy', '1980s', 'Jinx', 'Jeffrey Tambor', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You''re not exactly walking out of here empty handed. You got your pension and I''ll give you this month''s gas money.' and movie_title = 'Mr. Mom'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'You''re not exactly walking out of here empty handed. You got your pension and I''ll give you this month''s gas money.' and movie_title = 'Mr. Mom';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Hey, what about your boyfriend? What was his name?', 'Roxanne', 1987, 'Comedy', '1980s', 'Dixie', 'Shelley Duvall', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Hey, what about your boyfriend? What was his name?' and movie_title = 'Roxanne'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Hey, what about your boyfriend? What was his name?' and movie_title = 'Roxanne';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'No, we''re exterminators. Somebody saw a cockroach up on 12th.', 'Ghostbusters', 1984, 'Comedy', '1980s', 'Dr. Peter Venkman', 'Bill Murray', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'No, we''re exterminators. Somebody saw a cockroach up on 12th.' and movie_title = 'Ghostbusters'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'No, we''re exterminators. Somebody saw a cockroach up on 12th.' and movie_title = 'Ghostbusters';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Deney Terrio, the host of Dance USA.', 'Dirty Rotten Scoundrels', 1988, 'Comedy', '1980s', 'Freddy Benson', 'Steve Martin', '{"funny"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Deney Terrio, the host of Dance USA.' and movie_title = 'Dirty Rotten Scoundrels'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Deney Terrio, the host of Dance USA.' and movie_title = 'Dirty Rotten Scoundrels';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I don''t know what the problem is, but I''m sure it can be solved without resorting to violence.', 'Twins', 1988, 'Comedy', '1980s', 'Julius Benedict', 'Arnold Schwarzenegger', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I don''t know what the problem is, but I''m sure it can be solved without resorting to violence.' and movie_title = 'Twins'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'I don''t know what the problem is, but I''m sure it can be solved without resorting to violence.' and movie_title = 'Twins';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well, I''m sure I''d feel much worse if I weren''t under such heavy sedation.', 'This Is Spinal Tap', 1984, 'Comedy', '1980s', 'David St. Hubbins', 'Michael McKean', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well, I''m sure I''d feel much worse if I weren''t under such heavy sedation.' and movie_title = 'This Is Spinal Tap'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Well, I''m sure I''d feel much worse if I weren''t under such heavy sedation.' and movie_title = 'This Is Spinal Tap';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'There is a shortage of perfect breasts in this world. It would be a pity to damage yours.', 'The Princess Bride', 1987, 'Comedy', '1980s', 'Westley', 'Cary Elwes', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'There is a shortage of perfect breasts in this world. It would be a pity to damage yours.' and movie_title = 'The Princess Bride'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'There is a shortage of perfect breasts in this world. It would be a pity to damage yours.' and movie_title = 'The Princess Bride';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Ohh... I''m on the bar!', 'Splash', 1984, 'Comedy', '1980s', 'Allen Bauer', 'Tom Hanks', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Ohh... I''m on the bar!' and movie_title = 'Splash'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Ohh... I''m on the bar!' and movie_title = 'Splash';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You know, when I was nineteen, Grandpa took me on a roller coaster.', 'Parenthood', 1989, 'Comedy', '1980s', 'Grandma', 'Helen Shaw', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You know, when I was nineteen, Grandpa took me on a roller coaster.' and movie_title = 'Parenthood'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'You know, when I was nineteen, Grandpa took me on a roller coaster.' and movie_title = 'Parenthood';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, like you''d keep it in there if you stole it.', 'Planes, Trains and Automobiles', 1987, 'Comedy', '1980s', 'Neal Page', 'Steve Martin', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, like you''d keep it in there if you stole it.' and movie_title = 'Planes, Trains and Automobiles'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Oh, like you''d keep it in there if you stole it.' and movie_title = 'Planes, Trains and Automobiles';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well, normally I would-- Oooh! That''s gonna leave a mark.', 'Spaceballs', 1987, 'Comedy', '1980s', 'Barfolemew ''Barf''', 'John Candy', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well, normally I would-- Oooh! That''s gonna leave a mark.' and movie_title = 'Spaceballs'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Well, normally I would-- Oooh! That''s gonna leave a mark.' and movie_title = 'Spaceballs';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Why don''t you just ask him for the money, Eddie? He sure as hell can''t take a hint.', 'National Lampoon''s Vacation', 1983, 'Comedy', '1980s', 'Aunt Edna', 'Imogene Coca', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Why don''t you just ask him for the money, Eddie? He sure as hell can''t take a hint.' and movie_title = 'National Lampoon''s Vacation'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'Why don''t you just ask him for the money, Eddie? He sure as hell can''t take a hint.' and movie_title = 'National Lampoon''s Vacation';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You better start drinking it black, ''cause Acme''s taking the cream now.', 'Who Framed Roger Rabbit', 1988, 'Comedy', '1980s', 'Eddie Valiant', 'Bob Hoskins', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You better start drinking it black, ''cause Acme''s taking the cream now.' and movie_title = 'Who Framed Roger Rabbit'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'You better start drinking it black, ''cause Acme''s taking the cream now.' and movie_title = 'Who Framed Roger Rabbit';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'If my whole family moved away from me, I''d have a heart attack too.', 'Uncle Buck', 1989, 'Comedy', '1980s', 'Tia Russell', 'Jean Louisa Kelly', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'If my whole family moved away from me, I''d have a heart attack too.' and movie_title = 'Uncle Buck'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'If my whole family moved away from me, I''d have a heart attack too.' and movie_title = 'Uncle Buck';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I don''t believe in hell. I believe in unemployment, but not hell.', 'Tootsie', 1982, 'Comedy', '1980s', 'Michael Dorsey', 'Dustin Hoffman', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I don''t believe in hell. I believe in unemployment, but not hell.' and movie_title = 'Tootsie'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'I don''t believe in hell. I believe in unemployment, but not hell.' and movie_title = 'Tootsie';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''m too old for me. That''s my predicament.', 'Moonstruck', 1987, 'Comedy', '1980s', 'Perry', 'John Mahoney', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''m too old for me. That''s my predicament.' and movie_title = 'Moonstruck'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'I''m too old for me. That''s my predicament.' and movie_title = 'Moonstruck';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'That was the kid on The Courtship of Eddie''s Father.', 'Scrooged', 1988, 'Comedy', '1980s', 'Ghost of Christmas Past', 'David Johansen', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'That was the kid on The Courtship of Eddie''s Father.' and movie_title = 'Scrooged'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'That was the kid on The Courtship of Eddie''s Father.' and movie_title = 'Scrooged';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I don''t know how old he was, but he got his ass whooped.', 'Coming to America', 1988, 'Comedy', '1980s', 'Morris', 'Arsenio Hall', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I don''t know how old he was, but he got his ass whooped.' and movie_title = 'Coming to America'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'I don''t know how old he was, but he got his ass whooped.' and movie_title = 'Coming to America';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'We are driving now, and I only have enough cash to get to Amarillo. We had to scrap the bus.', 'Midnight Run', 1988, 'Comedy', '1980s', 'Jack Walsh', 'Robert De Niro', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'We are driving now, and I only have enough cash to get to Amarillo. We had to scrap the bus.' and movie_title = 'Midnight Run'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1980s'
+where quote_text = 'We are driving now, and I only have enough cash to get to Amarillo. We had to scrap the bus.' and movie_title = 'Midnight Run';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yeah, well that''s why you''re a moron! If you ended up with May, you would never had Amy and Amy was a good woman.', 'Grumpy Old Men', 1993, 'Comedy', '1990s', 'John Gustafson', 'Jack Lemmon', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yeah, well that''s why you''re a moron! If you ended up with May, you would never had Amy and Amy was a good woman.' and movie_title = 'Grumpy Old Men'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Yeah, well that''s why you''re a moron! If you ended up with May, you would never had Amy and Amy was a good woman.' and movie_title = 'Grumpy Old Men';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Son of a bitchin'', BOB!', 'What About Bob?', 1991, 'Comedy', '1990s', 'Dr. Leo Marvin', 'Richard Dreyfuss', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Son of a bitchin'', BOB!' and movie_title = 'What About Bob?'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Son of a bitchin'', BOB!' and movie_title = 'What About Bob?';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Ladies and gentlemen, for my final demonstration: Look out, David Copperfield, I''m about to make a 400-pound fat man... disappear forever!', 'The Nutty Professor', 1996, 'Comedy', '1990s', 'Buddy Love', 'Eddie Murphy', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Ladies and gentlemen, for my final demonstration: Look out, David Copperfield, I''m about to make a 400-pound fat man... disappear forever!' and movie_title = 'The Nutty Professor'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Ladies and gentlemen, for my final demonstration: Look out, David Copperfield, I''m about to make a 400-pound fat man... disappear forever!' and movie_title = 'The Nutty Professor';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'According to the OMB, we have seventeen defense contractors who are delinquent in their contracts. Is this true, Frank?', 'Dave', 1993, 'Comedy', '1990s', 'Dave Kovic', 'Kevin Kline', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'According to the OMB, we have seventeen defense contractors who are delinquent in their contracts. Is this true, Frank?' and movie_title = 'Dave'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'According to the OMB, we have seventeen defense contractors who are delinquent in their contracts. Is this true, Frank?' and movie_title = 'Dave';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Don''t pick the short, hairy, fat one. He''s mine!', 'My Best Friend''s Wedding', 1997, 'Comedy', '1990s', 'Samantha Newhouse', 'Rachel Griffiths', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Don''t pick the short, hairy, fat one. He''s mine!' and movie_title = 'My Best Friend''s Wedding'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Don''t pick the short, hairy, fat one. He''s mine!' and movie_title = 'My Best Friend''s Wedding';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'That''s where you''re going, you son of a bitch!', 'Kindergarten Cop', 1990, 'Comedy', '1990s', 'Eleanor Crisp', 'Carroll Baker', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'That''s where you''re going, you son of a bitch!' and movie_title = 'Kindergarten Cop'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'That''s where you''re going, you son of a bitch!' and movie_title = 'Kindergarten Cop';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'That statistic is not true!', 'Sleepless in Seattle', 1993, 'Comedy', '1990s', 'Annie Reed', 'Meg Ryan', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'That statistic is not true!' and movie_title = 'Sleepless in Seattle'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'That statistic is not true!' and movie_title = 'Sleepless in Seattle';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'The point is I woke up this morning and realized, I''m about to marry a wedding singer. I am never gonna leave Ridgefield!', 'The Wedding Singer', 1998, 'Comedy', '1990s', 'Linda', 'Angela Featherstone', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'The point is I woke up this morning and realized, I''m about to marry a wedding singer. I am never gonna leave Ridgefield!' and movie_title = 'The Wedding Singer'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'The point is I woke up this morning and realized, I''m about to marry a wedding singer. I am never gonna leave Ridgefield!' and movie_title = 'The Wedding Singer';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I was in the laundromat, I saw your car and came over to say hi!', '10 Things I Hate About You', 1999, 'Comedy', '1990s', 'Patrick Verona', 'Heath Ledger', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I was in the laundromat, I saw your car and came over to say hi!' and movie_title = '10 Things I Hate About You'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I was in the laundromat, I saw your car and came over to say hi!' and movie_title = '10 Things I Hate About You';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'How could you do this to me on national television?!', 'Austin Powers: The Spy Who Shagged Me', 1999, 'Comedy', '1990s', 'Scott Evil', 'Seth Green', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'How could you do this to me on national television?!' and movie_title = 'Austin Powers: The Spy Who Shagged Me'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'How could you do this to me on national television?!' and movie_title = 'Austin Powers: The Spy Who Shagged Me';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You''d better not wreck my trip, you little sourpuss! Your dad''s paying good money for it!', 'Home Alone 2: Lost in New York', 1992, 'Comedy', '1990s', 'Frank McCallister', 'Gerry Bamman', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You''d better not wreck my trip, you little sourpuss! Your dad''s paying good money for it!' and movie_title = 'Home Alone 2: Lost in New York'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'You''d better not wreck my trip, you little sourpuss! Your dad''s paying good money for it!' and movie_title = 'Home Alone 2: Lost in New York';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'What is it about good sex that makes me have to crap? You really jarred something loose, Tiger!', 'Kingpin', 1996, 'Comedy', '1990s', 'Mrs Dumars the Landlady', 'Lin Shaye', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'What is it about good sex that makes me have to crap? You really jarred something loose, Tiger!' and movie_title = 'Kingpin'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'What is it about good sex that makes me have to crap? You really jarred something loose, Tiger!' and movie_title = 'Kingpin';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'OUT of the question! As of tomorrow, Mary Lazarus resumes her leadership of the choir.', 'Sister Act', 1992, 'Comedy', '1990s', 'Reverend Mother', 'Maggie Smith', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'OUT of the question! As of tomorrow, Mary Lazarus resumes her leadership of the choir.' and movie_title = 'Sister Act'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'OUT of the question! As of tomorrow, Mary Lazarus resumes her leadership of the choir.' and movie_title = 'Sister Act';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'People that talk in metaphors oughta shampoo my crotch. Eat up!', 'As Good as It Gets', 1997, 'Comedy', '1990s', 'Melvin Udall', 'Jack Nicholson', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'People that talk in metaphors oughta shampoo my crotch. Eat up!' and movie_title = 'As Good as It Gets'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'People that talk in metaphors oughta shampoo my crotch. Eat up!' and movie_title = 'As Good as It Gets';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I see power! I see a bad-ass mother who won''t take no crap off of nobody!', 'Cool Runnings', 1993, 'Comedy', '1990s', 'Junior Bevil', 'Rawle D. Lewis', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I see power! I see a bad-ass mother who won''t take no crap off of nobody!' and movie_title = 'Cool Runnings'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I see power! I see a bad-ass mother who won''t take no crap off of nobody!' and movie_title = 'Cool Runnings';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'It is dangerous! You know, there''s nothing more off-putting in a wedding than a priest with an enormous erection, yech!', 'Four Weddings and a Funeral', 1994, 'Comedy', '1990s', 'Charles', 'Hugh Grant', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'It is dangerous! You know, there''s nothing more off-putting in a wedding than a priest with an enormous erection, yech!' and movie_title = 'Four Weddings and a Funeral'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'It is dangerous! You know, there''s nothing more off-putting in a wedding than a priest with an enormous erection, yech!' and movie_title = 'Four Weddings and a Funeral';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yeah, it''s like a plumber: do your job right and nobody should notice. But when you fuck it up, everything gets full of shit.', 'Wag the Dog', 1997, 'Comedy', '1990s', 'Stanley Motss', 'Dustin Hoffman', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yeah, it''s like a plumber: do your job right and nobody should notice. But when you fuck it up, everything gets full of shit.' and movie_title = 'Wag the Dog'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Yeah, it''s like a plumber: do your job right and nobody should notice. But when you fuck it up, everything gets full of shit.' and movie_title = 'Wag the Dog';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'All Neil told him was that Santa was more of a feeling. More of a state of mind than an actual person.', 'The Santa Clause', 1994, 'Comedy', '1990s', 'Laura Miller', 'Wendy Crewson', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'All Neil told him was that Santa was more of a feeling. More of a state of mind than an actual person.' and movie_title = 'The Santa Clause'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'All Neil told him was that Santa was more of a feeling. More of a state of mind than an actual person.' and movie_title = 'The Santa Clause';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, good! ''Cause I know whatever you say she''ll believe.', 'Father of the Bride', 1991, 'Comedy', '1990s', 'Bryan MacKenzie', 'George Newbern', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, good! ''Cause I know whatever you say she''ll believe.' and movie_title = 'Father of the Bride'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Oh, good! ''Cause I know whatever you say she''ll believe.' and movie_title = 'Father of the Bride';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Stay away from me, man! Hey, go smoke a fuckin'' peace pipe!', 'Fargo', 1996, 'Comedy', '1990s', 'Carl Showalter', 'Steve Buscemi', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Stay away from me, man! Hey, go smoke a fuckin'' peace pipe!' and movie_title = 'Fargo'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Stay away from me, man! Hey, go smoke a fuckin'' peace pipe!' and movie_title = 'Fargo';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Peter once asked me when I fell in love with Jack. And I told him, It was while you were sleeping.', 'While You Were Sleeping', 1995, 'Comedy', '1990s', 'Lucy Moderatz', 'Sandra Bullock', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Peter once asked me when I fell in love with Jack. And I told him, It was while you were sleeping.' and movie_title = 'While You Were Sleeping'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Peter once asked me when I fell in love with Jack. And I told him, It was while you were sleeping.' and movie_title = 'While You Were Sleeping';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I don''t even know what this is! This sort of thing ain''t my bag, baby!', 'Austin Powers: International Man of Mystery', 1997, 'Comedy', '1990s', 'Austin Powers', 'Mike Myers', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I don''t even know what this is! This sort of thing ain''t my bag, baby!' and movie_title = 'Austin Powers: International Man of Mystery'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I don''t even know what this is! This sort of thing ain''t my bag, baby!' and movie_title = 'Austin Powers: International Man of Mystery';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'It is hard God damn work, making something this pretty look like a chump!', 'White Men Can''t Jump', 1992, 'Comedy', '1990s', 'Billy Hoyle', 'Woody Harrelson', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'It is hard God damn work, making something this pretty look like a chump!' and movie_title = 'White Men Can''t Jump'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'It is hard God damn work, making something this pretty look like a chump!' and movie_title = 'White Men Can''t Jump';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Tuesday or Wednesday? That''s almost a week!', 'Honeymoon in Vegas', 1992, 'Comedy', '1990s', 'Jack Singer', 'Nicolas Cage', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Tuesday or Wednesday? That''s almost a week!' and movie_title = 'Honeymoon in Vegas'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Tuesday or Wednesday? That''s almost a week!' and movie_title = 'Honeymoon in Vegas';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Because you''re fat and he''s thin, and you''re both fucking ugly!', 'The Full Monty', 1997, 'Comedy', '1990s', 'Gerald', 'Tom Wilkinson', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Because you''re fat and he''s thin, and you''re both fucking ugly!' and movie_title = 'The Full Monty'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Because you''re fat and he''s thin, and you''re both fucking ugly!' and movie_title = 'The Full Monty';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Never mind the wisecracks, Ventura. You owe me rent!', 'Ace Ventura: Pet Detective', 1994, 'Comedy', '1990s', 'Mr. Shickadance', 'Mark Margolis', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Never mind the wisecracks, Ventura. You owe me rent!' and movie_title = 'Ace Ventura: Pet Detective'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Never mind the wisecracks, Ventura. You owe me rent!' and movie_title = 'Ace Ventura: Pet Detective';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I didn''t mean it to be critical. What I meant is it can be hard for most people to relate to someone as amazing as you.', 'Election', 1999, 'Comedy', '1990s', 'Dave Novotny', 'Mark Harelik', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I didn''t mean it to be critical. What I meant is it can be hard for most people to relate to someone as amazing as you.' and movie_title = 'Election'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I didn''t mean it to be critical. What I meant is it can be hard for most people to relate to someone as amazing as you.' and movie_title = 'Election';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'This is one time where television really fails to capture the true excitement of a large squirrel predicting the weather. I''m Phil Connors, so long.', 'Groundhog Day', 1993, 'Comedy', '1990s', 'Phil Connors', 'Bill Murray', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'This is one time where television really fails to capture the true excitement of a large squirrel predicting the weather. I''m Phil Connors, so long.' and movie_title = 'Groundhog Day'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'This is one time where television really fails to capture the true excitement of a large squirrel predicting the weather. I''m Phil Connors, so long.' and movie_title = 'Groundhog Day';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Even in a time of so-called intergalactic emergency, people still want to roooooll them bones!', 'Mars Attacks!', 1996, 'Comedy', '1990s', 'Art Land', 'Jack Nicholson', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Even in a time of so-called intergalactic emergency, people still want to roooooll them bones!' and movie_title = 'Mars Attacks!'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Even in a time of so-called intergalactic emergency, people still want to roooooll them bones!' and movie_title = 'Mars Attacks!';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Allow me, ten thousand years in the Cave of Wonders ought to chill him out!', 'Aladdin', 1992, 'Comedy', '1990s', 'The Genie', 'Robin Williams', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Allow me, ten thousand years in the Cave of Wonders ought to chill him out!' and movie_title = 'Aladdin'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Allow me, ten thousand years in the Cave of Wonders ought to chill him out!' and movie_title = 'Aladdin';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Bob Sugar said I don''t understand what it''s like to be a black man? I''m Mister black people!', 'Jerry Maguire', 1996, 'Comedy', '1990s', 'Jerry Maguire', 'Tom Cruise', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Bob Sugar said I don''t understand what it''s like to be a black man? I''m Mister black people!' and movie_title = 'Jerry Maguire'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Bob Sugar said I don''t understand what it''s like to be a black man? I''m Mister black people!' and movie_title = 'Jerry Maguire';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Smalls, you mean to tell me you went home and swiped a ball that was signed by Babe Ruth, and you brought it out here and actually played with it?!', 'The Sandlot', 1993, 'Comedy', '1990s', 'Timmy Timmons', 'Victor DiMattia', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Smalls, you mean to tell me you went home and swiped a ball that was signed by Babe Ruth, and you brought it out here and actually played with it?!' and movie_title = 'The Sandlot'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Smalls, you mean to tell me you went home and swiped a ball that was signed by Babe Ruth, and you brought it out here and actually played with it?!' and movie_title = 'The Sandlot';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'He poked me in the eye!', 'The Waterboy', 1998, 'Comedy', '1990s', 'Casey Bugge', 'Al Whiting', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'He poked me in the eye!' and movie_title = 'The Waterboy'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'He poked me in the eye!' and movie_title = 'The Waterboy';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Isn''t it true that your relationship with my client is entirely platonic? I object, your Honor!', 'Liar Liar', 1997, 'Comedy', '1990s', 'Fletcher Reede', 'Jim Carrey', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Isn''t it true that your relationship with my client is entirely platonic? I object, your Honor!' and movie_title = 'Liar Liar'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Isn''t it true that your relationship with my client is entirely platonic? I object, your Honor!' and movie_title = 'Liar Liar';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Old friend?! You stole all my best lines, you cut me out of episode two entirely!', 'Galaxy Quest', 1999, 'Comedy', '1990s', 'Alexander Dane', 'Alan Rickman', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Old friend?! You stole all my best lines, you cut me out of episode two entirely!' and movie_title = 'Galaxy Quest'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Old friend?! You stole all my best lines, you cut me out of episode two entirely!' and movie_title = 'Galaxy Quest';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You''re just jealous, because unlike a certain ball-busting dried-up career woman, I might mention, we''re all happily married!', 'Romy and Michele''s High School Reunion', 1997, 'Comedy', '1990s', 'Christie Masters', 'Julia Campbell', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You''re just jealous, because unlike a certain ball-busting dried-up career woman, I might mention, we''re all happily married!' and movie_title = 'Romy and Michele''s High School Reunion'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'You''re just jealous, because unlike a certain ball-busting dried-up career woman, I might mention, we''re all happily married!' and movie_title = 'Romy and Michele''s High School Reunion';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Wood, you''re gonna go to jail very soon, man!', 'Dazed and Confused', 1993, 'Comedy', '1990s', 'Don Dawson', 'Sasha Jenson', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Wood, you''re gonna go to jail very soon, man!' and movie_title = 'Dazed and Confused'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Wood, you''re gonna go to jail very soon, man!' and movie_title = 'Dazed and Confused';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Vut Planet? The planet of not wanting to be die, by a drive-by SHOOTING!', 'Father of the Bride Part II', 1995, 'Comedy', '1990s', 'Franck Eggelhoffer', 'Martin Short', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Vut Planet? The planet of not wanting to be die, by a drive-by SHOOTING!' and movie_title = 'Father of the Bride Part II'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Vut Planet? The planet of not wanting to be die, by a drive-by SHOOTING!' and movie_title = 'Father of the Bride Part II';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Why does it say Paper Jam when there is no paper jam?!', 'Office Space', 1999, 'Comedy', '1990s', 'Samir Nagheenanajar', 'Ajay Naidu', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Why does it say Paper Jam when there is no paper jam?!' and movie_title = 'Office Space'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Why does it say Paper Jam when there is no paper jam?!' and movie_title = 'Office Space';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Hey! In some parts of the universe, maybe not in Contempo Casual, but in some parts, it''s considered cool to know what''s going on in the world.', 'Clueless', 1995, 'Comedy', '1990s', 'Josh Lucas', 'Paul Rudd', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Hey! In some parts of the universe, maybe not in Contempo Casual, but in some parts, it''s considered cool to know what''s going on in the world.' and movie_title = 'Clueless'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Hey! In some parts of the universe, maybe not in Contempo Casual, but in some parts, it''s considered cool to know what''s going on in the world.' and movie_title = 'Clueless';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I want to fight, so go to hell. The chief said, If you pass all Wachootoo tests, you do not die.', 'Ace Ventura: When Nature Calls', 1995, 'Comedy', '1990s', 'Ouda', 'Maynard Eziashi', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I want to fight, so go to hell. The chief said, If you pass all Wachootoo tests, you do not die.' and movie_title = 'Ace Ventura: When Nature Calls'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I want to fight, so go to hell. The chief said, If you pass all Wachootoo tests, you do not die.' and movie_title = 'Ace Ventura: When Nature Calls';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I thought I was gonna have a heart attack. I mean, I walk in the door and there''s a woman in my bed!', 'The Birdcage', 1996, 'Comedy', '1990s', 'Armand Goldman', 'Robin Williams', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I thought I was gonna have a heart attack. I mean, I walk in the door and there''s a woman in my bed!' and movie_title = 'The Birdcage'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I thought I was gonna have a heart attack. I mean, I walk in the door and there''s a woman in my bed!' and movie_title = 'The Birdcage';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'How lovely, darling. What is this?', 'Babe', 1995, 'Comedy', '1990s', 'Mrs. Esme Cordelia Hoggett', 'Madga Szubanski', '{"funny"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'How lovely, darling. What is this?' and movie_title = 'Babe'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'How lovely, darling. What is this?' and movie_title = 'Babe';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Look, you can stay here in the big-leagues and play by the rules, or you can go back to the farm club in Aurora. It''s your choice.', 'Wayne''s World', 1992, 'Comedy', '1990s', 'Benjamin Kane', 'Rob Lowe', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Look, you can stay here in the big-leagues and play by the rules, or you can go back to the farm club in Aurora. It''s your choice.' and movie_title = 'Wayne''s World'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Look, you can stay here in the big-leagues and play by the rules, or you can go back to the farm club in Aurora. It''s your choice.' and movie_title = 'Wayne''s World';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You know what I think? I think you should go home to Greenbow, ALABAMA!', 'Forrest Gump', 1994, 'Comedy', '1990s', 'Forrest Gump', 'Tom Hanks', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You know what I think? I think you should go home to Greenbow, ALABAMA!' and movie_title = 'Forrest Gump'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'You know what I think? I think you should go home to Greenbow, ALABAMA!' and movie_title = 'Forrest Gump';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Did anyone ever tell you, you look like a penis with that little hat on? I can''t believe nobody ever called you that before!', 'A League of Their Own', 1992, 'Comedy', '1990s', 'Jimmy Dugan', 'Tom Hanks', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Did anyone ever tell you, you look like a penis with that little hat on? I can''t believe nobody ever called you that before!' and movie_title = 'A League of Their Own'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Did anyone ever tell you, you look like a penis with that little hat on? I can''t believe nobody ever called you that before!' and movie_title = 'A League of Their Own';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'A stroke''s no damn good; you could end up a vegetable! Give me a cardiac any day.', 'Grumpy Old Men', 1993, 'Comedy', '1990s', 'John Gustafson', 'Jack Lemmon', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'A stroke''s no damn good; you could end up a vegetable! Give me a cardiac any day.' and movie_title = 'Grumpy Old Men'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'A stroke''s no damn good; you could end up a vegetable! Give me a cardiac any day.' and movie_title = 'Grumpy Old Men';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'And he swooped down with his bag full of money, and grabbed it out from under us. Son of a bitch.', 'What About Bob?', 1991, 'Comedy', '1990s', 'Mrs. Guttman', 'Susan Willis', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'And he swooped down with his bag full of money, and grabbed it out from under us. Son of a bitch.' and movie_title = 'What About Bob?'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'And he swooped down with his bag full of money, and grabbed it out from under us. Son of a bitch.' and movie_title = 'What About Bob?';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'No, you just got here, I''ve been waiting for you for almost an hour!', 'The Nutty Professor', 1996, 'Comedy', '1990s', 'Carla Purdy', 'Jada Pinkett Smith', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'No, you just got here, I''ve been waiting for you for almost an hour!' and movie_title = 'The Nutty Professor'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'No, you just got here, I''ve been waiting for you for almost an hour!' and movie_title = 'The Nutty Professor';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You know, I''ve always wondered about you guys. You know, about how you''re trained to take a bullet for the president?', 'Dave', 1993, 'Comedy', '1990s', 'Dave Kovic', 'Kevin Kline', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You know, I''ve always wondered about you guys. You know, about how you''re trained to take a bullet for the president?' and movie_title = 'Dave'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'You know, I''ve always wondered about you guys. You know, about how you''re trained to take a bullet for the president?' and movie_title = 'Dave';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'He adored me for nine goddamn years. Me!', 'My Best Friend''s Wedding', 1997, 'Comedy', '1990s', 'Julianne Potter', 'Julia Roberts', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'He adored me for nine goddamn years. Me!' and movie_title = 'My Best Friend''s Wedding'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'He adored me for nine goddamn years. Me!' and movie_title = 'My Best Friend''s Wedding';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'This makes me angry as Hell! Now I''m angry!', 'Kindergarten Cop', 1990, 'Comedy', '1990s', 'Detective John Kimble', 'Arnold Schwarzenegger', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'This makes me angry as Hell! Now I''m angry!' and movie_title = 'Kindergarten Cop'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'This makes me angry as Hell! Now I''m angry!' and movie_title = 'Kindergarten Cop';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Verbal ability is a highly overrated thing in a guy, and it''s our pathetic need for it that gets us into so much trouble.', 'Sleepless in Seattle', 1993, 'Comedy', '1990s', 'Becky', 'Rosie O''Donnell', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Verbal ability is a highly overrated thing in a guy, and it''s our pathetic need for it that gets us into so much trouble.' and movie_title = 'Sleepless in Seattle'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Verbal ability is a highly overrated thing in a guy, and it''s our pathetic need for it that gets us into so much trouble.' and movie_title = 'Sleepless in Seattle';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well, I have a microphone and you don''t, SO YOU WILL LISTEN TO EVERY DAMN WORD I HAVE TO SAY!!', 'The Wedding Singer', 1998, 'Comedy', '1990s', 'Robbie Hart', 'Adam Sandler', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well, I have a microphone and you don''t, SO YOU WILL LISTEN TO EVERY DAMN WORD I HAVE TO SAY!!' and movie_title = 'The Wedding Singer'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Well, I have a microphone and you don''t, SO YOU WILL LISTEN TO EVERY DAMN WORD I HAVE TO SAY!!' and movie_title = 'The Wedding Singer';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You don''t buy black lingerie unless you want someone to see it!', '10 Things I Hate About You', 1999, 'Comedy', '1990s', 'Bianca Stratford', 'Larisa Oleynik', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You don''t buy black lingerie unless you want someone to see it!' and movie_title = '10 Things I Hate About You'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'You don''t buy black lingerie unless you want someone to see it!' and movie_title = '10 Things I Hate About You';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Bring it on, you skanky !', 'Austin Powers: The Spy Who Shagged Me', 1999, 'Comedy', '1990s', 'Scott Evil', 'Seth Green', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Bring it on, you skanky !' and movie_title = 'Austin Powers: The Spy Who Shagged Me'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Bring it on, you skanky !' and movie_title = 'Austin Powers: The Spy Who Shagged Me';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''m not apologizing to Buzz! I''d rather kiss a toilet seat!', 'Home Alone 2: Lost in New York', 1992, 'Comedy', '1990s', 'Kevin McCallister', 'Macaulay Culkin', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''m not apologizing to Buzz! I''d rather kiss a toilet seat!' and movie_title = 'Home Alone 2: Lost in New York'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I''m not apologizing to Buzz! I''d rather kiss a toilet seat!' and movie_title = 'Home Alone 2: Lost in New York';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You leave Rebecca out of this, mister!', 'Kingpin', 1996, 'Comedy', '1990s', 'Ishmael Boorg', 'Randy Quaid', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You leave Rebecca out of this, mister!' and movie_title = 'Kingpin'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'You leave Rebecca out of this, mister!' and movie_title = 'Kingpin';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Through blasphemy?! You have corrupted the entire choir!', 'Sister Act', 1992, 'Comedy', '1990s', 'Reverend Mother', 'Maggie Smith', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Through blasphemy?! You have corrupted the entire choir!' and movie_title = 'Sister Act'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Through blasphemy?! You have corrupted the entire choir!' and movie_title = 'Sister Act';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yes, I hate the doggy! Yes, I hate the doggy!', 'As Good as It Gets', 1997, 'Comedy', '1990s', 'Melvin Udall', 'Jack Nicholson', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yes, I hate the doggy! Yes, I hate the doggy!' and movie_title = 'As Good as It Gets'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Yes, I hate the doggy! Yes, I hate the doggy!' and movie_title = 'As Good as It Gets';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'That''s a hell of a place to be coming from!', 'Cool Runnings', 1993, 'Comedy', '1990s', 'Sanka Coffie', 'Doug E. Doug', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'That''s a hell of a place to be coming from!' and movie_title = 'Cool Runnings'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'That''s a hell of a place to be coming from!' and movie_title = 'Cool Runnings';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Good lord! What makes you ask that?', 'Four Weddings and a Funeral', 1994, 'Comedy', '1990s', 'Fiona', 'Kristin Scott Thomas', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Good lord! What makes you ask that?' and movie_title = 'Four Weddings and a Funeral'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Good lord! What makes you ask that?' and movie_title = 'Four Weddings and a Funeral';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'We don''t need it to prove out. We''ve got less than two weeks till the election, so we just need to distract them.', 'Wag the Dog', 1997, 'Comedy', '1990s', 'Conrad Brean', 'Robert De Niro', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'We don''t need it to prove out. We''ve got less than two weeks till the election, so we just need to distract them.' and movie_title = 'Wag the Dog'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'We don''t need it to prove out. We''ve got less than two weeks till the election, so we just need to distract them.' and movie_title = 'Wag the Dog';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Bernard. Can we take a direct flight back to reality, or do we have to change planes in Denver?', 'The Santa Clause', 1994, 'Comedy', '1990s', 'Scott Calvin', 'Tim Allen', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Bernard. Can we take a direct flight back to reality, or do we have to change planes in Denver?' and movie_title = 'The Santa Clause'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Bernard. Can we take a direct flight back to reality, or do we have to change planes in Denver?' and movie_title = 'The Santa Clause';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I don''t tell everyone how much it costs!', 'Father of the Bride', 1991, 'Comedy', '1990s', 'George Stanley Banks', 'Steve Martin', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I don''t tell everyone how much it costs!' and movie_title = 'Father of the Bride'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I don''t tell everyone how much it costs!' and movie_title = 'Father of the Bride';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I answered the darn - I''m cooperating here!', 'Fargo', 1996, 'Comedy', '1990s', 'Jerry Lundegaard', 'William H. Macy', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I answered the darn - I''m cooperating here!' and movie_title = 'Fargo'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I answered the darn - I''m cooperating here!' and movie_title = 'Fargo';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You give up your seat every day in the train.', 'While You Were Sleeping', 1995, 'Comedy', '1990s', 'Lucy Moderatz', 'Sandra Bullock', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You give up your seat every day in the train.' and movie_title = 'While You Were Sleeping'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'You give up your seat every day in the train.' and movie_title = 'While You Were Sleeping';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yes, I''m having difficulty controlling THE VOLUME OF MY VOICE!!!', 'Austin Powers: International Man of Mystery', 1997, 'Comedy', '1990s', 'Austin Powers', 'Mike Myers', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yes, I''m having difficulty controlling THE VOLUME OF MY VOICE!!!' and movie_title = 'Austin Powers: International Man of Mystery'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Yes, I''m having difficulty controlling THE VOLUME OF MY VOICE!!!' and movie_title = 'Austin Powers: International Man of Mystery';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Who you callin'' a pilgrim motherfucker? Gobble this turkey!', 'White Men Can''t Jump', 1992, 'Comedy', '1990s', 'Billy Hoyle', 'Woody Harrelson', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Who you callin'' a pilgrim motherfucker? Gobble this turkey!' and movie_title = 'White Men Can''t Jump'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Who you callin'' a pilgrim motherfucker? Gobble this turkey!' and movie_title = 'White Men Can''t Jump';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'We can leave! What did you work out?', 'Honeymoon in Vegas', 1992, 'Comedy', '1990s', 'Jack Singer', 'Nicolas Cage', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'We can leave! What did you work out?' and movie_title = 'Honeymoon in Vegas'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'We can leave! What did you work out?' and movie_title = 'Honeymoon in Vegas';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Widgers on parade! Bring your own microscopes!', 'The Full Monty', 1997, 'Comedy', '1990s', 'Gerald', 'Tom Wilkinson', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Widgers on parade! Bring your own microscopes!' and movie_title = 'The Full Monty'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Widgers on parade! Bring your own microscopes!' and movie_title = 'The Full Monty';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Excuse me! I''d like to ass you a few questions!', 'Ace Ventura: Pet Detective', 1994, 'Comedy', '1990s', 'Ace Ventura', 'Jim Carrey', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Excuse me! I''d like to ass you a few questions!' and movie_title = 'Ace Ventura: Pet Detective'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Excuse me! I''d like to ass you a few questions!' and movie_title = 'Ace Ventura: Pet Detective';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'If you died right now, I would throw myself into one of my Dad''s cement trucks and get poured into your tomb.', 'Election', 1999, 'Comedy', '1990s', 'Tammy Metzler', 'Jessica Campbell', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'If you died right now, I would throw myself into one of my Dad''s cement trucks and get poured into your tomb.' and movie_title = 'Election'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'If you died right now, I would throw myself into one of my Dad''s cement trucks and get poured into your tomb.' and movie_title = 'Election';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I didn''t just survive a wreck; I wasn''t just blown up yesterday. I have been stabbed, shot, poisoned, frozen, hung, electrocuted and burned.', 'Groundhog Day', 1993, 'Comedy', '1990s', 'Phil Connors', 'Bill Murray', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I didn''t just survive a wreck; I wasn''t just blown up yesterday. I have been stabbed, shot, poisoned, frozen, hung, electrocuted and burned.' and movie_title = 'Groundhog Day'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I didn''t just survive a wreck; I wasn''t just blown up yesterday. I have been stabbed, shot, poisoned, frozen, hung, electrocuted and burned.' and movie_title = 'Groundhog Day';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Hey! Hey, just because you''re dressed like King Tut doesn''t mean you''re our leader!', 'Mars Attacks!', 1996, 'Comedy', '1990s', 'Rude Gambler', 'Danny DeVito', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Hey! Hey, just because you''re dressed like King Tut doesn''t mean you''re our leader!' and movie_title = 'Mars Attacks!'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Hey! Hey, just because you''re dressed like King Tut doesn''t mean you''re our leader!' and movie_title = 'Mars Attacks!';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Are you afraid to fight me yourself, you cowardly snake?!', 'Aladdin', 1992, 'Comedy', '1990s', 'Aladdin', 'Scott Weinger', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Are you afraid to fight me yourself, you cowardly snake?!' and movie_title = 'Aladdin'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Are you afraid to fight me yourself, you cowardly snake?!' and movie_title = 'Aladdin';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Don''t ever stop fucking me!', 'Jerry Maguire', 1996, 'Comedy', '1990s', 'Avery Bishop', 'Kelly Preston', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Don''t ever stop fucking me!' and movie_title = 'Jerry Maguire'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Don''t ever stop fucking me!' and movie_title = 'Jerry Maguire';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Man, you think too much! I bet you get straight A''s and shit!', 'The Sandlot', 1993, 'Comedy', '1990s', 'Older Benny', 'Pablo P. Vitar', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Man, you think too much! I bet you get straight A''s and shit!' and movie_title = 'The Sandlot'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Man, you think too much! I bet you get straight A''s and shit!' and movie_title = 'The Sandlot';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, no! We suck again!', 'The Waterboy', 1998, 'Comedy', '1990s', 'Townie', 'Rob Schneider', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, no! We suck again!' and movie_title = 'The Waterboy'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Oh, no! We suck again!' and movie_title = 'The Waterboy';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well, maybe you can tell that to the kids when they''re adopted BY THE MANSON FAMILY!', 'Liar Liar', 1997, 'Comedy', '1990s', 'Fletcher Reede', 'Jim Carrey', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well, maybe you can tell that to the kids when they''re adopted BY THE MANSON FAMILY!' and movie_title = 'Liar Liar'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Well, maybe you can tell that to the kids when they''re adopted BY THE MANSON FAMILY!' and movie_title = 'Liar Liar';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Sorry, man, they''re driftin'' towards us! I think they''re magnetic!', 'Galaxy Quest', 1999, 'Comedy', '1990s', 'Tommy Webber', 'Daryl Mitchell', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Sorry, man, they''re driftin'' towards us! I think they''re magnetic!' and movie_title = 'Galaxy Quest'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Sorry, man, they''re driftin'' towards us! I think they''re magnetic!' and movie_title = 'Galaxy Quest';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'The Frink-a-zoid and Michele, I''m sure! Besides, didn''t you have a thing for Sandy in high school?', 'Romy and Michele''s High School Reunion', 1997, 'Comedy', '1990s', 'Romy White', 'Mira Sorvino', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'The Frink-a-zoid and Michele, I''m sure! Besides, didn''t you have a thing for Sandy in high school?' and movie_title = 'Romy and Michele''s High School Reunion'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'The Frink-a-zoid and Michele, I''m sure! Besides, didn''t you have a thing for Sandy in high school?' and movie_title = 'Romy and Michele''s High School Reunion';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I know what you''re talkin'' about, man!', 'Dazed and Confused', 1993, 'Comedy', '1990s', 'Don Dawson', 'Sasha Jenson', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I know what you''re talkin'' about, man!' and movie_title = 'Dazed and Confused'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I know what you''re talkin'' about, man!' and movie_title = 'Dazed and Confused';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Two Vastnick is like, Bye, George! See you next Thursday!', 'Father of the Bride Part II', 1995, 'Comedy', '1990s', 'Franck Eggelhoffer', 'Martin Short', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Two Vastnick is like, Bye, George! See you next Thursday!' and movie_title = 'Father of the Bride Part II'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Two Vastnick is like, Bye, George! See you next Thursday!' and movie_title = 'Father of the Bride Part II';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Mother shitter, son of an ass! You, I just!', 'Office Space', 1999, 'Comedy', '1990s', 'Samir Nagheenanajar', 'Ajay Naidu', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Mother shitter, son of an ass! You, I just!' and movie_title = 'Office Space'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Mother shitter, son of an ass! You, I just!' and movie_title = 'Office Space';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Suddenly, a dark cloud settled over first period. I got a C in Debate?!', 'Clueless', 1995, 'Comedy', '1990s', 'Cher Horowitz', 'Alicia Silverstone', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Suddenly, a dark cloud settled over first period. I got a C in Debate?!' and movie_title = 'Clueless'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Suddenly, a dark cloud settled over first period. I got a C in Debate?!' and movie_title = 'Clueless';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'White Devil say, I will harm you.', 'Ace Ventura: When Nature Calls', 1995, 'Comedy', '1990s', 'Ouda', 'Maynard Eziashi', '{"funny"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'White Devil say, I will harm you.' and movie_title = 'Ace Ventura: When Nature Calls'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'White Devil say, I will harm you.' and movie_title = 'Ace Ventura: When Nature Calls';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'What about me? I''m just as pretty as the rest of these guys!', 'The Birdcage', 1996, 'Comedy', '1990s', 'Barbara Keeley', 'Calista Flockhart', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'What about me? I''m just as pretty as the rest of these guys!' and movie_title = 'The Birdcage'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'What about me? I''m just as pretty as the rest of these guys!' and movie_title = 'The Birdcage';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Maybe I''m wrong on this one, but for me, the beast doesn''t include selling out. Garth, you know what I''m talking about, right?', 'Wayne''s World', 1992, 'Comedy', '1990s', 'Wayne Campbell', 'Mike Myers', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Maybe I''m wrong on this one, but for me, the beast doesn''t include selling out. Garth, you know what I''m talking about, right?' and movie_title = 'Wayne''s World'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Maybe I''m wrong on this one, but for me, the beast doesn''t include selling out. Garth, you know what I''m talking about, right?' and movie_title = 'Wayne''s World';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'To do whatever you tell me, Drill Sergeant!', 'Forrest Gump', 1994, 'Comedy', '1990s', 'Forrest Gump', 'Tom Hanks', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'To do whatever you tell me, Drill Sergeant!' and movie_title = 'Forrest Gump'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'To do whatever you tell me, Drill Sergeant!' and movie_title = 'Forrest Gump';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'No! And you know why?', 'A League of Their Own', 1992, 'Comedy', '1990s', 'Jimmy Dugan', 'Tom Hanks', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'No! And you know why?' and movie_title = 'A League of Their Own'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'No! And you know why?' and movie_title = 'A League of Their Own';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I was married to the woman, 20 years. She was no prize!', 'Grumpy Old Men', 1993, 'Comedy', '1990s', 'John Gustafson', 'Jack Lemmon', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I was married to the woman, 20 years. She was no prize!' and movie_title = 'Grumpy Old Men'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I was married to the woman, 20 years. She was no prize!' and movie_title = 'Grumpy Old Men';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Roses are red, violets are blue; I''m a schizophrenic...and so am I.', 'What About Bob?', 1991, 'Comedy', '1990s', 'Bob Wiley', 'Bill Murray', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Roses are red, violets are blue; I''m a schizophrenic...and so am I.' and movie_title = 'What About Bob?'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Roses are red, violets are blue; I''m a schizophrenic...and so am I.' and movie_title = 'What About Bob?';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'No. You drink that much formula at one time and it will kill you!', 'The Nutty Professor', 1996, 'Comedy', '1990s', 'Jason', 'John Ales', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'No. You drink that much formula at one time and it will kill you!' and movie_title = 'The Nutty Professor'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'No. You drink that much formula at one time and it will kill you!' and movie_title = 'The Nutty Professor';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'So uh your job is to protect the president all the time, that''s that''s your whole job Right?', 'Dave', 1993, 'Comedy', '1990s', 'Dave Kovic', 'Kevin Kline', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'So uh your job is to protect the president all the time, that''s that''s your whole job Right?' and movie_title = 'Dave'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'So uh your job is to protect the president all the time, that''s that''s your whole job Right?' and movie_title = 'Dave';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'My best friend Angelique shattered her pelvis line-dancing in Abeline over Spring Break. Be my maid of honor.', 'My Best Friend''s Wedding', 1997, 'Comedy', '1990s', 'Kimmy Wallace', 'Cameron Diaz', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'My best friend Angelique shattered her pelvis line-dancing in Abeline over Spring Break. Be my maid of honor.' and movie_title = 'My Best Friend''s Wedding'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'My best friend Angelique shattered her pelvis line-dancing in Abeline over Spring Break. Be my maid of honor.' and movie_title = 'My Best Friend''s Wedding';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'It''s not a tumor! It''s not a tumor at all.', 'Kindergarten Cop', 1990, 'Comedy', '1990s', 'Detective John Kimble', 'Arnold Schwarzenegger', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'It''s not a tumor! It''s not a tumor at all.' and movie_title = 'Kindergarten Cop'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'It''s not a tumor! It''s not a tumor at all.' and movie_title = 'Kindergarten Cop';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''d much rather just see somebody I like, and get a feeling about them, and ask them if they want to have a drink.', 'Sleepless in Seattle', 1993, 'Comedy', '1990s', 'Sam Baldwin', 'Tom Hanks', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''d much rather just see somebody I like, and get a feeling about them, and ask them if they want to have a drink.' and movie_title = 'Sleepless in Seattle'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I''d much rather just see somebody I like, and get a feeling about them, and ask them if they want to have a drink.' and movie_title = 'Sleepless in Seattle';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Once again...things that could''ve been brought to my attention YESTERDAY!', 'The Wedding Singer', 1998, 'Comedy', '1990s', 'Robbie Hart', 'Adam Sandler', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Once again...things that could''ve been brought to my attention YESTERDAY!' and movie_title = 'The Wedding Singer'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Once again...things that could''ve been brought to my attention YESTERDAY!' and movie_title = 'The Wedding Singer';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'She wants to have sex some day, that''s what!', '10 Things I Hate About You', 1999, 'Comedy', '1990s', 'Bianca Stratford', 'Larisa Oleynik', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'She wants to have sex some day, that''s what!' and movie_title = '10 Things I Hate About You'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'She wants to have sex some day, that''s what!' and movie_title = '10 Things I Hate About You';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I don''t know what you mean, Austin. I''m the same Vane- You must be- -Tu imaginación está jugando con ti, querido.', 'Austin Powers: The Spy Who Shagged Me', 1999, 'Comedy', '1990s', 'Vanessa Kensington', 'Elizabeth Hurley', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I don''t know what you mean, Austin. I''m the same Vane- You must be- -Tu imaginación está jugando con ti, querido.' and movie_title = 'Austin Powers: The Spy Who Shagged Me'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I don''t know what you mean, Austin. I''m the same Vane- You must be- -Tu imaginación está jugando con ti, querido.' and movie_title = 'Austin Powers: The Spy Who Shagged Me';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, I wouldn''t want to spoil your fun, Mr. Cheapskate!', 'Home Alone 2: Lost in New York', 1992, 'Comedy', '1990s', 'Kevin McCallister', 'Macaulay Culkin', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, I wouldn''t want to spoil your fun, Mr. Cheapskate!' and movie_title = 'Home Alone 2: Lost in New York'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Oh, I wouldn''t want to spoil your fun, Mr. Cheapskate!' and movie_title = 'Home Alone 2: Lost in New York';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'The world can really kick your ass. I only have a VAGUE recollection of when it wasn''t kickin'' mine.', 'Kingpin', 1996, 'Comedy', '1990s', 'Roy Munson', 'Woody Harrelson', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'The world can really kick your ass. I only have a VAGUE recollection of when it wasn''t kickin'' mine.' and movie_title = 'Kingpin'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'The world can really kick your ass. I only have a VAGUE recollection of when it wasn''t kickin'' mine.' and movie_title = 'Kingpin';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'How can you let them grill me for 6 hours?!', 'Sister Act', 1992, 'Comedy', '1990s', 'Vince LaRocca', 'Harvey Keitel', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'How can you let them grill me for 6 hours?!' and movie_title = 'Sister Act'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'How can you let them grill me for 6 hours?!' and movie_title = 'Sister Act';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, now I''m pissed! Now, I am REALLY PISSED!', 'As Good as It Gets', 1997, 'Comedy', '1990s', 'Melvin Udall', 'Jack Nicholson', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, now I''m pissed! Now, I am REALLY PISSED!' and movie_title = 'As Good as It Gets'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Oh, now I''m pissed! Now, I am REALLY PISSED!' and movie_title = 'As Good as It Gets';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'What''s it gonna be, star? What are the people gonna be screaming when Jamaica takes the hill?', 'Cool Runnings', 1993, 'Comedy', '1990s', 'Sanka Coffie', 'Doug E. Doug', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'What''s it gonna be, star? What are the people gonna be screaming when Jamaica takes the hill?' and movie_title = 'Cool Runnings'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'What''s it gonna be, star? What are the people gonna be screaming when Jamaica takes the hill?' and movie_title = 'Cool Runnings';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''ve got a new theory about marriage. Two people are in love, they live together, and then suddenly one day, they run out of conversation.', 'Four Weddings and a Funeral', 1994, 'Comedy', '1990s', 'Gareth', 'Simon Callow', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''ve got a new theory about marriage. Two people are in love, they live together, and then suddenly one day, they run out of conversation.' and movie_title = 'Four Weddings and a Funeral'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I''ve got a new theory about marriage. Two people are in love, they live together, and then suddenly one day, they run out of conversation.' and movie_title = 'Four Weddings and a Funeral';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You take the fruit of 40 years - hard lessons, mistakes - and you call it wisdom.', 'Wag the Dog', 1997, 'Comedy', '1990s', 'Stanley Motss', 'Dustin Hoffman', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You take the fruit of 40 years - hard lessons, mistakes - and you call it wisdom.' and movie_title = 'Wag the Dog'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'You take the fruit of 40 years - hard lessons, mistakes - and you call it wisdom.' and movie_title = 'Wag the Dog';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Kind of like Neil. And who gave you permission to tell Charlie there is no Santa Claus?', 'The Santa Clause', 1994, 'Comedy', '1990s', 'Scott Calvin', 'Tim Allen', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Kind of like Neil. And who gave you permission to tell Charlie there is no Santa Claus?' and movie_title = 'The Santa Clause'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Kind of like Neil. And who gave you permission to tell Charlie there is no Santa Claus?' and movie_title = 'The Santa Clause';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'That is absolutely not true!', 'Father of the Bride', 1991, 'Comedy', '1990s', 'George Stanley Banks', 'Steve Martin', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'That is absolutely not true!' and movie_title = 'Father of the Bride'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'That is absolutely not true!' and movie_title = 'Father of the Bride';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yah, but the deal was, the car first, see, then the forty thousand, like as if it was the ransom. I thought Shep told ya?', 'Fargo', 1996, 'Comedy', '1990s', 'Jerry Lundegaard', 'William H. Macy', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yah, but the deal was, the car first, see, then the forty thousand, like as if it was the ransom. I thought Shep told ya?' and movie_title = 'Fargo'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Yah, but the deal was, the car first, see, then the forty thousand, like as if it was the ransom. I thought Shep told ya?' and movie_title = 'Fargo';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'The truth was that I fell in love with you.', 'While You Were Sleeping', 1995, 'Comedy', '1990s', 'Lucy Moderatz', 'Sandra Bullock', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'The truth was that I fell in love with you.' and movie_title = 'While You Were Sleeping'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'The truth was that I fell in love with you.' and movie_title = 'While You Were Sleeping';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Someone help me! I''m still alive, only I''m very badly burned.', 'Austin Powers: International Man of Mystery', 1997, 'Comedy', '1990s', 'Mustafa', 'Will Ferrell', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Someone help me! I''m still alive, only I''m very badly burned.' and movie_title = 'Austin Powers: International Man of Mystery'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Someone help me! I''m still alive, only I''m very badly burned.' and movie_title = 'Austin Powers: International Man of Mystery';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''m in a fuckin'' zone!', 'White Men Can''t Jump', 1992, 'Comedy', '1990s', 'Billy Hoyle', 'Woody Harrelson', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''m in a fuckin'' zone!' and movie_title = 'White Men Can''t Jump'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I''m in a fuckin'' zone!' and movie_title = 'White Men Can''t Jump';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Influence? He lives in a SHACK!', 'Honeymoon in Vegas', 1992, 'Comedy', '1990s', 'Jack Singer', 'Nicolas Cage', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Influence? He lives in a SHACK!' and movie_title = 'Honeymoon in Vegas'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Influence? He lives in a SHACK!' and movie_title = 'Honeymoon in Vegas';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I mean, what if next Friday 400 women turn ''round and say He''s too fat, he''s too old and he''s a pigeon-chested little tosser? What happens then, eh?', 'The Full Monty', 1997, 'Comedy', '1990s', 'Dave', 'Mark Addy', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I mean, what if next Friday 400 women turn ''round and say He''s too fat, he''s too old and he''s a pigeon-chested little tosser? What happens then, eh?' and movie_title = 'The Full Monty'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I mean, what if next Friday 400 women turn ''round and say He''s too fat, he''s too old and he''s a pigeon-chested little tosser? What happens then, eh?' and movie_title = 'The Full Monty';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh yeah! What''s all this pet food for?', 'Ace Ventura: Pet Detective', 1994, 'Comedy', '1990s', 'Mr. Shickadance', 'Mark Margolis', '{"funny","sarcastic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh yeah! What''s all this pet food for?' and movie_title = 'Ace Ventura: Pet Detective'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Oh yeah! What''s all this pet food for?' and movie_title = 'Ace Ventura: Pet Detective';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Linda never came home. I know, because I waited 10 hours outside her house.', 'Election', 1999, 'Comedy', '1990s', 'James T. "Jim" McAllister', 'Matthew Broderick', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Linda never came home. I know, because I waited 10 hours outside her house.' and movie_title = 'Election'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Linda never came home. I know, because I waited 10 hours outside her house.' and movie_title = 'Election';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'What would you do if you were stuck in one place, and every day was exactly the same, and nothing that you did mattered?', 'Groundhog Day', 1993, 'Comedy', '1990s', 'Phil Connors', 'Bill Murray', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'What would you do if you were stuck in one place, and every day was exactly the same, and nothing that you did mattered?' and movie_title = 'Groundhog Day'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'What would you do if you were stuck in one place, and every day was exactly the same, and nothing that you did mattered?' and movie_title = 'Groundhog Day';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''ll tell ya one thing, they ain''t getting the TV!', 'Mars Attacks!', 1996, 'Comedy', '1990s', 'Sue-Ann Norris', 'O-Lan Jones', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''ll tell ya one thing, they ain''t getting the TV!' and movie_title = 'Mars Attacks!'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I''ll tell ya one thing, they ain''t getting the TV!' and movie_title = 'Mars Attacks!';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Jafar, Jafar, he''s our man, if he can''t do it, GREAT!!!!', 'Aladdin', 1992, 'Comedy', '1990s', 'The Genie', 'Robin Williams', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Jafar, Jafar, he''s our man, if he can''t do it, GREAT!!!!' and movie_title = 'Aladdin'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Jafar, Jafar, he''s our man, if he can''t do it, GREAT!!!!' and movie_title = 'Aladdin';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I didn''t shoplift the pootie. We were thrown together and -- I mean it''s two mutual people who -- Alright, I shoplifted the pootie.', 'Jerry Maguire', 1996, 'Comedy', '1990s', 'Jerry Maguire', 'Tom Cruise', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I didn''t shoplift the pootie. We were thrown together and -- I mean it''s two mutual people who -- Alright, I shoplifted the pootie.' and movie_title = 'Jerry Maguire'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I didn''t shoplift the pootie. We were thrown together and -- I mean it''s two mutual people who -- Alright, I shoplifted the pootie.' and movie_title = 'Jerry Maguire';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You bob for apples in the toilet! And you like it!', 'The Sandlot', 1993, 'Comedy', '1990s', 'Phillips', 'Wil Horneff', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You bob for apples in the toilet! And you like it!' and movie_title = 'The Sandlot'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'You bob for apples in the toilet! And you like it!' and movie_title = 'The Sandlot';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Alligators are aggressive because of an enlargement - medulla oblongata. It''s the sector of the brain that controls the aggressive behavior.', 'The Waterboy', 1998, 'Comedy', '1990s', 'Student', 'Matt Baylis', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Alligators are aggressive because of an enlargement - medulla oblongata. It''s the sector of the brain that controls the aggressive behavior.' and movie_title = 'The Waterboy'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Alligators are aggressive because of an enlargement - medulla oblongata. It''s the sector of the brain that controls the aggressive behavior.' and movie_title = 'The Waterboy';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Audrey! Let me explain, something has happened to me!', 'Liar Liar', 1997, 'Comedy', '1990s', 'Fletcher Reede', 'Jim Carrey', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Audrey! Let me explain, something has happened to me!' and movie_title = 'Liar Liar'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Audrey! Let me explain, something has happened to me!' and movie_title = 'Liar Liar';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Let''s get out of here before one of those things kills Guy!', 'Galaxy Quest', 1999, 'Comedy', '1990s', 'Gwen DeMarco', 'Sigourney Weaver', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Let''s get out of here before one of those things kills Guy!' and movie_title = 'Galaxy Quest'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Let''s get out of here before one of those things kills Guy!' and movie_title = 'Galaxy Quest';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Unbelievable! They''re as deluded about their lives as they are about those hideous clothes.', 'Romy and Michele''s High School Reunion', 1997, 'Comedy', '1990s', 'Christie Masters', 'Julia Campbell', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Unbelievable! They''re as deluded about their lives as they are about those hideous clothes.' and movie_title = 'Romy and Michele''s High School Reunion'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Unbelievable! They''re as deluded about their lives as they are about those hideous clothes.' and movie_title = 'Romy and Michele''s High School Reunion';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You just wasted another fucking beer!', 'Dazed and Confused', 1993, 'Comedy', '1990s', 'Benny O''Donnell', 'Cole Hauser', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You just wasted another fucking beer!' and movie_title = 'Dazed and Confused'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'You just wasted another fucking beer!' and movie_title = 'Dazed and Confused';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'No we do not have a problem, so leaf us alone!', 'Father of the Bride Part II', 1995, 'Comedy', '1990s', 'Franck Eggelhoffer', 'Martin Short', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'No we do not have a problem, so leaf us alone!' and movie_title = 'Father of the Bride Part II'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'No we do not have a problem, so leaf us alone!' and movie_title = 'Father of the Bride Part II';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'There was nothing wrong with it ... until I was about twelve years old and that no-talent ass clown became famous and started winning Grammys.', 'Office Space', 1999, 'Comedy', '1990s', 'Michael Bolton', 'David Herman', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'There was nothing wrong with it ... until I was about twelve years old and that no-talent ass clown became famous and started winning Grammys.' and movie_title = 'Office Space'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'There was nothing wrong with it ... until I was about twelve years old and that no-talent ass clown became famous and started winning Grammys.' and movie_title = 'Office Space';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Ms. Stoeger, that machine is just a lawsuit waiting to happen!', 'Clueless', 1995, 'Comedy', '1990s', 'Cher Horowitz', 'Alicia Silverstone', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Ms. Stoeger, that machine is just a lawsuit waiting to happen!' and movie_title = 'Clueless'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Ms. Stoeger, that machine is just a lawsuit waiting to happen!' and movie_title = 'Clueless';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I paid the doorman $20 - $20, in those days!', 'The Birdcage', 1996, 'Comedy', '1990s', 'Katharine Archer', 'Christine Baranski', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I paid the doorman $20 - $20, in those days!' and movie_title = 'The Birdcage'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I paid the doorman $20 - $20, in those days!' and movie_title = 'The Birdcage';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well, that''s where I see things just a little differently. Contract or no, I will not bow to any sponsor.', 'Wayne''s World', 1992, 'Comedy', '1990s', 'Wayne Campbell', 'Mike Myers', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well, that''s where I see things just a little differently. Contract or no, I will not bow to any sponsor.' and movie_title = 'Wayne''s World'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Well, that''s where I see things just a little differently. Contract or no, I will not bow to any sponsor.' and movie_title = 'Wayne''s World';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I just sat next to her on that bus and had conversation all the way to school. And next to Momma, no one ever talked to me or asked me questions.', 'Forrest Gump', 1994, 'Comedy', '1990s', 'Forrest Gump', 'Tom Hanks', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I just sat next to her on that bus and had conversation all the way to school. And next to Momma, no one ever talked to me or asked me questions.' and movie_title = 'Forrest Gump'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I just sat next to her on that bus and had conversation all the way to school. And next to Momma, no one ever talked to me or asked me questions.' and movie_title = 'Forrest Gump';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Look, I''m married, I''m happy. That''s what I want, so let''s not confuse things.', 'A League of Their Own', 1992, 'Comedy', '1990s', 'Dottie Hinson', 'Geena Davis', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Look, I''m married, I''m happy. That''s what I want, so let''s not confuse things.' and movie_title = 'A League of Their Own'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Look, I''m married, I''m happy. That''s what I want, so let''s not confuse things.' and movie_title = 'A League of Their Own';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'It''s a good thing he''s his mother''s son. If he looked anything like you, he''d never get on the ballot.', 'Grumpy Old Men', 1993, 'Comedy', '1990s', 'John Gustafson', 'Jack Lemmon', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'It''s a good thing he''s his mother''s son. If he looked anything like you, he''d never get on the ballot.' and movie_title = 'Grumpy Old Men'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'It''s a good thing he''s his mother''s son. If he looked anything like you, he''d never get on the ballot.' and movie_title = 'Grumpy Old Men';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'He won''t see you? Well, we''ll show you where he lives.', 'What About Bob?', 1991, 'Comedy', '1990s', 'Mr. Guttman', 'Tom Aldredge', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'He won''t see you? Well, we''ll show you where he lives.' and movie_title = 'What About Bob?'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'He won''t see you? Well, we''ll show you where he lives.' and movie_title = 'What About Bob?';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Hey, hey, get off the stage, man! You ain''t in show business.', 'The Nutty Professor', 1996, 'Comedy', '1990s', 'Reggie Warrington', 'Dave Chappelle', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Hey, hey, get off the stage, man! You ain''t in show business.' and movie_title = 'The Nutty Professor'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Hey, hey, get off the stage, man! You ain''t in show business.' and movie_title = 'The Nutty Professor';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Is that really true? I mean, would you let yourself be killed to save his life?', 'Dave', 1993, 'Comedy', '1990s', 'Dave Kovic', 'Kevin Kline', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Is that really true? I mean, would you let yourself be killed to save his life?' and movie_title = 'Dave'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Is that really true? I mean, would you let yourself be killed to save his life?' and movie_title = 'Dave';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'What? Um, shouldn''t you, uh, vote a bridesmaid, or, uh, someone you''ve known at least 45 minutes?', 'My Best Friend''s Wedding', 1997, 'Comedy', '1990s', 'Julianne Potter', 'Julia Roberts', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'What? Um, shouldn''t you, uh, vote a bridesmaid, or, uh, someone you''ve known at least 45 minutes?' and movie_title = 'My Best Friend''s Wedding'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'What? Um, shouldn''t you, uh, vote a bridesmaid, or, uh, someone you''ve known at least 45 minutes?' and movie_title = 'My Best Friend''s Wedding';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''m not a policeman, I''m a princess!', 'Kindergarten Cop', 1990, 'Comedy', '1990s', 'Emma', 'Sarah Rose Karr', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''m not a policeman, I''m a princess!' and movie_title = 'Kindergarten Cop'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I''m not a policeman, I''m a princess!' and movie_title = 'Kindergarten Cop';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Destiny is something we''ve invented because we can''t stand the fact that everything that happens is accidental.', 'Sleepless in Seattle', 1993, 'Comedy', '1990s', 'Annie Reed', 'Meg Ryan', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Destiny is something we''ve invented because we can''t stand the fact that everything that happens is accidental.' and movie_title = 'Sleepless in Seattle'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Destiny is something we''ve invented because we can''t stand the fact that everything that happens is accidental.' and movie_title = 'Sleepless in Seattle';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''m a person too, Pop, goddammit! I''m a person too!', 'The Wedding Singer', 1998, 'Comedy', '1990s', 'Dave''s friend', 'Peter Dante', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''m a person too, Pop, goddammit! I''m a person too!' and movie_title = 'The Wedding Singer'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I''m a person too, Pop, goddammit! I''m a person too!' and movie_title = 'The Wedding Singer';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'But she''s a mutant! What if she never dates?', '10 Things I Hate About You', 1999, 'Comedy', '1990s', 'Bianca Stratford', 'Larisa Oleynik', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'But she''s a mutant! What if she never dates?' and movie_title = '10 Things I Hate About You'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'But she''s a mutant! What if she never dates?' and movie_title = '10 Things I Hate About You';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well, my dad is the head of a worldwide evil organization... with aspirations of world domination.', 'Austin Powers: The Spy Who Shagged Me', 1999, 'Comedy', '1990s', 'Scott Evil', 'Seth Green', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well, my dad is the head of a worldwide evil organization... with aspirations of world domination.' and movie_title = 'Austin Powers: The Spy Who Shagged Me'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Well, my dad is the head of a worldwide evil organization... with aspirations of world domination.' and movie_title = 'Austin Powers: The Spy Who Shagged Me';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Ladies and gentlemen of the jury, I''d like to apologize to my family for whatever displeasure I might''ve caused you.', 'Home Alone 2: Lost in New York', 1992, 'Comedy', '1990s', 'Buzz McCallister', 'Devon Ratray', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Ladies and gentlemen of the jury, I''d like to apologize to my family for whatever displeasure I might''ve caused you.' and movie_title = 'Home Alone 2: Lost in New York'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Ladies and gentlemen of the jury, I''d like to apologize to my family for whatever displeasure I might''ve caused you.' and movie_title = 'Home Alone 2: Lost in New York';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'All right, make it an extra large, two sugars, lots of cream. Lots of cream.', 'Kingpin', 1996, 'Comedy', '1990s', 'Ishmael Boorg', 'Randy Quaid', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'All right, make it an extra large, two sugars, lots of cream. Lots of cream.' and movie_title = 'Kingpin'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'All right, make it an extra large, two sugars, lots of cream. Lots of cream.' and movie_title = 'Kingpin';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'John, Paul, George, and... Ringo!', 'Sister Act', 1992, 'Comedy', '1990s', 'Deloris Van Cartier', 'Whoopi Goldberg', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'John, Paul, George, and... Ringo!' and movie_title = 'Sister Act'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'John, Paul, George, and... Ringo!' and movie_title = 'Sister Act';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well, not until now, for Christ''s sake!', 'As Good as It Gets', 1997, 'Comedy', '1990s', 'Melvin Udall', 'Jack Nicholson', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well, not until now, for Christ''s sake!' and movie_title = 'As Good as It Gets'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Well, not until now, for Christ''s sake!' and movie_title = 'As Good as It Gets';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''m going to take a hot bath, I''m getting cold just thinking about all this ice.', 'Cool Runnings', 1993, 'Comedy', '1990s', 'Sanka Coffie', 'Doug E. Doug', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''m going to take a hot bath, I''m getting cold just thinking about all this ice.' and movie_title = 'Cool Runnings'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I''m going to take a hot bath, I''m getting cold just thinking about all this ice.' and movie_title = 'Cool Runnings';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Basically you''re saying marriage is just a way of getting out of an embarrassing pause in conversation.', 'Four Weddings and a Funeral', 1994, 'Comedy', '1990s', 'Charles', 'Hugh Grant', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Basically you''re saying marriage is just a way of getting out of an embarrassing pause in conversation.' and movie_title = 'Four Weddings and a Funeral'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Basically you''re saying marriage is just a way of getting out of an embarrassing pause in conversation.' and movie_title = 'Four Weddings and a Funeral';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'It''s, like, a union thing? What would they do if I did tell someone about this?', 'Wag the Dog', 1997, 'Comedy', '1990s', 'Tracy Lime', 'Kirsten Dunst', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'It''s, like, a union thing? What would they do if I did tell someone about this?' and movie_title = 'Wag the Dog'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'It''s, like, a union thing? What would they do if I did tell someone about this?' and movie_title = 'Wag the Dog';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Look, you put the P next to the kids who are nice, and a C next to the naughty ones.', 'The Santa Clause', 1994, 'Comedy', '1990s', 'Bernard', 'David Krumholtz', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Look, you put the P next to the kids who are nice, and a C next to the naughty ones.' and movie_title = 'The Santa Clause'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Look, you put the P next to the kids who are nice, and a C next to the naughty ones.' and movie_title = 'The Santa Clause';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'This was where I was gonna lower the boom. But instead, I looked into his weepy eyes and found my self saying: Sure, I''ll tell her.', 'Father of the Bride', 1991, 'Comedy', '1990s', 'George Stanley Banks', 'Steve Martin', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'This was where I was gonna lower the boom. But instead, I looked into his weepy eyes and found my self saying: Sure, I''ll tell her.' and movie_title = 'Father of the Bride'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'This was where I was gonna lower the boom. But instead, I looked into his weepy eyes and found my self saying: Sure, I''ll tell her.' and movie_title = 'Father of the Bride';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''m not gonna sit here and debate. I will say this though, what Shep told us didn''t make a whole lot of sense.', 'Fargo', 1996, 'Comedy', '1990s', 'Carl Showalter', 'Steve Buscemi', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''m not gonna sit here and debate. I will say this though, what Shep told us didn''t make a whole lot of sense.' and movie_title = 'Fargo'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I''m not gonna sit here and debate. I will say this though, what Shep told us didn''t make a whole lot of sense.' and movie_title = 'Fargo';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'It is to the person who sits in it.', 'While You Were Sleeping', 1995, 'Comedy', '1990s', 'Lucy Moderatz', 'Sandra Bullock', '{"funny"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'It is to the person who sits in it.' and movie_title = 'While You Were Sleeping'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'It is to the person who sits in it.' and movie_title = 'While You Were Sleeping';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'It''s my happening, baby, and it freaks me out!', 'Austin Powers: International Man of Mystery', 1997, 'Comedy', '1990s', 'Austin Powers', 'Mike Myers', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'It''s my happening, baby, and it freaks me out!' and movie_title = 'Austin Powers: International Man of Mystery'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'It''s my happening, baby, and it freaks me out!' and movie_title = 'Austin Powers: International Man of Mystery';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'What the hell does that mean, Listen to the woman? I TRIED to listen to the woman and you''re the one who talked me out of it.', 'White Men Can''t Jump', 1992, 'Comedy', '1990s', 'Billy Hoyle', 'Woody Harrelson', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'What the hell does that mean, Listen to the woman? I TRIED to listen to the woman and you''re the one who talked me out of it.' and movie_title = 'White Men Can''t Jump'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'What the hell does that mean, Listen to the woman? I TRIED to listen to the woman and you''re the one who talked me out of it.' and movie_title = 'White Men Can''t Jump';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'My father left home when I was 5. That''s why I''m named Jack, as in, Jack tell your mother I''m just going out to get the paper.', 'Honeymoon in Vegas', 1992, 'Comedy', '1990s', 'Jack Singer', 'Nicolas Cage', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'My father left home when I was 5. That''s why I''m named Jack, as in, Jack tell your mother I''m just going out to get the paper.' and movie_title = 'Honeymoon in Vegas'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'My father left home when I was 5. That''s why I''m named Jack, as in, Jack tell your mother I''m just going out to get the paper.' and movie_title = 'Honeymoon in Vegas';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I never said nowt about her personality, like. I mean, she''s probably quite nice if you get to know her.', 'The Full Monty', 1997, 'Comedy', '1990s', 'Lomper', 'Steve Huison', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I never said nowt about her personality, like. I mean, she''s probably quite nice if you get to know her.' and movie_title = 'The Full Monty'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I never said nowt about her personality, like. I mean, she''s probably quite nice if you get to know her.' and movie_title = 'The Full Monty';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Martha Metz? Oh, yeah, the bitch!', 'Ace Ventura: Pet Detective', 1994, 'Comedy', '1990s', 'Ace Ventura', 'Jim Carrey', '{"funny","sarcastic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Martha Metz? Oh, yeah, the bitch!' and movie_title = 'Ace Ventura: Pet Detective'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Martha Metz? Oh, yeah, the bitch!' and movie_title = 'Ace Ventura: Pet Detective';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You know Tracy, I noticed you have no close friends.', 'Election', 1999, 'Comedy', '1990s', 'Dave Novotny', 'Mark Harelik', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You know Tracy, I noticed you have no close friends.' and movie_title = 'Election'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'You know Tracy, I noticed you have no close friends.' and movie_title = 'Election';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'About how you can start a day with one kind of expectation and end up so completely different.', 'Groundhog Day', 1993, 'Comedy', '1990s', 'Rita', 'Andie MacDowell', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'About how you can start a day with one kind of expectation and end up so completely different.' and movie_title = 'Groundhog Day'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'About how you can start a day with one kind of expectation and end up so completely different.' and movie_title = 'Groundhog Day';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You can''t have Martians running all over Nevada!', 'Mars Attacks!', 1996, 'Comedy', '1990s', 'General Decker', 'Rod Steiger', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You can''t have Martians running all over Nevada!' and movie_title = 'Mars Attacks!'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'You can''t have Martians running all over Nevada!' and movie_title = 'Mars Attacks!';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oy! 10,000 years will give you such a crick in the neck!', 'Aladdin', 1992, 'Comedy', '1990s', 'The Genie', 'Robin Williams', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oy! 10,000 years will give you such a crick in the neck!' and movie_title = 'Aladdin'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Oy! 10,000 years will give you such a crick in the neck!' and movie_title = 'Aladdin';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I mean, because, friends can tell each other anything if we have our friends hats on, right?', 'Jerry Maguire', 1996, 'Comedy', '1990s', 'Jerry Maguire', 'Tom Cruise', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I mean, because, friends can tell each other anything if we have our friends hats on, right?' and movie_title = 'Jerry Maguire'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I mean, because, friends can tell each other anything if we have our friends hats on, right?' and movie_title = 'Jerry Maguire';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Ham, you idiot! Now we can''t play no more!', 'The Sandlot', 1993, 'Comedy', '1990s', 'Older Benny', 'Pablo P. Vitar', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Ham, you idiot! Now we can''t play no more!' and movie_title = 'The Sandlot'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Ham, you idiot! Now we can''t play no more!' and movie_title = 'The Sandlot';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yeah, that was pretty funny. How ''bout the time Bobby tackled the guy from Louisville, and threw him into the stands?', 'The Waterboy', 1998, 'Comedy', '1990s', 'Lyle Robideaux', 'Jonathan Loughran', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yeah, that was pretty funny. How ''bout the time Bobby tackled the guy from Louisville, and threw him into the stands?' and movie_title = 'The Waterboy'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Yeah, that was pretty funny. How ''bout the time Bobby tackled the guy from Louisville, and threw him into the stands?' and movie_title = 'The Waterboy';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You can''t move to Boston, I''ll never see Max!', 'Liar Liar', 1997, 'Comedy', '1990s', 'Fletcher Reede', 'Jim Carrey', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You can''t move to Boston, I''ll never see Max!' and movie_title = 'Liar Liar'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'You can''t move to Boston, I''ll never see Max!' and movie_title = 'Liar Liar';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I remember that sound! That''s a bad sound!', 'Galaxy Quest', 1999, 'Comedy', '1990s', 'Gwen DeMarco', 'Sigourney Weaver', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I remember that sound! That''s a bad sound!' and movie_title = 'Galaxy Quest'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I remember that sound! That''s a bad sound!' and movie_title = 'Galaxy Quest';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Nice outfits. Post-It''s must be really lucrative!', 'Romy and Michele''s High School Reunion', 1997, 'Comedy', '1990s', 'Christie Masters', 'Julia Campbell', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Nice outfits. Post-It''s must be really lucrative!' and movie_title = 'Romy and Michele''s High School Reunion'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Nice outfits. Post-It''s must be really lucrative!' and movie_title = 'Romy and Michele''s High School Reunion';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'No, you can''t give a build-up like that and not deliver. You know, a perfect female body, it''s not a bad start.', 'Dazed and Confused', 1993, 'Comedy', '1990s', 'Mike Newhouse', 'Adam Goldberg', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'No, you can''t give a build-up like that and not deliver. You know, a perfect female body, it''s not a bad start.' and movie_title = 'Dazed and Confused'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'No, you can''t give a build-up like that and not deliver. You know, a perfect female body, it''s not a bad start.' and movie_title = 'Dazed and Confused';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'How would you like to go through life with the name Cooper Banks-Mackenzie? The kid''s going to sound like a law firm.', 'Father of the Bride Part II', 1995, 'Comedy', '1990s', 'Matty Banks', 'Kieran Culkin', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'How would you like to go through life with the name Cooper Banks-Mackenzie? The kid''s going to sound like a law firm.' and movie_title = 'Father of the Bride Part II'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'How would you like to go through life with the name Cooper Banks-Mackenzie? The kid''s going to sound like a law firm.' and movie_title = 'Father of the Bride Part II';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'There was nothing wrong with it, until I was about 12 years old and that no talent ass-clown became famous and started winning Grammys.', 'Office Space', 1999, 'Comedy', '1990s', 'Michael Bolton', 'David Herman', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'There was nothing wrong with it, until I was about 12 years old and that no talent ass-clown became famous and started winning Grammys.' and movie_title = 'Office Space'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'There was nothing wrong with it, until I was about 12 years old and that no talent ass-clown became famous and started winning Grammys.' and movie_title = 'Office Space';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Hello?! It was his 50th birthday!', 'Clueless', 1995, 'Comedy', '1990s', 'Cher Horowitz', 'Alicia Silverstone', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Hello?! It was his 50th birthday!' and movie_title = 'Clueless'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Hello?! It was his 50th birthday!' and movie_title = 'Clueless';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Sweetie, you''re wasting your gum!', 'The Birdcage', 1996, 'Comedy', '1990s', 'Albert Goldman', 'Nathan Lane', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Sweetie, you''re wasting your gum!' and movie_title = 'The Birdcage'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Sweetie, you''re wasting your gum!' and movie_title = 'The Birdcage';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Wow. ''64 Fender Stratocaster in classic white with triple single coil pickups and a whammy bar.', 'Wayne''s World', 1992, 'Comedy', '1990s', 'Cassandra Wong', 'Tia Carrere', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Wow. ''64 Fender Stratocaster in classic white with triple single coil pickups and a whammy bar.' and movie_title = 'Wayne''s World'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Wow. ''64 Fender Stratocaster in classic white with triple single coil pickups and a whammy bar.' and movie_title = 'Wayne''s World';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'They said it was a million-dollar wound, but the army must keep that money cuz I ain''t seen a nickel of that million dollars.', 'Forrest Gump', 1994, 'Comedy', '1990s', 'Forrest Gump', 'Tom Hanks', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'They said it was a million-dollar wound, but the army must keep that money cuz I ain''t seen a nickel of that million dollars.' and movie_title = 'Forrest Gump'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'They said it was a million-dollar wound, but the army must keep that money cuz I ain''t seen a nickel of that million dollars.' and movie_title = 'Forrest Gump';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'What should we do - send the boys returning from war back to the kitchen?', 'A League of Their Own', 1992, 'Comedy', '1990s', 'Walter Harvey', 'Garry Marshall', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'What should we do - send the boys returning from war back to the kitchen?' and movie_title = 'A League of Their Own'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'What should we do - send the boys returning from war back to the kitchen?' and movie_title = 'A League of Their Own';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Did you hear, someone moved into the old Klickner place? A woman.', 'Grumpy Old Men', 1993, 'Comedy', '1990s', 'John Gustafson', 'Jack Lemmon', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Did you hear, someone moved into the old Klickner place? A woman.' and movie_title = 'Grumpy Old Men'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Did you hear, someone moved into the old Klickner place? A woman.' and movie_title = 'Grumpy Old Men';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Hello, my name is Bob. Would you knock me out, please?', 'What About Bob?', 1991, 'Comedy', '1990s', 'Bob Wiley', 'Bill Murray', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Hello, my name is Bob. Would you knock me out, please?' and movie_title = 'What About Bob?'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Hello, my name is Bob. Would you knock me out, please?' and movie_title = 'What About Bob?';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'What are you talking about leaving? We just got here!', 'The Nutty Professor', 1996, 'Comedy', '1990s', 'Buddy Love', 'Eddie Murphy', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'What are you talking about leaving? We just got here!' and movie_title = 'The Nutty Professor'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'What are you talking about leaving? We just got here!' and movie_title = 'The Nutty Professor';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Bob, at some point we''re gonna have to call the Vice President.', 'Dave', 1993, 'Comedy', '1990s', 'Alan Reed', 'Kevin Dunn', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Bob, at some point we''re gonna have to call the Vice President.' and movie_title = 'Dave'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Bob, at some point we''re gonna have to call the Vice President.' and movie_title = 'Dave';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Listen, Jules, why don''t we just stop and have a drink, and you take a later flight.', 'My Best Friend''s Wedding', 1997, 'Comedy', '1990s', 'George', 'Rupert Everett', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Listen, Jules, why don''t we just stop and have a drink, and you take a later flight.' and movie_title = 'My Best Friend''s Wedding'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Listen, Jules, why don''t we just stop and have a drink, and you take a later flight.' and movie_title = 'My Best Friend''s Wedding';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Take your toy back to the carpet!', 'Kindergarten Cop', 1990, 'Comedy', '1990s', 'Detective John Kimble', 'Arnold Schwarzenegger', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Take your toy back to the carpet!' and movie_title = 'Kindergarten Cop'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Take your toy back to the carpet!' and movie_title = 'Kindergarten Cop';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'In the movies, women are always scratching up the men''s back and screaming and stuff when they''re having sex.', 'Sleepless in Seattle', 1993, 'Comedy', '1990s', 'Jonah Baldwin', 'Ross Malinger', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'In the movies, women are always scratching up the men''s back and screaming and stuff when they''re having sex.' and movie_title = 'Sleepless in Seattle'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'In the movies, women are always scratching up the men''s back and screaming and stuff when they''re having sex.' and movie_title = 'Sleepless in Seattle';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'The best man, the better man! Aooooooow!', 'The Wedding Singer', 1998, 'Comedy', '1990s', 'Dave''s friend', 'Peter Dante', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'The best man, the better man! Aooooooow!' and movie_title = 'The Wedding Singer'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'The best man, the better man! Aooooooow!' and movie_title = 'The Wedding Singer';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You know she could just like the color!', '10 Things I Hate About You', 1999, 'Comedy', '1990s', 'Cameron James', 'Joseph Gordon-Levitt', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You know she could just like the color!' and movie_title = '10 Things I Hate About You'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'You know she could just like the color!' and movie_title = '10 Things I Hate About You';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Why not use your knowledge of the future to play the stock market? We could make trillions.', 'Austin Powers: The Spy Who Shagged Me', 1999, 'Comedy', '1990s', 'Number Two', 'Robert Wagner', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Why not use your knowledge of the future to play the stock market? We could make trillions.' and movie_title = 'Austin Powers: The Spy Who Shagged Me'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Why not use your knowledge of the future to play the stock market? We could make trillions.' and movie_title = 'Austin Powers: The Spy Who Shagged Me';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Hey, Kevin, you''d better go put your tie on. We don''t wanna be late for the Christmas pageant.', 'Home Alone 2: Lost in New York', 1992, 'Comedy', '1990s', 'Peter McCallister', 'John Heard', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Hey, Kevin, you''d better go put your tie on. We don''t wanna be late for the Christmas pageant.' and movie_title = 'Home Alone 2: Lost in New York'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Hey, Kevin, you''d better go put your tie on. We don''t wanna be late for the Christmas pageant.' and movie_title = 'Home Alone 2: Lost in New York';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Look, Mr. Munster, you''re not exactly the smartest guy I ever ran across.', 'Kingpin', 1996, 'Comedy', '1990s', 'Claudia', 'Vanessa Angel', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Look, Mr. Munster, you''re not exactly the smartest guy I ever ran across.' and movie_title = 'Kingpin'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Look, Mr. Munster, you''re not exactly the smartest guy I ever ran across.' and movie_title = 'Kingpin';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Mary Lazarus, as soon as I walked through the door, I knew that you knew this. Now, you''re somebody who''s into hard work and discipline, aren''t you?', 'Sister Act', 1992, 'Comedy', '1990s', 'Deloris Van Cartier', 'Whoopi Goldberg', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Mary Lazarus, as soon as I walked through the door, I knew that you knew this. Now, you''re somebody who''s into hard work and discipline, aren''t you?' and movie_title = 'Sister Act'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Mary Lazarus, as soon as I walked through the door, I knew that you knew this. Now, you''re somebody who''s into hard work and discipline, aren''t you?' and movie_title = 'Sister Act';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Assault and battery! And you''re black!', 'As Good as It Gets', 1997, 'Comedy', '1990s', 'Melvin Udall', 'Jack Nicholson', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Assault and battery! And you''re black!' and movie_title = 'As Good as It Gets'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Assault and battery! And you''re black!' and movie_title = 'As Good as It Gets';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You mean winter, as in igloos and Eskimos and penguins and ICE?', 'Cool Runnings', 1993, 'Comedy', '1990s', 'Sanka Coffie', 'Doug E. Doug', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You mean winter, as in igloos and Eskimos and penguins and ICE?' and movie_title = 'Cool Runnings'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'You mean winter, as in igloos and Eskimos and penguins and ICE?' and movie_title = 'Cool Runnings';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'It''s probably ''cause you''re a bit scruffy. Or it could also be ''cause you haven''t met the right girl.', 'Four Weddings and a Funeral', 1994, 'Comedy', '1990s', 'Matthew', 'John Hannah', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'It''s probably ''cause you''re a bit scruffy. Or it could also be ''cause you haven''t met the right girl.' and movie_title = 'Four Weddings and a Funeral'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'It''s probably ''cause you''re a bit scruffy. Or it could also be ''cause you haven''t met the right girl.' and movie_title = 'Four Weddings and a Funeral';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'It''s all, you know, thinking ahead, thinking ahead. That''s what producing is.', 'Wag the Dog', 1997, 'Comedy', '1990s', 'Stanley Motss', 'Dustin Hoffman', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'It''s all, you know, thinking ahead, thinking ahead. That''s what producing is.' and movie_title = 'Wag the Dog'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'It''s all, you know, thinking ahead, thinking ahead. That''s what producing is.' and movie_title = 'Wag the Dog';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Hey, Sport, I feel like going out. What do you say we go to the zoo?', 'The Santa Clause', 1994, 'Comedy', '1990s', 'Scott Calvin', 'Tim Allen', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Hey, Sport, I feel like going out. What do you say we go to the zoo?' and movie_title = 'The Santa Clause'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Hey, Sport, I feel like going out. What do you say we go to the zoo?' and movie_title = 'The Santa Clause';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'The reason I''m asking all these questions is I have a great idea where we can have this lovely, not small, but not too big wedding.', 'Father of the Bride', 1991, 'Comedy', '1990s', 'George Stanley Banks', 'Steve Martin', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'The reason I''m asking all these questions is I have a great idea where we can have this lovely, not small, but not too big wedding.' and movie_title = 'Father of the Bride'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'The reason I''m asking all these questions is I have a great idea where we can have this lovely, not small, but not too big wedding.' and movie_title = 'Father of the Bride';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yeah, okay, well, sit down then. I''m Carl Showalter and this is my associate Gaear Grimsrud.', 'Fargo', 1996, 'Comedy', '1990s', 'Carl Showalter', 'Steve Buscemi', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yeah, okay, well, sit down then. I''m Carl Showalter and this is my associate Gaear Grimsrud.' and movie_title = 'Fargo'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Yeah, okay, well, sit down then. I''m Carl Showalter and this is my associate Gaear Grimsrud.' and movie_title = 'Fargo';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You shot me right in the arm! Why did--?!', 'Austin Powers: International Man of Mystery', 1997, 'Comedy', '1990s', 'Mustafa', 'Will Ferrell', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You shot me right in the arm! Why did--?!' and movie_title = 'Austin Powers: International Man of Mystery'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'You shot me right in the arm! Why did--?!' and movie_title = 'Austin Powers: International Man of Mystery';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'A white man wants to win first, look good second. A black man wants to look good first, win second.', 'White Men Can''t Jump', 1992, 'Comedy', '1990s', 'Billy Hoyle', 'Woody Harrelson', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'A white man wants to win first, look good second. A black man wants to look good first, win second.' and movie_title = 'White Men Can''t Jump'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'A white man wants to win first, look good second. A black man wants to look good first, win second.' and movie_title = 'White Men Can''t Jump';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'People get married and then they do the most hideous, unbelievable things to each other.', 'Honeymoon in Vegas', 1992, 'Comedy', '1990s', 'Jack Singer', 'Nicolas Cage', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'People get married and then they do the most hideous, unbelievable things to each other.' and movie_title = 'Honeymoon in Vegas'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'People get married and then they do the most hideous, unbelievable things to each other.' and movie_title = 'Honeymoon in Vegas';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I know. You could stand in middle of road and have a mate run smack into you right fast.', 'The Full Monty', 1997, 'Comedy', '1990s', 'Dave', 'Mark Addy', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I know. You could stand in middle of road and have a mate run smack into you right fast.' and movie_title = 'The Full Monty'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I know. You could stand in middle of road and have a mate run smack into you right fast.' and movie_title = 'The Full Monty';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Of course! This is Super Bowl!', 'Ace Ventura: Pet Detective', 1994, 'Comedy', '1990s', 'Emilio', 'Tone Loc', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Of course! This is Super Bowl!' and movie_title = 'Ace Ventura: Pet Detective'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Of course! This is Super Bowl!' and movie_title = 'Ace Ventura: Pet Detective';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select '{as narrator}: There is something else about Tracy.', 'Election', 1999, 'Comedy', '1990s', 'James T. "Jim" McAllister', 'Matthew Broderick', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = '{as narrator}: There is something else about Tracy.' and movie_title = 'Election'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = '{as narrator}: There is something else about Tracy.' and movie_title = 'Election';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Every morning I wake up without a scratch on me, not a dent in the fender: I am an immortal.', 'Groundhog Day', 1993, 'Comedy', '1990s', 'Phil Connors', 'Bill Murray', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Every morning I wake up without a scratch on me, not a dent in the fender: I am an immortal.' and movie_title = 'Groundhog Day'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Every morning I wake up without a scratch on me, not a dent in the fender: I am an immortal.' and movie_title = 'Groundhog Day';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'The Martians just blew up the donut shop!', 'Mars Attacks!', 1996, 'Comedy', '1990s', 'Richie Norris', 'Lukas Haas', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'The Martians just blew up the donut shop!' and movie_title = 'Mars Attacks!'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'The Martians just blew up the donut shop!' and movie_title = 'Mars Attacks!';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Abu, this is no time to panic! Start panicking!', 'Aladdin', 1992, 'Comedy', '1990s', 'Aladdin', 'Scott Weinger', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Abu, this is no time to panic! Start panicking!' and movie_title = 'Aladdin'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Abu, this is no time to panic! Start panicking!' and movie_title = 'Aladdin';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Tell me, because it''s been a month, and she''s about to take another job in San Diego.', 'Jerry Maguire', 1996, 'Comedy', '1990s', 'Jerry Maguire', 'Tom Cruise', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Tell me, because it''s been a month, and she''s about to take another job in San Diego.' and movie_title = 'Jerry Maguire'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Tell me, because it''s been a month, and she''s about to take another job in San Diego.' and movie_title = 'Jerry Maguire';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You eat dog crap for breakfast, geek!', 'The Sandlot', 1993, 'Comedy', '1990s', 'Phillips', 'Wil Horneff', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You eat dog crap for breakfast, geek!' and movie_title = 'The Sandlot'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'You eat dog crap for breakfast, geek!' and movie_title = 'The Sandlot';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well, even though he was slightly discourteous to me recently, I''m gonna have to say Captain Insano.', 'The Waterboy', 1998, 'Comedy', '1990s', 'Robert "Bobby" Boucher', 'Adam Sandler', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well, even though he was slightly discourteous to me recently, I''m gonna have to say Captain Insano.' and movie_title = 'The Waterboy'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Well, even though he was slightly discourteous to me recently, I''m gonna have to say Captain Insano.' and movie_title = 'The Waterboy';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You are such a better lover than my husband!', 'Liar Liar', 1997, 'Comedy', '1990s', 'Samantha Cole', 'Jennifer Tilly', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You are such a better lover than my husband!' and movie_title = 'Liar Liar'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'You are such a better lover than my husband!' and movie_title = 'Liar Liar';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Look, I have one job on this lousy ship. It''s stupid, but I''m gonna do it, okay?', 'Galaxy Quest', 1999, 'Comedy', '1990s', 'Gwen DeMarco', 'Sigourney Weaver', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Look, I have one job on this lousy ship. It''s stupid, but I''m gonna do it, okay?' and movie_title = 'Galaxy Quest'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Look, I have one job on this lousy ship. It''s stupid, but I''m gonna do it, okay?' and movie_title = 'Galaxy Quest';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh really? Well then I''m sure you wouldn''t mind giving us a detailed account of exactly how you concocted this miracle glue, would you?', 'Romy and Michele''s High School Reunion', 1997, 'Comedy', '1990s', 'Christie Masters', 'Julia Campbell', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh really? Well then I''m sure you wouldn''t mind giving us a detailed account of exactly how you concocted this miracle glue, would you?' and movie_title = 'Romy and Michele''s High School Reunion'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Oh really? Well then I''m sure you wouldn''t mind giving us a detailed account of exactly how you concocted this miracle glue, would you?' and movie_title = 'Romy and Michele''s High School Reunion';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'God, don''t you ever feel like everything we do and everything we''ve been taught is just to service the future?', 'Dazed and Confused', 1993, 'Comedy', '1990s', 'Cynthia Dunn', 'Marissa Ribisi', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'God, don''t you ever feel like everything we do and everything we''ve been taught is just to service the future?' and movie_title = 'Dazed and Confused'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'God, don''t you ever feel like everything we do and everything we''ve been taught is just to service the future?' and movie_title = 'Dazed and Confused';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'We could sell this house is a second. It''s the Leave It To Beaver house that everybody wants.', 'Father of the Bride Part II', 1995, 'Comedy', '1990s', 'George Banks', 'Steve Martin', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'We could sell this house is a second. It''s the Leave It To Beaver house that everybody wants.' and movie_title = 'Father of the Bride Part II'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'We could sell this house is a second. It''s the Leave It To Beaver house that everybody wants.' and movie_title = 'Father of the Bride Part II';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I can''t believe what a bunch of nerds we are. We''re looking up money laundering in a dictionary.', 'Office Space', 1999, 'Comedy', '1990s', 'Peter Gibbons', 'Ron Livingston', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I can''t believe what a bunch of nerds we are. We''re looking up money laundering in a dictionary.' and movie_title = 'Office Space'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I can''t believe what a bunch of nerds we are. We''re looking up money laundering in a dictionary.' and movie_title = 'Office Space';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'And as soon as I get my license, I fully intend to brake for animals, and I have contributed many hours to helping two lonely teachers find romance.', 'Clueless', 1995, 'Comedy', '1990s', 'Cher Horowitz', 'Alicia Silverstone', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'And as soon as I get my license, I fully intend to brake for animals, and I have contributed many hours to helping two lonely teachers find romance.' and movie_title = 'Clueless'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'And as soon as I get my license, I fully intend to brake for animals, and I have contributed many hours to helping two lonely teachers find romance.' and movie_title = 'Clueless';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'My God, what a brilliant idea!', 'The Birdcage', 1996, 'Comedy', '1990s', 'Armand Goldman', 'Robin Williams', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'My God, what a brilliant idea!' and movie_title = 'The Birdcage'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'My God, what a brilliant idea!' and movie_title = 'The Birdcage';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'And I love you. Because I''ve learned that platonic love can exist between two grown men.', 'Wayne''s World', 1992, 'Comedy', '1990s', 'Russell Finley', 'Kurt Fuller', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'And I love you. Because I''ve learned that platonic love can exist between two grown men.' and movie_title = 'Wayne''s World'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'And I love you. Because I''ve learned that platonic love can exist between two grown men.' and movie_title = 'Wayne''s World';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'At first it seemed like I made a mistake, seeing how it was my induction day and I was already gettin'' yelled at.', 'Forrest Gump', 1994, 'Comedy', '1990s', 'Forrest Gump', 'Tom Hanks', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'At first it seemed like I made a mistake, seeing how it was my induction day and I was already gettin'' yelled at.' and movie_title = 'Forrest Gump'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'At first it seemed like I made a mistake, seeing how it was my induction day and I was already gettin'' yelled at.' and movie_title = 'Forrest Gump';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Evelyn, could you come here for a second? Which team do you play for?', 'A League of Their Own', 1992, 'Comedy', '1990s', 'Jimmy Dugan', 'Tom Hanks', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Evelyn, could you come here for a second? Which team do you play for?' and movie_title = 'A League of Their Own'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Evelyn, could you come here for a second? Which team do you play for?' and movie_title = 'A League of Their Own';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Let me remind you Einstein that May was no prize.', 'Grumpy Old Men', 1993, 'Comedy', '1990s', 'John Gustafson', 'Jack Lemmon', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Let me remind you Einstein that May was no prize.' and movie_title = 'Grumpy Old Men'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Let me remind you Einstein that May was no prize.' and movie_title = 'Grumpy Old Men';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Stay as far away from him as possible.', 'What About Bob?', 1991, 'Comedy', '1990s', 'Mrs. Guttman', 'Susan Willis', '{"funny"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Stay as far away from him as possible.' and movie_title = 'What About Bob?'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Stay as far away from him as possible.' and movie_title = 'What About Bob?';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I lost 300 pounds in 30 seconds! Thanks, Megashake!', 'The Nutty Professor', 1996, 'Comedy', '1990s', 'Buddy Love', 'Eddie Murphy', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I lost 300 pounds in 30 seconds! Thanks, Megashake!' and movie_title = 'The Nutty Professor'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I lost 300 pounds in 30 seconds! Thanks, Megashake!' and movie_title = 'The Nutty Professor';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'So, even though they''re late, we keep paying them on time?', 'Dave', 1993, 'Comedy', '1990s', 'Dave Kovic', 'Kevin Kline', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'So, even though they''re late, we keep paying them on time?' and movie_title = 'Dave'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'So, even though they''re late, we keep paying them on time?' and movie_title = 'Dave';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Hurt? She couldn''t sit down for seven years, until she met teensy-weensy little me.', 'My Best Friend''s Wedding', 1997, 'Comedy', '1990s', 'George', 'Rupert Everett', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Hurt? She couldn''t sit down for seven years, until she met teensy-weensy little me.' and movie_title = 'My Best Friend''s Wedding'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Hurt? She couldn''t sit down for seven years, until she met teensy-weensy little me.' and movie_title = 'My Best Friend''s Wedding';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'My dad works on computers, and he''s, um, the boss of his company. And, um, he has a mustache and a beard.', 'Kindergarten Cop', 1990, 'Comedy', '1990s', 'Emma', 'Sarah Rose Karr', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'My dad works on computers, and he''s, um, the boss of his company. And, um, he has a mustache and a beard.' and movie_title = 'Kindergarten Cop'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'My dad works on computers, and he''s, um, the boss of his company. And, um, he has a mustache and a beard.' and movie_title = 'Kindergarten Cop';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'That''s what I''m trying to tell you, what women are looking for: pecs and a cute butt.', 'Sleepless in Seattle', 1993, 'Comedy', '1990s', 'Jay', 'Rob Reiner', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'That''s what I''m trying to tell you, what women are looking for: pecs and a cute butt.' and movie_title = 'Sleepless in Seattle'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'That''s what I''m trying to tell you, what women are looking for: pecs and a cute butt.' and movie_title = 'Sleepless in Seattle';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Okay, how ''bout that! Yeah, terrific.', 'The Wedding Singer', 1998, 'Comedy', '1990s', 'Robbie Hart', 'Adam Sandler', '{"funny","sarcastic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Okay, how ''bout that! Yeah, terrific.' and movie_title = 'The Wedding Singer'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Okay, how ''bout that! Yeah, terrific.' and movie_title = 'The Wedding Singer';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'No! A girl''s room is very personal!', '10 Things I Hate About You', 1999, 'Comedy', '1990s', 'Bianca Stratford', 'Larisa Oleynik', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'No! A girl''s room is very personal!' and movie_title = '10 Things I Hate About You'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'No! A girl''s room is very personal!' and movie_title = '10 Things I Hate About You';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'And I vanna toilet made out of solid gold, but its just not in the cards now, is it?', 'Austin Powers: The Spy Who Shagged Me', 1999, 'Comedy', '1990s', 'Austin Powers', 'Mike Myers', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'And I vanna toilet made out of solid gold, but its just not in the cards now, is it?' and movie_title = 'Austin Powers: The Spy Who Shagged Me'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'And I vanna toilet made out of solid gold, but its just not in the cards now, is it?' and movie_title = 'Austin Powers: The Spy Who Shagged Me';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''m sure he was kidding. Just run in there, get your tie, get out, and don''t look at anything.', 'Home Alone 2: Lost in New York', 1992, 'Comedy', '1990s', 'Peter McCallister', 'John Heard', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''m sure he was kidding. Just run in there, get your tie, get out, and don''t look at anything.' and movie_title = 'Home Alone 2: Lost in New York'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I''m sure he was kidding. Just run in there, get your tie, get out, and don''t look at anything.' and movie_title = 'Home Alone 2: Lost in New York';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Take that, you freaky piece of shit. You don''t mow another guy''s lawn.', 'Kingpin', 1996, 'Comedy', '1990s', 'Roy Munson', 'Woody Harrelson', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Take that, you freaky piece of shit. You don''t mow another guy''s lawn.' and movie_title = 'Kingpin'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Take that, you freaky piece of shit. You don''t mow another guy''s lawn.' and movie_title = 'Kingpin';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I was thinkin'' more like Vegas. Y''know, get some butts in the seats.', 'Sister Act', 1992, 'Comedy', '1990s', 'Deloris Van Cartier', 'Whoopi Goldberg', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I was thinkin'' more like Vegas. Y''know, get some butts in the seats.' and movie_title = 'Sister Act'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I was thinkin'' more like Vegas. Y''know, get some butts in the seats.' and movie_title = 'Sister Act';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'As long as you keep your work zipped up around me, I don''t give a rat-crap when or where you shove your show. Are we done being neighbors for now?', 'As Good as It Gets', 1997, 'Comedy', '1990s', 'Melvin Udall', 'Jack Nicholson', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'As long as you keep your work zipped up around me, I don''t give a rat-crap when or where you shove your show. Are we done being neighbors for now?' and movie_title = 'As Good as It Gets'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'As long as you keep your work zipped up around me, I don''t give a rat-crap when or where you shove your show. Are we done being neighbors for now?' and movie_title = 'As Good as It Gets';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Sounds like a two-dollar hooker. How''d you come up with that?', 'Cool Runnings', 1993, 'Comedy', '1990s', 'Sanka Coffie', 'Doug E. Doug', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Sounds like a two-dollar hooker. How''d you come up with that?' and movie_title = 'Cool Runnings'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Sounds like a two-dollar hooker. How''d you come up with that?' and movie_title = 'Cool Runnings';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'The great advantage of having a reputation for being stupid: People are less suspicious of you.', 'Four Weddings and a Funeral', 1994, 'Comedy', '1990s', 'Tom', 'James Fleet', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'The great advantage of having a reputation for being stupid: People are less suspicious of you.' and movie_title = 'Four Weddings and a Funeral'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'The great advantage of having a reputation for being stupid: People are less suspicious of you.' and movie_title = 'Four Weddings and a Funeral';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'They could come to your house in the middle of the night and kill you.', 'Wag the Dog', 1997, 'Comedy', '1990s', 'Conrad Brean', 'Robert De Niro', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'They could come to your house in the middle of the night and kill you.' and movie_title = 'Wag the Dog'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'They could come to your house in the middle of the night and kill you.' and movie_title = 'Wag the Dog';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Just because you haven''t seen it doesn''t mean it doesn''t exchange.', 'The Santa Clause', 1994, 'Comedy', '1990s', 'Charlie Calvin', 'Eric Lloyd', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Just because you haven''t seen it doesn''t mean it doesn''t exchange.' and movie_title = 'The Santa Clause'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Just because you haven''t seen it doesn''t mean it doesn''t exchange.' and movie_title = 'The Santa Clause';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I will stop making faces in general, and I will certainly stop telling everyone I meet how much this wedding is costing.', 'Father of the Bride', 1991, 'Comedy', '1990s', 'Nina Banks', 'Diane Keaton', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I will stop making faces in general, and I will certainly stop telling everyone I meet how much this wedding is costing.' and movie_title = 'Father of the Bride'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I will stop making faces in general, and I will certainly stop telling everyone I meet how much this wedding is costing.' and movie_title = 'Father of the Bride';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Keep it still back there, lady, or else we''re gonna have to, ya know, to shoot ya.', 'Fargo', 1996, 'Comedy', '1990s', 'Carl Showalter', 'Steve Buscemi', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Keep it still back there, lady, or else we''re gonna have to, ya know, to shoot ya.' and movie_title = 'Fargo'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Keep it still back there, lady, or else we''re gonna have to, ya know, to shoot ya.' and movie_title = 'Fargo';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Get away from me, you lazy-eyed psycho!', 'Austin Powers: International Man of Mystery', 1997, 'Comedy', '1990s', 'Scott Evil', 'Seth Green', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Get away from me, you lazy-eyed psycho!' and movie_title = 'Austin Powers: International Man of Mystery'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Get away from me, you lazy-eyed psycho!' and movie_title = 'Austin Powers: International Man of Mystery';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Jeopardy is not going to call, when are you going to fuckin'' wake up.', 'White Men Can''t Jump', 1992, 'Comedy', '1990s', 'Billy Hoyle', 'Woody Harrelson', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Jeopardy is not going to call, when are you going to fuckin'' wake up.' and movie_title = 'White Men Can''t Jump'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Jeopardy is not going to call, when are you going to fuckin'' wake up.' and movie_title = 'White Men Can''t Jump';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Come on. You''re so like blithe about this all of a sudden, like you don''t give a damn.', 'Honeymoon in Vegas', 1992, 'Comedy', '1990s', 'Jack Singer', 'Nicolas Cage', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Come on. You''re so like blithe about this all of a sudden, like you don''t give a damn.' and movie_title = 'Honeymoon in Vegas'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Come on. You''re so like blithe about this all of a sudden, like you don''t give a damn.' and movie_title = 'Honeymoon in Vegas';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yeah, me an''all, I''d run into ya as soon as look at ya.', 'The Full Monty', 1997, 'Comedy', '1990s', 'Dave', 'Mark Addy', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yeah, me an''all, I''d run into ya as soon as look at ya.' and movie_title = 'The Full Monty'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Yeah, me an''all, I''d run into ya as soon as look at ya.' and movie_title = 'The Full Monty';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I can''t hold him much longer!', 'Ace Ventura: Pet Detective', 1994, 'Comedy', '1990s', 'Ace Ventura', 'Jim Carrey', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I can''t hold him much longer!' and movie_title = 'Ace Ventura: Pet Detective'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I can''t hold him much longer!' and movie_title = 'Ace Ventura: Pet Detective';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Jim, come on, I don''t need a lecture on ethics.', 'Election', 1999, 'Comedy', '1990s', 'Dave Novotny', 'Mark Harelik', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Jim, come on, I don''t need a lecture on ethics.' and movie_title = 'Election'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Jim, come on, I don''t need a lecture on ethics.' and movie_title = 'Election';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You''re not a god. You can take my word for it; this is 12 years of Catholic school talkin''.', 'Groundhog Day', 1993, 'Comedy', '1990s', 'Rita', 'Andie MacDowell', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You''re not a god. You can take my word for it; this is 12 years of Catholic school talkin''.' and movie_title = 'Groundhog Day'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'You''re not a god. You can take my word for it; this is 12 years of Catholic school talkin''.' and movie_title = 'Groundhog Day';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Kick the crap out of ''em!', 'Mars Attacks!', 1996, 'Comedy', '1990s', 'First Lady Marsha Dale', 'Glenn Close', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Kick the crap out of ''em!' and movie_title = 'Mars Attacks!'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Kick the crap out of ''em!' and movie_title = 'Mars Attacks!';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Just go, I mean, jump off the balcony!', 'Aladdin', 1992, 'Comedy', '1990s', 'Princess Jasmine', 'Linda Larkin', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Just go, I mean, jump off the balcony!' and movie_title = 'Aladdin'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Just go, I mean, jump off the balcony!' and movie_title = 'Aladdin';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yeah, what can I do for you, Rod? You just tell me what can I do for you?', 'Jerry Maguire', 1996, 'Comedy', '1990s', 'Jerry Maguire', 'Tom Cruise', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yeah, what can I do for you, Rod? You just tell me what can I do for you?' and movie_title = 'Jerry Maguire'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Yeah, what can I do for you, Rod? You just tell me what can I do for you?' and movie_title = 'Jerry Maguire';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'And actually played with it?!', 'The Sandlot', 1993, 'Comedy', '1990s', 'Tommy ''Repeat'' Timmons', 'Shane Obedzinski', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'And actually played with it?!' and movie_title = 'The Sandlot'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'And actually played with it?!' and movie_title = 'The Sandlot';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'This is good. This is much better than what I serve.', 'The Waterboy', 1998, 'Comedy', '1990s', 'Coach Klein', 'Henry Winkler', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'This is good. This is much better than what I serve.' and movie_title = 'The Waterboy'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'This is good. This is much better than what I serve.' and movie_title = 'The Waterboy';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Your Honor! May I please approach the bench?', 'Liar Liar', 1997, 'Comedy', '1990s', 'Fletcher Reede', 'Jim Carrey', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Your Honor! May I please approach the bench?' and movie_title = 'Liar Liar'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Your Honor! May I please approach the bench?' and movie_title = 'Liar Liar';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Red thingy, movin'' toward the green thingy. I think we''re the green thingy.', 'Galaxy Quest', 1999, 'Comedy', '1990s', 'Guy Fleegman', 'Sam Rockwell', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Red thingy, movin'' toward the green thingy. I think we''re the green thingy.' and movie_title = 'Galaxy Quest'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Red thingy, movin'' toward the green thingy. I think we''re the green thingy.' and movie_title = 'Galaxy Quest';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'And I thought of them completely by myself. I mean, all Michele did was say: What about making them yellow?', 'Romy and Michele''s High School Reunion', 1997, 'Comedy', '1990s', 'Romy White', 'Mira Sorvino', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'And I thought of them completely by myself. I mean, all Michele did was say: What about making them yellow?' and movie_title = 'Romy and Michele''s High School Reunion'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'And I thought of them completely by myself. I mean, all Michele did was say: What about making them yellow?' and movie_title = 'Romy and Michele''s High School Reunion';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You are an embarrassment to the sport of pool, and you should be honored that I even let you play at my table.', 'Dazed and Confused', 1993, 'Comedy', '1990s', 'Fred O''Bannion', 'Ben Affleck', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You are an embarrassment to the sport of pool, and you should be honored that I even let you play at my table.' and movie_title = 'Dazed and Confused'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'You are an embarrassment to the sport of pool, and you should be honored that I even let you play at my table.' and movie_title = 'Dazed and Confused';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Just because we''re older doesn''t mean we''re old. This is the 90s.', 'Father of the Bride Part II', 1995, 'Comedy', '1990s', 'Nina Banks', 'Diane Keaton', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Just because we''re older doesn''t mean we''re old. This is the 90s.' and movie_title = 'Father of the Bride Part II'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Just because we''re older doesn''t mean we''re old. This is the 90s.' and movie_title = 'Father of the Bride Part II';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Michael, I did nothing. I did absolutely nothing, and it was everything I thought it could be.', 'Office Space', 1999, 'Comedy', '1990s', 'Peter Gibbons', 'Ron Livingston', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Michael, I did nothing. I did absolutely nothing, and it was everything I thought it could be.' and movie_title = 'Office Space'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Michael, I did nothing. I did absolutely nothing, and it was everything I thought it could be.' and movie_title = 'Office Space';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'So, okay, you''re probably going, Is this, like, a Noxzema commercial or what? But seriously, I actually have a way normal life for a teenage girl.', 'Clueless', 1995, 'Comedy', '1990s', 'Cher Horowitz', 'Alicia Silverstone', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'So, okay, you''re probably going, Is this, like, a Noxzema commercial or what? But seriously, I actually have a way normal life for a teenage girl.' and movie_title = 'Clueless'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'So, okay, you''re probably going, Is this, like, a Noxzema commercial or what? But seriously, I actually have a way normal life for a teenage girl.' and movie_title = 'Clueless';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, I could play it straight!', 'The Birdcage', 1996, 'Comedy', '1990s', 'Albert Goldman', 'Nathan Lane', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, I could play it straight!' and movie_title = 'The Birdcage'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Oh, I could play it straight!' and movie_title = 'The Birdcage';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'It''s like people only do things because they get paid. And that''s just really sad.', 'Wayne''s World', 1992, 'Comedy', '1990s', 'Garth Algar', 'Dana Carvey', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'It''s like people only do things because they get paid. And that''s just really sad.' and movie_title = 'Wayne''s World'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'It''s like people only do things because they get paid. And that''s just really sad.' and movie_title = 'Wayne''s World';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'My Momma always said life was like a box of chocolates. You never know what you''re gonna get.', 'Forrest Gump', 1994, 'Comedy', '1990s', 'Forrest Gump', 'Tom Hanks', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'My Momma always said life was like a box of chocolates. You never know what you''re gonna get.' and movie_title = 'Forrest Gump'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'My Momma always said life was like a box of chocolates. You never know what you''re gonna get.' and movie_title = 'Forrest Gump';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You think there are men in this country who ain''t seen your bosoms?', 'A League of Their Own', 1992, 'Comedy', '1990s', 'Doris Murphy', 'Rosie O''Donnell', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You think there are men in this country who ain''t seen your bosoms?' and movie_title = 'A League of Their Own'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'You think there are men in this country who ain''t seen your bosoms?' and movie_title = 'A League of Their Own';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'She was damn sight more loyal than May ever was.', 'Grumpy Old Men', 1993, 'Comedy', '1990s', 'John Gustafson', 'Jack Lemmon', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'She was damn sight more loyal than May ever was.' and movie_title = 'Grumpy Old Men'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'She was damn sight more loyal than May ever was.' and movie_title = 'Grumpy Old Men';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You are too fine to be giving me curbside service!', 'The Nutty Professor', 1996, 'Comedy', '1990s', 'Buddy Love', 'Eddie Murphy', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You are too fine to be giving me curbside service!' and movie_title = 'The Nutty Professor'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'You are too fine to be giving me curbside service!' and movie_title = 'The Nutty Professor';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'It''s just, that''s more than most people do around here.', 'Dave', 1993, 'Comedy', '1990s', 'Ellen Mitchell', 'Sigourney Weaver', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'It''s just, that''s more than most people do around here.' and movie_title = 'Dave'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'It''s just, that''s more than most people do around here.' and movie_title = 'Dave';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Hey, have you sized up the groomsmen, Jules? As Maid of Honor, you get first pick.', 'My Best Friend''s Wedding', 1997, 'Comedy', '1990s', 'Amanda Newhouse', 'Carrie Preston', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Hey, have you sized up the groomsmen, Jules? As Maid of Honor, you get first pick.' and movie_title = 'My Best Friend''s Wedding'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Hey, have you sized up the groomsmen, Jules? As Maid of Honor, you get first pick.' and movie_title = 'My Best Friend''s Wedding';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'If you don''t stop screwing around back there, this is what I''m gonna do with you.', 'Kindergarten Cop', 1990, 'Comedy', '1990s', 'Detective John Kimble', 'Arnold Schwarzenegger', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'If you don''t stop screwing around back there, this is what I''m gonna do with you.' and movie_title = 'Kindergarten Cop'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'If you don''t stop screwing around back there, this is what I''m gonna do with you.' and movie_title = 'Kindergarten Cop';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'She wants to meet me at the top of the Empire State Building. On Valentine''s Day.', 'Sleepless in Seattle', 1993, 'Comedy', '1990s', 'Sam Baldwin', 'Tom Hanks', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'She wants to meet me at the top of the Empire State Building. On Valentine''s Day.' and movie_title = 'Sleepless in Seattle'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'She wants to meet me at the top of the Empire State Building. On Valentine''s Day.' and movie_title = 'Sleepless in Seattle';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Hey, psycho - we''re not gonna discuss this, OK, it''s over. Please get out of my Van Halen t-shirt before you jinx the band and they break up.', 'The Wedding Singer', 1998, 'Comedy', '1990s', 'Robbie Hart', 'Adam Sandler', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Hey, psycho - we''re not gonna discuss this, OK, it''s over. Please get out of my Van Halen t-shirt before you jinx the band and they break up.' and movie_title = 'The Wedding Singer'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Hey, psycho - we''re not gonna discuss this, OK, it''s over. Please get out of my Van Halen t-shirt before you jinx the band and they break up.' and movie_title = 'The Wedding Singer';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Now, I know Shakespeare''s a dead white guy, but he knows his shit, so we can overlook that. I want you all to write your own version of this sonnet.', '10 Things I Hate About You', 1999, 'Comedy', '1990s', 'Mr. Morgan', 'Daryl "Chili" Mitchell', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Now, I know Shakespeare''s a dead white guy, but he knows his shit, so we can overlook that. I want you all to write your own version of this sonnet.' and movie_title = '10 Things I Hate About You'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Now, I know Shakespeare''s a dead white guy, but he knows his shit, so we can overlook that. I want you all to write your own version of this sonnet.' and movie_title = '10 Things I Hate About You';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'He''s, like, cryogenically frozen, orbiting the Earth or something.', 'Austin Powers: The Spy Who Shagged Me', 1999, 'Comedy', '1990s', 'Scott Evil', 'Seth Green', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'He''s, like, cryogenically frozen, orbiting the Earth or something.' and movie_title = 'Austin Powers: The Spy Who Shagged Me'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'He''s, like, cryogenically frozen, orbiting the Earth or something.' and movie_title = 'Austin Powers: The Spy Who Shagged Me';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Fourteen. It''s a good thing I have my own ticket, just in case you guys try to ditch me.', 'Home Alone 2: Lost in New York', 1992, 'Comedy', '1990s', 'Kevin McCallister', 'Macaulay Culkin', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Fourteen. It''s a good thing I have my own ticket, just in case you guys try to ditch me.' and movie_title = 'Home Alone 2: Lost in New York'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Fourteen. It''s a good thing I have my own ticket, just in case you guys try to ditch me.' and movie_title = 'Home Alone 2: Lost in New York';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'God blessed my brother to be a good carpenter. It''s okay.', 'Kingpin', 1996, 'Comedy', '1990s', 'Ishmael Boorg', 'Randy Quaid', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'God blessed my brother to be a good carpenter. It''s okay.' and movie_title = 'Kingpin'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'God blessed my brother to be a good carpenter. It''s okay.' and movie_title = 'Kingpin';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You can call me anything you want as long as you keep me alive.', 'Sister Act', 1992, 'Comedy', '1990s', 'Deloris Van Cartier', 'Whoopi Goldberg', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You can call me anything you want as long as you keep me alive.' and movie_title = 'Sister Act'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'You can call me anything you want as long as you keep me alive.' and movie_title = 'Sister Act';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I want your life for one minute where my biggest problem is someone offering me a free convertible so I can get outta this city.', 'As Good as It Gets', 1997, 'Comedy', '1990s', 'Carol Connelly', 'Helen Hunt', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I want your life for one minute where my biggest problem is someone offering me a free convertible so I can get outta this city.' and movie_title = 'As Good as It Gets'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I want your life for one minute where my biggest problem is someone offering me a free convertible so I can get outta this city.' and movie_title = 'As Good as It Gets';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'No man, you''re going to be part of my bobsled team.', 'Cool Runnings', 1993, 'Comedy', '1990s', 'Derice Bannock', 'Leon Robinson', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'No man, you''re going to be part of my bobsled team.' and movie_title = 'Cool Runnings'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'No man, you''re going to be part of my bobsled team.' and movie_title = 'Cool Runnings';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yes, isn''t it? I was a lesbian once at school, but only for about fifteen minutes.', 'Four Weddings and a Funeral', 1994, 'Comedy', '1990s', 'Fiona', 'Kristin Scott Thomas', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yes, isn''t it? I was a lesbian once at school, but only for about fifteen minutes.' and movie_title = 'Four Weddings and a Funeral'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Yes, isn''t it? I was a lesbian once at school, but only for about fifteen minutes.' and movie_title = 'Four Weddings and a Funeral';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'What do you think about lining the President up for the Peace Prize?', 'Wag the Dog', 1997, 'Comedy', '1990s', 'Stanley Motss', 'Dustin Hoffman', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'What do you think about lining the President up for the Peace Prize?' and movie_title = 'Wag the Dog'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'What do you think about lining the President up for the Peace Prize?' and movie_title = 'Wag the Dog';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I can''t explain it. But I know what was going on wasn''t real.', 'The Santa Clause', 1994, 'Comedy', '1990s', 'Scott Calvin', 'Tim Allen', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I can''t explain it. But I know what was going on wasn''t real.' and movie_title = 'The Santa Clause'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I can''t explain it. But I know what was going on wasn''t real.' and movie_title = 'The Santa Clause';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I will stop hyperventilating, rolling my eyes, and unbuttoning my top collar button.', 'Father of the Bride', 1991, 'Comedy', '1990s', 'George Stanley Banks', 'Steve Martin', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I will stop hyperventilating, rolling my eyes, and unbuttoning my top collar button.' and movie_title = 'Father of the Bride'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I will stop hyperventilating, rolling my eyes, and unbuttoning my top collar button.' and movie_title = 'Father of the Bride';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'We''ve been sitting here an hour. He''s peed three times already.', 'Fargo', 1996, 'Comedy', '1990s', 'Carl Showalter', 'Steve Buscemi', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'We''ve been sitting here an hour. He''s peed three times already.' and movie_title = 'Fargo'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'We''ve been sitting here an hour. He''s peed three times already.' and movie_title = 'Fargo';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''m telling ya, baby, that''s not mine!', 'Austin Powers: International Man of Mystery', 1997, 'Comedy', '1990s', 'Austin Powers', 'Mike Myers', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''m telling ya, baby, that''s not mine!' and movie_title = 'Austin Powers: International Man of Mystery'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I''m telling ya, baby, that''s not mine!' and movie_title = 'Austin Powers: International Man of Mystery';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'The money was mine to keep for both of us when Jeopardy called.', 'White Men Can''t Jump', 1992, 'Comedy', '1990s', 'Gloria Clemente', 'Rosie Perez', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'The money was mine to keep for both of us when Jeopardy called.' and movie_title = 'White Men Can''t Jump'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'The money was mine to keep for both of us when Jeopardy called.' and movie_title = 'White Men Can''t Jump';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'No. She opened her eyes and I said, ''Mom, I''m gonna marry that girl,'' and she smiled.', 'Honeymoon in Vegas', 1992, 'Comedy', '1990s', 'Jack Singer', 'Nicolas Cage', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'No. She opened her eyes and I said, ''Mom, I''m gonna marry that girl,'' and she smiled.' and movie_title = 'Honeymoon in Vegas'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'No. She opened her eyes and I said, ''Mom, I''m gonna marry that girl,'' and she smiled.' and movie_title = 'Honeymoon in Vegas';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Hope you don''t mind me being nosy, but what do you do?', 'The Full Monty', 1997, 'Comedy', '1990s', 'Gaz', 'Robert Carlyle', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Hope you don''t mind me being nosy, but what do you do?' and movie_title = 'The Full Monty'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Hope you don''t mind me being nosy, but what do you do?' and movie_title = 'The Full Monty';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Ooooh! Bum, bum bum, bum!!', 'Ace Ventura: Pet Detective', 1994, 'Comedy', '1990s', 'Ace Ventura', 'Jim Carrey', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Ooooh! Bum, bum bum, bum!!' and movie_title = 'Ace Ventura: Pet Detective'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Ooooh! Bum, bum bum, bum!!' and movie_title = 'Ace Ventura: Pet Detective';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I know all about you. You like producing, but you hope for more than Channel 9 Pittsburgh.', 'Groundhog Day', 1993, 'Comedy', '1990s', 'Phil Connors', 'Bill Murray', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I know all about you. You like producing, but you hope for more than Channel 9 Pittsburgh.' and movie_title = 'Groundhog Day'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I know all about you. You like producing, but you hope for more than Channel 9 Pittsburgh.' and movie_title = 'Groundhog Day';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I want to thank my Grandma for always being so good to me, and, and for helping save the world and everything.', 'Mars Attacks!', 1996, 'Comedy', '1990s', 'Richie Norris', 'Lukas Haas', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I want to thank my Grandma for always being so good to me, and, and for helping save the world and everything.' and movie_title = 'Mars Attacks!'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I want to thank my Grandma for always being so good to me, and, and for helping save the world and everything.' and movie_title = 'Mars Attacks!';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, wise Sultan! How may I serve you?', 'Aladdin', 1992, 'Comedy', '1990s', 'Princess Jasmine', 'Linda Larkin', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, wise Sultan! How may I serve you?' and movie_title = 'Aladdin'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Oh, wise Sultan! How may I serve you?' and movie_title = 'Aladdin';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I started talking with Dennis Wilburn about your renegotiation.', 'Jerry Maguire', 1996, 'Comedy', '1990s', 'Jerry Maguire', 'Tom Cruise', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I started talking with Dennis Wilburn about your renegotiation.' and movie_title = 'Jerry Maguire'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I started talking with Dennis Wilburn about your renegotiation.' and movie_title = 'Jerry Maguire';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Remember, kid, there''s heroes and there''s legends; heroes get remembered, but legends never die. Follow your heart, kid, and you''ll never go wrong.', 'The Sandlot', 1993, 'Comedy', '1990s', 'Babe Ruth', 'Art La Fleur', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Remember, kid, there''s heroes and there''s legends; heroes get remembered, but legends never die. Follow your heart, kid, and you''ll never go wrong.' and movie_title = 'The Sandlot'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Remember, kid, there''s heroes and there''s legends; heroes get remembered, but legends never die. Follow your heart, kid, and you''ll never go wrong.' and movie_title = 'The Sandlot';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Depends on how long you were following me!', 'Liar Liar', 1997, 'Comedy', '1990s', 'Fletcher Reede', 'Jim Carrey', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Depends on how long you were following me!' and movie_title = 'Liar Liar'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Depends on how long you were following me!' and movie_title = 'Liar Liar';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Hey, guys, th-there''s a red-uh thingy, movin'' toward the green thingy.', 'Galaxy Quest', 1999, 'Comedy', '1990s', 'Guy Fleegman', 'Sam Rockwell', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Hey, guys, th-there''s a red-uh thingy, movin'' toward the green thingy.' and movie_title = 'Galaxy Quest'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Hey, guys, th-there''s a red-uh thingy, movin'' toward the green thingy.' and movie_title = 'Galaxy Quest';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You were right, I was a brain-dead redneck asshole. Though I never screwed a sheep or my sister.', 'Romy and Michele''s High School Reunion', 1997, 'Comedy', '1990s', 'Clarence the Cowboy', 'Justin Theroux', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You were right, I was a brain-dead redneck asshole. Though I never screwed a sheep or my sister.' and movie_title = 'Romy and Michele''s High School Reunion'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'You were right, I was a brain-dead redneck asshole. Though I never screwed a sheep or my sister.' and movie_title = 'Romy and Michele''s High School Reunion';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'So, you''re a freshman, right? Tell me, man, how''s this year''s crop of freshman chicks lookin'' this year?', 'Dazed and Confused', 1993, 'Comedy', '1990s', 'David Wooderson', 'Matthew McConaughey', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'So, you''re a freshman, right? Tell me, man, how''s this year''s crop of freshman chicks lookin'' this year?' and movie_title = 'Dazed and Confused'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'So, you''re a freshman, right? Tell me, man, how''s this year''s crop of freshman chicks lookin'' this year?' and movie_title = 'Dazed and Confused';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Ha, ha, ha, that is vary funny. You are obviously a comodian.', 'Father of the Bride Part II', 1995, 'Comedy', '1990s', 'Franck Eggelhoffer', 'Martin Short', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Ha, ha, ha, that is vary funny. You are obviously a comodian.' and movie_title = 'Father of the Bride Part II'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Ha, ha, ha, that is vary funny. You are obviously a comodian.' and movie_title = 'Father of the Bride Part II';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'That''s it? If you had a million dollars, you''d do two chicks at the same time?', 'Office Space', 1999, 'Comedy', '1990s', 'Peter Gibbons', 'Ron Livingston', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'That''s it? If you had a million dollars, you''d do two chicks at the same time?' and movie_title = 'Office Space'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'That''s it? If you had a million dollars, you''d do two chicks at the same time?' and movie_title = 'Office Space';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Which I''ll bet serves your interests more than theirs. You know, if I ever saw you do something that wasn''t 90% selfish, I''d die of shock.', 'Clueless', 1995, 'Comedy', '1990s', 'Josh Lucas', 'Paul Rudd', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Which I''ll bet serves your interests more than theirs. You know, if I ever saw you do something that wasn''t 90% selfish, I''d die of shock.' and movie_title = 'Clueless'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Which I''ll bet serves your interests more than theirs. You know, if I ever saw you do something that wasn''t 90% selfish, I''d die of shock.' and movie_title = 'Clueless';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Don''t use that tone to me!', 'The Birdcage', 1996, 'Comedy', '1990s', 'Albert Goldman', 'Nathan Lane', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Don''t use that tone to me!' and movie_title = 'The Birdcage'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Don''t use that tone to me!' and movie_title = 'The Birdcage';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yes, my good man. I''d like to have a look at this Fender Stratocaster, please.', 'Wayne''s World', 1992, 'Comedy', '1990s', 'Wayne Campbell', 'Mike Myers', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yes, my good man. I''d like to have a look at this Fender Stratocaster, please.' and movie_title = 'Wayne''s World'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Yes, my good man. I''d like to have a look at this Fender Stratocaster, please.' and movie_title = 'Wayne''s World';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'My Mama always said you''ve got to put the past behind you before you can move on.', 'Forrest Gump', 1994, 'Comedy', '1990s', 'Forrest Gump', 'Tom Hanks', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'My Mama always said you''ve got to put the past behind you before you can move on.' and movie_title = 'Forrest Gump'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'My Mama always said you''ve got to put the past behind you before you can move on.' and movie_title = 'Forrest Gump';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yeah. We feed them to the cows when they''re constipated.', 'A League of Their Own', 1992, 'Comedy', '1990s', 'Dottie Hinson', 'Geena Davis', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yeah. We feed them to the cows when they''re constipated.' and movie_title = 'A League of Their Own'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Yeah. We feed them to the cows when they''re constipated.' and movie_title = 'A League of Their Own';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'John, when was the last time you made love?', 'Grumpy Old Men', 1993, 'Comedy', '1990s', 'Ariel Truax', 'Ann-Margret', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'John, when was the last time you made love?' and movie_title = 'Grumpy Old Men'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'John, when was the last time you made love?' and movie_title = 'Grumpy Old Men';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Okay, now, alright! That''s it, got me!', 'The Nutty Professor', 1996, 'Comedy', '1990s', 'Sherman Klump', 'Eddie Murphy', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Okay, now, alright! That''s it, got me!' and movie_title = 'The Nutty Professor'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Okay, now, alright! That''s it, got me!' and movie_title = 'The Nutty Professor';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I run a temp agency. You know, secretaries and stuff.', 'Dave', 1993, 'Comedy', '1990s', 'Dave Kovic', 'Kevin Kline', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I run a temp agency. You know, secretaries and stuff.' and movie_title = 'Dave'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I run a temp agency. You know, secretaries and stuff.' and movie_title = 'Dave';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'And all the while, the man of your dreams was right in front of you.', 'My Best Friend''s Wedding', 1997, 'Comedy', '1990s', 'Kimmy Wallace', 'Cameron Diaz', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'And all the while, the man of your dreams was right in front of you.' and movie_title = 'My Best Friend''s Wedding'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'And all the while, the man of your dreams was right in front of you.' and movie_title = 'My Best Friend''s Wedding';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Your teacher, Mrs. Hagley, had to go on an important trip for a few days.', 'Kindergarten Cop', 1990, 'Comedy', '1990s', 'Miss Schlowski', 'Linda Hunt', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Your teacher, Mrs. Hagley, had to go on an important trip for a few days.' and movie_title = 'Kindergarten Cop'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Your teacher, Mrs. Hagley, had to go on an important trip for a few days.' and movie_title = 'Kindergarten Cop';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'If you get a new wife, I guess you''ll get to have sex with her, huh?', 'Sleepless in Seattle', 1993, 'Comedy', '1990s', 'Jonah Baldwin', 'Ross Malinger', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'If you get a new wife, I guess you''ll get to have sex with her, huh?' and movie_title = 'Sleepless in Seattle'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'If you get a new wife, I guess you''ll get to have sex with her, huh?' and movie_title = 'Sleepless in Seattle';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'That''s the problem, I don''t know where, but I''m going to run around and find them. I got to do what I got to do.', 'The Wedding Singer', 1998, 'Comedy', '1990s', 'Robbie Hart', 'Adam Sandler', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'That''s the problem, I don''t know where, but I''m going to run around and find them. I got to do what I got to do.' and movie_title = 'The Wedding Singer'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'That''s the problem, I don''t know where, but I''m going to run around and find them. I got to do what I got to do.' and movie_title = 'The Wedding Singer';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'No drinking, no drugs, no kissing, no tattoos, no piercings, no ritualistic animal slaughters of any kind. Oh, God, I''m giving them ideas.', '10 Things I Hate About You', 1999, 'Comedy', '1990s', 'Dr. Walter Stratford', 'Larry Miller', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'No drinking, no drugs, no kissing, no tattoos, no piercings, no ritualistic animal slaughters of any kind. Oh, God, I''m giving them ideas.' and movie_title = '10 Things I Hate About You'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'No drinking, no drugs, no kissing, no tattoos, no piercings, no ritualistic animal slaughters of any kind. Oh, God, I''m giving them ideas.' and movie_title = '10 Things I Hate About You';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Why make trillions when we could make... Billions?', 'Austin Powers: The Spy Who Shagged Me', 1999, 'Comedy', '1990s', 'Dr. Evil', 'Mike Myers', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Why make trillions when we could make... Billions?' and movie_title = 'Austin Powers: The Spy Who Shagged Me'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Why make trillions when we could make... Billions?' and movie_title = 'Austin Powers: The Spy Who Shagged Me';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'What''s the point of going to Florida if you''re gonna put on sun block?', 'Home Alone 2: Lost in New York', 1992, 'Comedy', '1990s', 'Sondra McCallister', 'Daiana Campeanu', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'What''s the point of going to Florida if you''re gonna put on sun block?' and movie_title = 'Home Alone 2: Lost in New York'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'What''s the point of going to Florida if you''re gonna put on sun block?' and movie_title = 'Home Alone 2: Lost in New York';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'We don''t have a cow. We have a bull.', 'Kingpin', 1996, 'Comedy', '1990s', 'Mr. Boorg', 'William Jordan', '{"funny"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'We don''t have a cow. We have a bull.' and movie_title = 'Kingpin'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'We don''t have a cow. We have a bull.' and movie_title = 'Kingpin';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Mary Clarence? Like Clarence Williams III from The Mod Squad?', 'Sister Act', 1992, 'Comedy', '1990s', 'Deloris Van Cartier', 'Whoopi Goldberg', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Mary Clarence? Like Clarence Williams III from The Mod Squad?' and movie_title = 'Sister Act'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Mary Clarence? Like Clarence Williams III from The Mod Squad?' and movie_title = 'Sister Act';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I said, You love me the way you do your remote control as long as I switch every time you press one of my buttons.', 'As Good as It Gets', 1997, 'Comedy', '1990s', 'Woman at table', 'Lisa Edelstein', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I said, You love me the way you do your remote control as long as I switch every time you press one of my buttons.' and movie_title = 'As Good as It Gets'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I said, You love me the way you do your remote control as long as I switch every time you press one of my buttons.' and movie_title = 'As Good as It Gets';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Who is the best pushcart driver in all of Jamaica?', 'Cool Runnings', 1993, 'Comedy', '1990s', 'Derice Bannock', 'Leon Robinson', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Who is the best pushcart driver in all of Jamaica?' and movie_title = 'Cool Runnings'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Who is the best pushcart driver in all of Jamaica?' and movie_title = 'Cool Runnings';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Why am I always at, uh, weddings, and never actually getting married, Matt?', 'Four Weddings and a Funeral', 1994, 'Comedy', '1990s', 'Charles', 'Hugh Grant', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Why am I always at, uh, weddings, and never actually getting married, Matt?' and movie_title = 'Four Weddings and a Funeral'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Why am I always at, uh, weddings, and never actually getting married, Matt?' and movie_title = 'Four Weddings and a Funeral';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Let me ask you a simple question: Why do people go to war?', 'Wag the Dog', 1997, 'Comedy', '1990s', 'Conrad Brean', 'Robert De Niro', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Let me ask you a simple question: Why do people go to war?' and movie_title = 'Wag the Dog'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Let me ask you a simple question: Why do people go to war?' and movie_title = 'Wag the Dog';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'But the reluctant fashion is that we''re doing this together.', 'The Santa Clause', 1994, 'Comedy', '1990s', 'Scott Calvin', 'Tim Allen', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'But the reluctant fashion is that we''re doing this together.' and movie_title = 'The Santa Clause'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'But the reluctant fashion is that we''re doing this together.' and movie_title = 'The Santa Clause';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Honey, I''m putting your father to bed. This has been a very big night for him.', 'Father of the Bride', 1991, 'Comedy', '1990s', 'Nina Banks', 'Diane Keaton', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Honey, I''m putting your father to bed. This has been a very big night for him.' and movie_title = 'Father of the Bride'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Honey, I''m putting your father to bed. This has been a very big night for him.' and movie_title = 'Father of the Bride';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yah, how ya doin''. So, we all set on this thing, then?', 'Fargo', 1996, 'Comedy', '1990s', 'Jerry Lundegaard', 'William H. Macy', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yah, how ya doin''. So, we all set on this thing, then?' and movie_title = 'Fargo'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Yah, how ya doin''. So, we all set on this thing, then?' and movie_title = 'Fargo';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Look what you did to Mr. Bigglesworth!', 'Austin Powers: International Man of Mystery', 1997, 'Comedy', '1990s', 'Dr. Evil', 'Mike Myers', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Look what you did to Mr. Bigglesworth!' and movie_title = 'Austin Powers: International Man of Mystery'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Look what you did to Mr. Bigglesworth!' and movie_title = 'Austin Powers: International Man of Mystery';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Billy, I have four words for you: Listen to the Woman.', 'White Men Can''t Jump', 1992, 'Comedy', '1990s', 'Sidney Deane', 'Wesley Snipes', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Billy, I have four words for you: Listen to the Woman.' and movie_title = 'White Men Can''t Jump'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Billy, I have four words for you: Listen to the Woman.' and movie_title = 'White Men Can''t Jump';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Of course I give a damn but this was not my idea okay, Jack? Poker was not my idea.', 'Honeymoon in Vegas', 1992, 'Comedy', '1990s', 'Betsy Nolan', 'Sarah Jessica Parker', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Of course I give a damn but this was not my idea okay, Jack? Poker was not my idea.' and movie_title = 'Honeymoon in Vegas'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Of course I give a damn but this was not my idea okay, Jack? Poker was not my idea.' and movie_title = 'Honeymoon in Vegas';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well, what''s that supposed to mean when it''s at home?', 'The Full Monty', 1997, 'Comedy', '1990s', 'Dave', 'Mark Addy', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well, what''s that supposed to mean when it''s at home?' and movie_title = 'The Full Monty'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Well, what''s that supposed to mean when it''s at home?' and movie_title = 'The Full Monty';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I think I can keep him under control, but you''re going to have to tell me who''s working the Snowflake case.', 'Ace Ventura: Pet Detective', 1994, 'Comedy', '1990s', 'Ace Ventura', 'Jim Carrey', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I think I can keep him under control, but you''re going to have to tell me who''s working the Snowflake case.' and movie_title = 'Ace Ventura: Pet Detective'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I think I can keep him under control, but you''re going to have to tell me who''s working the Snowflake case.' and movie_title = 'Ace Ventura: Pet Detective';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Bing. So did you turn pro with that whole belly-button thing Ned or-?', 'Groundhog Day', 1993, 'Comedy', '1990s', 'Phil Connors', 'Bill Murray', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Bing. So did you turn pro with that whole belly-button thing Ned or-?' and movie_title = 'Groundhog Day'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Bing. So did you turn pro with that whole belly-button thing Ned or-?' and movie_title = 'Groundhog Day';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'If the Martians land, they''re gonna need a place to stay. Just like everybody else.', 'Mars Attacks!', 1996, 'Comedy', '1990s', 'Art Land', 'Jack Nicholson', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'If the Martians land, they''re gonna need a place to stay. Just like everybody else.' and movie_title = 'Mars Attacks!'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'If the Martians land, they''re gonna need a place to stay. Just like everybody else.' and movie_title = 'Mars Attacks!';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Quickly, follow the trail! FASTER!', 'Aladdin', 1992, 'Comedy', '1990s', 'Jafar', 'Jonathan Freeman', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Quickly, follow the trail! FASTER!' and movie_title = 'Aladdin'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Quickly, follow the trail! FASTER!' and movie_title = 'Aladdin';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Can I ask you a question totally unrelated to your career?', 'Jerry Maguire', 1996, 'Comedy', '1990s', 'Jerry Maguire', 'Tom Cruise', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Can I ask you a question totally unrelated to your career?' and movie_title = 'Jerry Maguire'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Can I ask you a question totally unrelated to your career?' and movie_title = 'Jerry Maguire';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I said, you shouldn''t be even allowed to touch a baseball. Except for Rodriguez, you''re all an insult to the game.', 'The Sandlot', 1993, 'Comedy', '1990s', 'Phillips', 'Wil Horneff', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I said, you shouldn''t be even allowed to touch a baseball. Except for Rodriguez, you''re all an insult to the game.' and movie_title = 'The Sandlot'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I said, you shouldn''t be even allowed to touch a baseball. Except for Rodriguez, you''re all an insult to the game.' and movie_title = 'The Sandlot';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Because it''s devastating to my case!', 'Liar Liar', 1997, 'Comedy', '1990s', 'Fletcher Reede', 'Jim Carrey', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Because it''s devastating to my case!' and movie_title = 'Liar Liar'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Because it''s devastating to my case!' and movie_title = 'Liar Liar';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'By Grabthar''s Hammer, by the Suns of Warvan, you shall be avenged.', 'Galaxy Quest', 1999, 'Comedy', '1990s', 'Alexander Dane', 'Alan Rickman', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'By Grabthar''s Hammer, by the Suns of Warvan, you shall be avenged.' and movie_title = 'Galaxy Quest'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'By Grabthar''s Hammer, by the Suns of Warvan, you shall be avenged.' and movie_title = 'Galaxy Quest';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Wonder why we didn''t get an invitation? I''m sure Michele would have told me if she got one.', 'Romy and Michele''s High School Reunion', 1997, 'Comedy', '1990s', 'Romy White', 'Mira Sorvino', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Wonder why we didn''t get an invitation? I''m sure Michele would have told me if she got one.' and movie_title = 'Romy and Michele''s High School Reunion'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Wonder why we didn''t get an invitation? I''m sure Michele would have told me if she got one.' and movie_title = 'Romy and Michele''s High School Reunion';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Naw, man. That''s what I like about these high school girls; I get older, they stay the same age.', 'Dazed and Confused', 1993, 'Comedy', '1990s', 'David Wooderson', 'Matthew McConaughey', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Naw, man. That''s what I like about these high school girls; I get older, they stay the same age.' and movie_title = 'Dazed and Confused'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Naw, man. That''s what I like about these high school girls; I get older, they stay the same age.' and movie_title = 'Dazed and Confused';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Franck Banks - has sort of a continental ring to it.', 'Father of the Bride Part II', 1995, 'Comedy', '1990s', 'George Banks', 'Steve Martin', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Franck Banks - has sort of a continental ring to it.' and movie_title = 'Father of the Bride Part II'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Franck Banks - has sort of a continental ring to it.' and movie_title = 'Father of the Bride Part II';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Tom, every week you say you''re gonna lose your job, and you''re still here.', 'Office Space', 1999, 'Comedy', '1990s', 'Michael Bolton', 'David Herman', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Tom, every week you say you''re gonna lose your job, and you''re still here.' and movie_title = 'Office Space'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Tom, every week you say you''re gonna lose your job, and you''re still here.' and movie_title = 'Office Space';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Searching for a boy in high school is as useless as searching for meaning in a Pauly Shore movie.', 'Clueless', 1995, 'Comedy', '1990s', 'Cher Horowitz', 'Alicia Silverstone', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Searching for a boy in high school is as useless as searching for meaning in a Pauly Shore movie.' and movie_title = 'Clueless'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Searching for a boy in high school is as useless as searching for meaning in a Pauly Shore movie.' and movie_title = 'Clueless';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'My Guatemalan-ness, my natural heat. You''re afraid I''m too primitive to be on the stage with your little estrogen rockettes, right?', 'The Birdcage', 1996, 'Comedy', '1990s', 'Agador Spartacus', 'Hank Azaria', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'My Guatemalan-ness, my natural heat. You''re afraid I''m too primitive to be on the stage with your little estrogen rockettes, right?' and movie_title = 'The Birdcage'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'My Guatemalan-ness, my natural heat. You''re afraid I''m too primitive to be on the stage with your little estrogen rockettes, right?' and movie_title = 'The Birdcage';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''d raise the bridge, file down the nut, and take the buzz out of the low E.', 'Wayne''s World', 1992, 'Comedy', '1990s', 'Cassandra Wong', 'Tia Carrere', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''d raise the bridge, file down the nut, and take the buzz out of the low E.' and movie_title = 'Wayne''s World'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I''d raise the bridge, file down the nut, and take the buzz out of the low E.' and movie_title = 'Wayne''s World';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'From that day on, we was always together. Jenny and me was like peas and carrots.', 'Forrest Gump', 1994, 'Comedy', '1990s', 'Forrest Gump', 'Tom Hanks', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'From that day on, we was always together. Jenny and me was like peas and carrots.' and movie_title = 'Forrest Gump'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'From that day on, we was always together. Jenny and me was like peas and carrots.' and movie_title = 'Forrest Gump';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well, we got Betti Spaghetti all ready to come in.', 'A League of Their Own', 1992, 'Comedy', '1990s', 'Jimmy Dugan', 'Tom Hanks', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well, we got Betti Spaghetti all ready to come in.' and movie_title = 'A League of Their Own'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Well, we got Betti Spaghetti all ready to come in.' and movie_title = 'A League of Their Own';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'This isn''t gonna stop me, Mr. Goldman.', 'Grumpy Old Men', 1993, 'Comedy', '1990s', 'Snyder', 'Buck Henry', '{"funny"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'This isn''t gonna stop me, Mr. Goldman.' and movie_title = 'Grumpy Old Men'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'This isn''t gonna stop me, Mr. Goldman.' and movie_title = 'Grumpy Old Men';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'It''s called kick your ass style, boy!', 'The Nutty Professor', 1996, 'Comedy', '1990s', 'Reggie Warrington', 'Dave Chappelle', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'It''s called kick your ass style, boy!' and movie_title = 'The Nutty Professor'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'It''s called kick your ass style, boy!' and movie_title = 'The Nutty Professor';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'So, now that means you''d get killed for me too.', 'Dave', 1993, 'Comedy', '1990s', 'Dave Kovic', 'Kevin Kline', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'So, now that means you''d get killed for me too.' and movie_title = 'Dave'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'So, now that means you''d get killed for me too.' and movie_title = 'Dave';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, my God, it''s the bride, and the woman she''ll never live up to.', 'My Best Friend''s Wedding', 1997, 'Comedy', '1990s', 'Amanda Newhouse', 'Carrie Preston', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, my God, it''s the bride, and the woman she''ll never live up to.' and movie_title = 'My Best Friend''s Wedding'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Oh, my God, it''s the bride, and the woman she''ll never live up to.' and movie_title = 'My Best Friend''s Wedding';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You''re not so tough without your car, are you?', 'Kindergarten Cop', 1990, 'Comedy', '1990s', 'Detective Phoebe O''Hara', 'Pamela Reed', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You''re not so tough without your car, are you?' and movie_title = 'Kindergarten Cop'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'You''re not so tough without your car, are you?' and movie_title = 'Kindergarten Cop';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well, Dr. Marcia Fieldstone, that''s hard to imagine.', 'Sleepless in Seattle', 1993, 'Comedy', '1990s', 'Sam Baldwin', 'Tom Hanks', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well, Dr. Marcia Fieldstone, that''s hard to imagine.' and movie_title = 'Sleepless in Seattle'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Well, Dr. Marcia Fieldstone, that''s hard to imagine.' and movie_title = 'Sleepless in Seattle';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Sir, one more outburst and I will strangle you with my microphone wire, you understand me?', 'The Wedding Singer', 1998, 'Comedy', '1990s', 'Robbie Hart', 'Adam Sandler', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Sir, one more outburst and I will strangle you with my microphone wire, you understand me?' and movie_title = 'The Wedding Singer'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Sir, one more outburst and I will strangle you with my microphone wire, you understand me?' and movie_title = 'The Wedding Singer';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You know, there''s a difference between like and love. I mean, I like my Skechers but I love my Prada backpack.', '10 Things I Hate About You', 1999, 'Comedy', '1990s', 'Bianca Stratford', 'Larisa Oleynik', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You know, there''s a difference between like and love. I mean, I like my Skechers but I love my Prada backpack.' and movie_title = '10 Things I Hate About You'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'You know, there''s a difference between like and love. I mean, I like my Skechers but I love my Prada backpack.' and movie_title = '10 Things I Hate About You';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Machine gun jubblies? How did I miss those, baby?', 'Austin Powers: The Spy Who Shagged Me', 1999, 'Comedy', '1990s', 'Austin Powers', 'Mike Myers', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Machine gun jubblies? How did I miss those, baby?' and movie_title = 'Austin Powers: The Spy Who Shagged Me'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Machine gun jubblies? How did I miss those, baby?' and movie_title = 'Austin Powers: The Spy Who Shagged Me';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Great, Now, you can be a skag with a slightly darker shade of skin.', 'Home Alone 2: Lost in New York', 1992, 'Comedy', '1990s', 'Buzz McCallister', 'Devon Ratray', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Great, Now, you can be a skag with a slightly darker shade of skin.' and movie_title = 'Home Alone 2: Lost in New York'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Great, Now, you can be a skag with a slightly darker shade of skin.' and movie_title = 'Home Alone 2: Lost in New York';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'As from now and until you leave you are Sister Mary Clarence.', 'Sister Act', 1992, 'Comedy', '1990s', 'Reverend Mother', 'Maggie Smith', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'As from now and until you leave you are Sister Mary Clarence.' and movie_title = 'Sister Act'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'As from now and until you leave you are Sister Mary Clarence.' and movie_title = 'Sister Act';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'When you first came into breakfast, when I first saw you, I thought you were handsome. Then, of course, you spoke.', 'As Good as It Gets', 1997, 'Comedy', '1990s', 'Carol Connelly', 'Helen Hunt', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'When you first came into breakfast, when I first saw you, I thought you were handsome. Then, of course, you spoke.' and movie_title = 'As Good as It Gets'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'When you first came into breakfast, when I first saw you, I thought you were handsome. Then, of course, you spoke.' and movie_title = 'As Good as It Gets';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'To the man in the orange suit. To the messenger.', 'Cool Runnings', 1993, 'Comedy', '1990s', 'Sanka Coffie', 'Doug E. Doug', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'To the man in the orange suit. To the messenger.' and movie_title = 'Cool Runnings'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'To the man in the orange suit. To the messenger.' and movie_title = 'Cool Runnings';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Suddenly they''ve got something to talk about for the rest of their lives.', 'Four Weddings and a Funeral', 1994, 'Comedy', '1990s', 'Gareth', 'Simon Callow', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Suddenly they''ve got something to talk about for the rest of their lives.' and movie_title = 'Four Weddings and a Funeral'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Suddenly they''ve got something to talk about for the rest of their lives.' and movie_title = 'Four Weddings and a Funeral';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'What have they done FOR us? What do you know about them?', 'Wag the Dog', 1997, 'Comedy', '1990s', 'Conrad Brean', 'Robert De Niro', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'What have they done FOR us? What do you know about them?' and movie_title = 'Wag the Dog'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'What have they done FOR us? What do you know about them?' and movie_title = 'Wag the Dog';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'He turns into Jell-O and a fireplace just kind of appears.', 'The Santa Clause', 1994, 'Comedy', '1990s', 'Charlie Calvin', 'Eric Lloyd', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'He turns into Jell-O and a fireplace just kind of appears.' and movie_title = 'The Santa Clause'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'He turns into Jell-O and a fireplace just kind of appears.' and movie_title = 'The Santa Clause';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Annie, it''s a little nippy out, you might want to put on a sweater.', 'Father of the Bride', 1991, 'Comedy', '1990s', 'George Stanley Banks', 'Steve Martin', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Annie, it''s a little nippy out, you might want to put on a sweater.' and movie_title = 'Father of the Bride'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Annie, it''s a little nippy out, you might want to put on a sweater.' and movie_title = 'Father of the Bride';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Mind if I sit down? I''m carrying quite a load here.', 'Fargo', 1996, 'Comedy', '1990s', 'Marge Gunderson', 'Frances McDormand', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Mind if I sit down? I''m carrying quite a load here.' and movie_title = 'Fargo'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Mind if I sit down? I''m carrying quite a load here.' and movie_title = 'Fargo';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'My God, he''s freezing himself!', 'Austin Powers: International Man of Mystery', 1997, 'Comedy', '1990s', 'Mrs. Kensington', 'Mimi Rogers', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'My God, he''s freezing himself!' and movie_title = 'Austin Powers: International Man of Mystery'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'My God, he''s freezing himself!' and movie_title = 'Austin Powers: International Man of Mystery';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I may be a chump, I just said that wasn''t my name.', 'White Men Can''t Jump', 1992, 'Comedy', '1990s', 'Billy Hoyle', 'Woody Harrelson', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I may be a chump, I just said that wasn''t my name.' and movie_title = 'White Men Can''t Jump'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I may be a chump, I just said that wasn''t my name.' and movie_title = 'White Men Can''t Jump';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'His son is going to be there, Jack. His granddaughter Tiffany will be there.', 'Honeymoon in Vegas', 1992, 'Comedy', '1990s', 'Betsy Nolan', 'Sarah Jessica Parker', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'His son is going to be there, Jack. His granddaughter Tiffany will be there.' and movie_title = 'Honeymoon in Vegas'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'His son is going to be there, Jack. His granddaughter Tiffany will be there.' and movie_title = 'Honeymoon in Vegas';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Why not? He''s just said her tits are too big.', 'The Full Monty', 1997, 'Comedy', '1990s', 'Dave', 'Mark Addy', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Why not? He''s just said her tits are too big.' and movie_title = 'The Full Monty'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Why not? He''s just said her tits are too big.' and movie_title = 'The Full Monty';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'This is not the time, Ace. If Einhorn comes in here and sees me talking to you or your ass, I''m history.', 'Ace Ventura: Pet Detective', 1994, 'Comedy', '1990s', 'Emilio', 'Tone Loc', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'This is not the time, Ace. If Einhorn comes in here and sees me talking to you or your ass, I''m history.' and movie_title = 'Ace Ventura: Pet Detective'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'This is not the time, Ace. If Einhorn comes in here and sees me talking to you or your ass, I''m history.' and movie_title = 'Ace Ventura: Pet Detective';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'There is something so familiar about this. Do you ever have déjà vu?', 'Groundhog Day', 1993, 'Comedy', '1990s', 'Rita', 'Andie MacDowell', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'There is something so familiar about this. Do you ever have déjà vu?' and movie_title = 'Groundhog Day'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'There is something so familiar about this. Do you ever have déjà vu?' and movie_title = 'Groundhog Day';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'When the Martians land, will the press have access? Can we do interviews?', 'Mars Attacks!', 1996, 'Comedy', '1990s', 'Jason Stone', 'Michael J. Fox', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'When the Martians land, will the press have access? Can we do interviews?' and movie_title = 'Mars Attacks!'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'When the Martians land, will the press have access? Can we do interviews?' and movie_title = 'Mars Attacks!';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'What are you waiting for? Go on!', 'Aladdin', 1992, 'Comedy', '1990s', 'Jafar', 'Jonathan Freeman', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'What are you waiting for? Go on!' and movie_title = 'Aladdin'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'What are you waiting for? Go on!' and movie_title = 'Aladdin';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I have a question for you, Rod: are we really friends?', 'Jerry Maguire', 1996, 'Comedy', '1990s', 'Jerry Maguire', 'Tom Cruise', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I have a question for you, Rod: are we really friends?' and movie_title = 'Jerry Maguire'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I have a question for you, Rod: are we really friends?' and movie_title = 'Jerry Maguire';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'We play on a real diamond, Porter. You ain''t good enough to lick the dirt off our cleats.', 'The Sandlot', 1993, 'Comedy', '1990s', 'Phillips', 'Wil Horneff', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'We play on a real diamond, Porter. You ain''t good enough to lick the dirt off our cleats.' and movie_title = 'The Sandlot'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'We play on a real diamond, Porter. You ain''t good enough to lick the dirt off our cleats.' and movie_title = 'The Sandlot';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'GOOD! I''ll see ya later, dickhead!', 'Liar Liar', 1997, 'Comedy', '1990s', 'Fletcher Reede', 'Jim Carrey', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'GOOD! I''ll see ya later, dickhead!' and movie_title = 'Liar Liar'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'GOOD! I''ll see ya later, dickhead!' and movie_title = 'Liar Liar';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Computer, what about the engines? Why don''t we have power?', 'Galaxy Quest', 1999, 'Comedy', '1990s', 'Gwen DeMarco', 'Sigourney Weaver', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Computer, what about the engines? Why don''t we have power?' and movie_title = 'Galaxy Quest'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Computer, what about the engines? Why don''t we have power?' and movie_title = 'Galaxy Quest';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Thanks. So you must be, like, the most successful person in our entire graduating class.', 'Romy and Michele''s High School Reunion', 1997, 'Comedy', '1990s', 'Michele Weinberger', 'Lisa Kudrow', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Thanks. So you must be, like, the most successful person in our entire graduating class.' and movie_title = 'Romy and Michele''s High School Reunion'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Thanks. So you must be, like, the most successful person in our entire graduating class.' and movie_title = 'Romy and Michele''s High School Reunion';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well, just don''t get him worse than the other guys. He''s kinda little.', 'Dazed and Confused', 1993, 'Comedy', '1990s', 'Jodi Kramer', 'Michelle Burke', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well, just don''t get him worse than the other guys. He''s kinda little.' and movie_title = 'Dazed and Confused'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Well, just don''t get him worse than the other guys. He''s kinda little.' and movie_title = 'Dazed and Confused';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Father of the bride and a baby? GET OUT OF TOWN.', 'Father of the Bride Part II', 1995, 'Comedy', '1990s', 'Franck Eggelhoffer', 'Martin Short', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Father of the bride and a baby? GET OUT OF TOWN.' and movie_title = 'Father of the Bride Part II'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Father of the bride and a baby? GET OUT OF TOWN.' and movie_title = 'Father of the Bride Part II';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I never had an answer. I guess that''s why I''m working at Initech.', 'Office Space', 1999, 'Comedy', '1990s', 'Peter Gibbons', 'Ron Livingston', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I never had an answer. I guess that''s why I''m working at Initech.' and movie_title = 'Office Space'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I never had an answer. I guess that''s why I''m working at Initech.' and movie_title = 'Office Space';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Ms. Stoeger, my plastic surgeon doesn''t want me doing any activity where balls fly at my nose.', 'Clueless', 1995, 'Comedy', '1990s', 'Amber Mariens', 'Elisa Donovan', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Ms. Stoeger, my plastic surgeon doesn''t want me doing any activity where balls fly at my nose.' and movie_title = 'Clueless'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Ms. Stoeger, my plastic surgeon doesn''t want me doing any activity where balls fly at my nose.' and movie_title = 'Clueless';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'That sarcastic contemptuous tone that means you know everything because you''re a man, and I know nothing because I''m a woman.', 'The Birdcage', 1996, 'Comedy', '1990s', 'Albert Goldman', 'Nathan Lane', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'That sarcastic contemptuous tone that means you know everything because you''re a man, and I know nothing because I''m a woman.' and movie_title = 'The Birdcage'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'That sarcastic contemptuous tone that means you know everything because you''re a man, and I know nothing because I''m a woman.' and movie_title = 'The Birdcage';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Sorry you feel that way, but basically, it''s the nature of the beast.', 'Wayne''s World', 1992, 'Comedy', '1990s', 'Benjamin Kane', 'Rob Lowe', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Sorry you feel that way, but basically, it''s the nature of the beast.' and movie_title = 'Wayne''s World'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Sorry you feel that way, but basically, it''s the nature of the beast.' and movie_title = 'Wayne''s World';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I had never seen anything so beautiful in my life. She was like an angel.', 'Forrest Gump', 1994, 'Comedy', '1990s', 'Forrest Gump', 'Tom Hanks', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I had never seen anything so beautiful in my life. She was like an angel.' and movie_title = 'Forrest Gump'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I had never seen anything so beautiful in my life. She was like an angel.' and movie_title = 'Forrest Gump';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You know, I really thought you were a ballplayer.', 'A League of Their Own', 1992, 'Comedy', '1990s', 'Jimmy Dugan', 'Tom Hanks', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You know, I really thought you were a ballplayer.' and movie_title = 'A League of Their Own'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'You know, I really thought you were a ballplayer.' and movie_title = 'A League of Their Own';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh my god, they''ve come for me.', 'Grumpy Old Men', 1993, 'Comedy', '1990s', 'John Gustafson', 'Jack Lemmon', '{"funny"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh my god, they''ve come for me.' and movie_title = 'Grumpy Old Men'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Oh my god, they''ve come for me.' and movie_title = 'Grumpy Old Men';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yeah! Yeah, that''s a good one there.', 'The Nutty Professor', 1996, 'Comedy', '1990s', 'Sherman Klump', 'Eddie Murphy', '{"funny","sarcastic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yeah! Yeah, that''s a good one there.' and movie_title = 'The Nutty Professor'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Yeah! Yeah, that''s a good one there.' and movie_title = 'The Nutty Professor';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You mean, when I''m not running the country?', 'Dave', 1993, 'Comedy', '1990s', 'Dave Kovic', 'Kevin Kline', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You mean, when I''m not running the country?' and movie_title = 'Dave'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'You mean, when I''m not running the country?' and movie_title = 'Dave';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''m still your best friend, you just haven''t seen me for a while.', 'My Best Friend''s Wedding', 1997, 'Comedy', '1990s', 'Julianne Potter', 'Julia Roberts', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''m still your best friend, you just haven''t seen me for a while.' and movie_title = 'My Best Friend''s Wedding'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I''m still your best friend, you just haven''t seen me for a while.' and movie_title = 'My Best Friend''s Wedding';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'If he bites you, you get rabies and you die.', 'Kindergarten Cop', 1990, 'Comedy', '1990s', 'Lowell', 'Ben McCreary', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'If he bites you, you get rabies and you die.' and movie_title = 'Kindergarten Cop'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'If he bites you, you get rabies and you die.' and movie_title = 'Kindergarten Cop';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Although I cried at the end of The Dirty Dozen.', 'Sleepless in Seattle', 1993, 'Comedy', '1990s', 'Sam Baldwin', 'Tom Hanks', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Although I cried at the end of The Dirty Dozen.' and movie_title = 'Sleepless in Seattle'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Although I cried at the end of The Dirty Dozen.' and movie_title = 'Sleepless in Seattle';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Jeez, you know, that information might have been a little more useful to me yesterday.', 'The Wedding Singer', 1998, 'Comedy', '1990s', 'Robbie Hart', 'Adam Sandler', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Jeez, you know, that information might have been a little more useful to me yesterday.' and movie_title = 'The Wedding Singer'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Jeez, you know, that information might have been a little more useful to me yesterday.' and movie_title = 'The Wedding Singer';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'It''s not everyday you find a girl who''ll flash someone to get you out of detention.', '10 Things I Hate About You', 1999, 'Comedy', '1990s', 'Patrick Verona', 'Heath Ledger', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'It''s not everyday you find a girl who''ll flash someone to get you out of detention.' and movie_title = '10 Things I Hate About You'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'It''s not everyday you find a girl who''ll flash someone to get you out of detention.' and movie_title = '10 Things I Hate About You';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'A trillion is more than a billion, numb-nuts.', 'Austin Powers: The Spy Who Shagged Me', 1999, 'Comedy', '1990s', 'Scott Evil', 'Seth Green', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'A trillion is more than a billion, numb-nuts.' and movie_title = 'Austin Powers: The Spy Who Shagged Me'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'A trillion is more than a billion, numb-nuts.' and movie_title = 'Austin Powers: The Spy Who Shagged Me';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I don''t care if I age like an old suitcase, I''m getting toasted.', 'Home Alone 2: Lost in New York', 1992, 'Comedy', '1990s', 'Megan McCallister', 'Hillary Wolf', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I don''t care if I age like an old suitcase, I''m getting toasted.' and movie_title = 'Home Alone 2: Lost in New York'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I don''t care if I age like an old suitcase, I''m getting toasted.' and movie_title = 'Home Alone 2: Lost in New York';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Reverend Mother says Mary Clarence''s background is in music.', 'Sister Act', 1992, 'Comedy', '1990s', 'Sister Mary Robert', 'Wendy Makkena', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Reverend Mother says Mary Clarence''s background is in music.' and movie_title = 'Sister Act'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Reverend Mother says Mary Clarence''s background is in music.' and movie_title = 'Sister Act';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Lucky for you, you''re here for rock bottom. You absolute horror of a human being.', 'As Good as It Gets', 1997, 'Comedy', '1990s', 'Simon Bishop', 'Greg Kinnear', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Lucky for you, you''re here for rock bottom. You absolute horror of a human being.' and movie_title = 'As Good as It Gets'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Lucky for you, you''re here for rock bottom. You absolute horror of a human being.' and movie_title = 'As Good as It Gets';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, so a bobsled is a pushcart with no wheels.', 'Cool Runnings', 1993, 'Comedy', '1990s', 'Sanka Coffie', 'Doug E. Doug', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, so a bobsled is a pushcart with no wheels.' and movie_title = 'Cool Runnings'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Oh, so a bobsled is a pushcart with no wheels.' and movie_title = 'Cool Runnings';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well, I thought it over a lot, you know, I wanted to get it just right.', 'Four Weddings and a Funeral', 1994, 'Comedy', '1990s', 'Charles', 'Hugh Grant', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well, I thought it over a lot, you know, I wanted to get it just right.' and movie_title = 'Four Weddings and a Funeral'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Well, I thought it over a lot, you know, I wanted to get it just right.' and movie_title = 'Four Weddings and a Funeral';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'As long as he gets his medications, he''s fine.', 'Wag the Dog', 1997, 'Comedy', '1990s', 'Stanley Motss', 'Dustin Hoffman', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'As long as he gets his medications, he''s fine.' and movie_title = 'Wag the Dog'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'As long as he gets his medications, he''s fine.' and movie_title = 'Wag the Dog';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Hi, Sport. Feel like taking a walk with your old man?', 'The Santa Clause', 1994, 'Comedy', '1990s', 'Scott Calvin', 'Tim Allen', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Hi, Sport. Feel like taking a walk with your old man?' and movie_title = 'The Santa Clause'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Hi, Sport. Feel like taking a walk with your old man?' and movie_title = 'The Santa Clause';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Still, there''s a chill in the air and you''ve been on a plane.', 'Father of the Bride', 1991, 'Comedy', '1990s', 'George Stanley Banks', 'Steve Martin', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Still, there''s a chill in the air and you''ve been on a plane.' and movie_title = 'Father of the Bride'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Still, there''s a chill in the air and you''ve been on a plane.' and movie_title = 'Father of the Bride';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Shep said you''d be here at 7:30. What gives now?', 'Fargo', 1996, 'Comedy', '1990s', 'Carl Showalter', 'Steve Buscemi', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Shep said you''d be here at 7:30. What gives now?' and movie_title = 'Fargo'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Shep said you''d be here at 7:30. What gives now?' and movie_title = 'Fargo';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Throw me a frickin'' bone here!', 'Austin Powers: International Man of Mystery', 1997, 'Comedy', '1990s', 'Dr. Evil', 'Mike Myers', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Throw me a frickin'' bone here!' and movie_title = 'Austin Powers: International Man of Mystery'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Throw me a frickin'' bone here!' and movie_title = 'Austin Powers: International Man of Mystery';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'My name ain''t chump, it''s Billy Hoyle.', 'White Men Can''t Jump', 1992, 'Comedy', '1990s', 'Billy Hoyle', 'Woody Harrelson', '{"funny"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'My name ain''t chump, it''s Billy Hoyle.' and movie_title = 'White Men Can''t Jump'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'My name ain''t chump, it''s Billy Hoyle.' and movie_title = 'White Men Can''t Jump';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'She knows the kid''s name already. Listen, you''ll be back Monday?', 'Honeymoon in Vegas', 1992, 'Comedy', '1990s', 'Jack Singer', 'Nicolas Cage', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'She knows the kid''s name already. Listen, you''ll be back Monday?' and movie_title = 'Honeymoon in Vegas'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'She knows the kid''s name already. Listen, you''ll be back Monday?' and movie_title = 'Honeymoon in Vegas';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I don''t see why the chuff not, Gerald.', 'The Full Monty', 1997, 'Comedy', '1990s', 'Dave', 'Mark Addy', '{"funny"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I don''t see why the chuff not, Gerald.' and movie_title = 'The Full Monty'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I don''t see why the chuff not, Gerald.' and movie_title = 'The Full Monty';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I heard animals in there, Ventura. I heard them again this morning, scratching around.', 'Ace Ventura: Pet Detective', 1994, 'Comedy', '1990s', 'Mr. Shickadance', 'Mark Margolis', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I heard animals in there, Ventura. I heard them again this morning, scratching around.' and movie_title = 'Ace Ventura: Pet Detective'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I heard animals in there, Ventura. I heard them again this morning, scratching around.' and movie_title = 'Ace Ventura: Pet Detective';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well, you can. It just takes an awful lot of work.', 'Groundhog Day', 1993, 'Comedy', '1990s', 'Phil Connors', 'Bill Murray', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well, you can. It just takes an awful lot of work.' and movie_title = 'Groundhog Day'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Well, you can. It just takes an awful lot of work.' and movie_title = 'Groundhog Day';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'We should nuke these assholes with everything we got, sir.', 'Mars Attacks!', 1996, 'Comedy', '1990s', 'General Decker', 'Rod Steiger', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'We should nuke these assholes with everything we got, sir.' and movie_title = 'Mars Attacks!'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'We should nuke these assholes with everything we got, sir.' and movie_title = 'Mars Attacks!';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You idiots! We all got swords!', 'Aladdin', 1992, 'Comedy', '1990s', 'Razoul', 'Jim Cummings', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You idiots! We all got swords!' and movie_title = 'Aladdin'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'You idiots! We all got swords!' and movie_title = 'Aladdin';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yeah, yeah, no, no, no. Show you the money.', 'Jerry Maguire', 1996, 'Comedy', '1990s', 'Jerry Maguire', 'Tom Cruise', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yeah, yeah, no, no, no. Show you the money.' and movie_title = 'Jerry Maguire'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Yeah, yeah, no, no, no. Show you the money.' and movie_title = 'Jerry Maguire';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Just stand out there and stick your glove out in the air. Let me take care of it.', 'The Sandlot', 1993, 'Comedy', '1990s', 'Older Benny', 'Pablo P. Vitar', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Just stand out there and stick your glove out in the air. Let me take care of it.' and movie_title = 'The Sandlot'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Just stand out there and stick your glove out in the air. Let me take care of it.' and movie_title = 'The Sandlot';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Jerry has asked me to marry him, so Max and I are going with him this weekend to look at some houses.', 'Liar Liar', 1997, 'Comedy', '1990s', 'Audrey Reede', 'Maura Tierney', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Jerry has asked me to marry him, so Max and I are going with him this weekend to look at some houses.' and movie_title = 'Liar Liar'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Jerry has asked me to marry him, so Max and I are going with him this weekend to look at some houses.' and movie_title = 'Liar Liar';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You''ve gotta admit, they really do love him.', 'Galaxy Quest', 1999, 'Comedy', '1990s', 'Gwen DeMarco', 'Sigourney Weaver', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You''ve gotta admit, they really do love him.' and movie_title = 'Galaxy Quest'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'You''ve gotta admit, they really do love him.' and movie_title = 'Galaxy Quest';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'No offense, Michele, but how in the world did you think of Post-Its?', 'Romy and Michele''s High School Reunion', 1997, 'Comedy', '1990s', 'Christie Masters', 'Julia Campbell', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'No offense, Michele, but how in the world did you think of Post-Its?' and movie_title = 'Romy and Michele''s High School Reunion'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'No offense, Michele, but how in the world did you think of Post-Its?' and movie_title = 'Romy and Michele''s High School Reunion';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yeah, Mitch Kramer. Well, take it easy on him this summer will ya?', 'Dazed and Confused', 1993, 'Comedy', '1990s', 'Jodi Kramer', 'Michelle Burke', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yeah, Mitch Kramer. Well, take it easy on him this summer will ya?' and movie_title = 'Dazed and Confused'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Yeah, Mitch Kramer. Well, take it easy on him this summer will ya?' and movie_title = 'Dazed and Confused';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'What am I supposed to do? Sleep standing up?', 'Father of the Bride Part II', 1995, 'Comedy', '1990s', 'George Banks', 'Steve Martin', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'What am I supposed to do? Sleep standing up?' and movie_title = 'Father of the Bride Part II'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'What am I supposed to do? Sleep standing up?' and movie_title = 'Father of the Bride Part II';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''ll tell you what I''d do, man: two chicks at the same time, man.', 'Office Space', 1999, 'Comedy', '1990s', 'Lawrence', 'Diedrich Bader', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''ll tell you what I''d do, man: two chicks at the same time, man.' and movie_title = 'Office Space'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'I''ll tell you what I''d do, man: two chicks at the same time, man.' and movie_title = 'Office Space';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Dionne and I were both named after great singers of the past who now do infomercials.', 'Clueless', 1995, 'Comedy', '1990s', 'Cher Horowitz', 'Alicia Silverstone', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Dionne and I were both named after great singers of the past who now do infomercials.' and movie_title = 'Clueless'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Dionne and I were both named after great singers of the past who now do infomercials.' and movie_title = 'Clueless';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, God. And I thought, What the hell, let''s try it once with a woman and see what those straight guys are raving about.', 'The Birdcage', 1996, 'Comedy', '1990s', 'Armand Goldman', 'Robin Williams', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, God. And I thought, What the hell, let''s try it once with a woman and see what those straight guys are raving about.' and movie_title = 'The Birdcage'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '1990s'
+where quote_text = 'Oh, God. And I thought, What the hell, let''s try it once with a woman and see what those straight guys are raving about.' and movie_title = 'The Birdcage';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yes. Then I remember that I still get to have hot hate sex with random strangers and I feel SO much better!', '27 Dresses', 2008, 'Comedy', '2000s', 'Jane Nichols', 'Katherine Heigl', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yes. Then I remember that I still get to have hot hate sex with random strangers and I feel SO much better!' and movie_title = '27 Dresses'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Yes. Then I remember that I still get to have hot hate sex with random strangers and I feel SO much better!' and movie_title = '27 Dresses';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Daddy says her name is whoops!', 'Marley & Me', 2008, 'Comedy', '2000s', 'Conor Grogan', 'Finley Jacobsen', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Daddy says her name is whoops!' and movie_title = 'Marley & Me'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Daddy says her name is whoops!' and movie_title = 'Marley & Me';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Fuckface! What part of This sucks my ass do you not under-fucking-stand?!', 'American Wedding', 2003, 'Comedy', '2000s', 'Steve Stifler', 'Seann William Scott', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Fuckface! What part of This sucks my ass do you not under-fucking-stand?!' and movie_title = 'American Wedding'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Fuckface! What part of This sucks my ass do you not under-fucking-stand?!' and movie_title = 'American Wedding';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'And what a day! In the same day I have taken the Siegfried oath, I''ve danced with a cop, a sailor and an extremely friendly Cherokee Indian.', 'The Producers', 2005, 'Comedy', '2000s', 'Leo Bloom', 'Matthew Broderick', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'And what a day! In the same day I have taken the Siegfried oath, I''ve danced with a cop, a sailor and an extremely friendly Cherokee Indian.' and movie_title = 'The Producers'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'And what a day! In the same day I have taken the Siegfried oath, I''ve danced with a cop, a sailor and an extremely friendly Cherokee Indian.' and movie_title = 'The Producers';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'See, it''s like a game. Yeah, a game of hide-and-seek, except the goal is never to be found, ever!', 'Chicken Little', 2005, 'Comedy', '2000s', 'Buck Cluck', 'Greg Berg', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'See, it''s like a game. Yeah, a game of hide-and-seek, except the goal is never to be found, ever!' and movie_title = 'Chicken Little'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'See, it''s like a game. Yeah, a game of hide-and-seek, except the goal is never to be found, ever!' and movie_title = 'Chicken Little';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Your biceps are huge! Kiss me!', 'The House Bunny', 2008, 'Comedy', '2000s', 'Shelley Darlington', 'Anna Faris', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Your biceps are huge! Kiss me!' and movie_title = 'The House Bunny'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Your biceps are huge! Kiss me!' and movie_title = 'The House Bunny';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Shit, my Aunt Shaneequa used to live over there! But that bitch got evicted though.', 'Scary Movie 3', 2003, 'Comedy', '2000s', 'CJ', 'Kevin Hart', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Shit, my Aunt Shaneequa used to live over there! But that bitch got evicted though.' and movie_title = 'Scary Movie 3'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Shit, my Aunt Shaneequa used to live over there! But that bitch got evicted though.' and movie_title = 'Scary Movie 3';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''m sick of you being so dark when I''m so impish and whimsical! I''m sick of it!', 'Walk Hard: The Dewey Cox Story', 2007, 'Comedy', '2000s', 'Paul McCartney', 'Jack Black', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''m sick of you being so dark when I''m so impish and whimsical! I''m sick of it!' and movie_title = 'Walk Hard: The Dewey Cox Story'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I''m sick of you being so dark when I''m so impish and whimsical! I''m sick of it!' and movie_title = 'Walk Hard: The Dewey Cox Story';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You will show him you remember that he is Mr. Incredible, and you will remind him who you are!', 'The Incredibles', 2004, 'Comedy', '2000s', 'Edna Mode Security Guard', 'Donald Fullilove', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You will show him you remember that he is Mr. Incredible, and you will remind him who you are!' and movie_title = 'The Incredibles'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'You will show him you remember that he is Mr. Incredible, and you will remind him who you are!' and movie_title = 'The Incredibles';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yeah, yeah, she was the trouble and strife of the Morris dancer what lived up the apples and pears!', 'Austin Powers in Goldmember', 2002, 'Comedy', '2000s', 'Nigel Powers', 'Michael Caine', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yeah, yeah, she was the trouble and strife of the Morris dancer what lived up the apples and pears!' and movie_title = 'Austin Powers in Goldmember'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Yeah, yeah, she was the trouble and strife of the Morris dancer what lived up the apples and pears!' and movie_title = 'Austin Powers in Goldmember';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'He''s engaged! She''s got the six-carat Harry Winston on her bony, unpolished finger.', 'Legally Blonde', 2001, 'Comedy', '2000s', 'Elle Woods', 'Reese Witherspoon', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'He''s engaged! She''s got the six-carat Harry Winston on her bony, unpolished finger.' and movie_title = 'Legally Blonde'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'He''s engaged! She''s got the six-carat Harry Winston on her bony, unpolished finger.' and movie_title = 'Legally Blonde';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Please stop belittling me. You never gave me the time of day until I started getting good reviews.', 'The Royal Tenenbaums', 2001, 'Comedy', '2000s', 'Eli Cash', 'Owen Wilson', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Please stop belittling me. You never gave me the time of day until I started getting good reviews.' and movie_title = 'The Royal Tenenbaums'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Please stop belittling me. You never gave me the time of day until I started getting good reviews.' and movie_title = 'The Royal Tenenbaums';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You want more mysterious? I''ll just try and think, Where the hell''s the whiskey?', 'Lost in Translation', 2003, 'Comedy', '2000s', 'Bob Harris', 'Bill Murray', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You want more mysterious? I''ll just try and think, Where the hell''s the whiskey?' and movie_title = 'Lost in Translation'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'You want more mysterious? I''ll just try and think, Where the hell''s the whiskey?' and movie_title = 'Lost in Translation';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Do me a favor, precious: don''t ever scare me like that again, or I''m going to give you a nasty spanking... if I''m not being too subtle!', 'Bringing Down the House', 2003, 'Comedy', '2000s', 'Howie Rottman', 'Eugene Levy', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Do me a favor, precious: don''t ever scare me like that again, or I''m going to give you a nasty spanking... if I''m not being too subtle!' and movie_title = 'Bringing Down the House'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Do me a favor, precious: don''t ever scare me like that again, or I''m going to give you a nasty spanking... if I''m not being too subtle!' and movie_title = 'Bringing Down the House';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You leave Lance out of this! He''s doing more with one testicle than you and I could do with three!', 'You, Me and Dupree', 2006, 'Comedy', '2000s', 'Randolph "Randy" Dupree', 'Owen Wilson', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You leave Lance out of this! He''s doing more with one testicle than you and I could do with three!' and movie_title = 'You, Me and Dupree'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'You leave Lance out of this! He''s doing more with one testicle than you and I could do with three!' and movie_title = 'You, Me and Dupree';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You think that just because you don''t yell, you''re not mean? This is mean!', 'Knocked Up', 2007, 'Comedy', '2000s', 'Debbie', 'Leslie Mann', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You think that just because you don''t yell, you''re not mean? This is mean!' and movie_title = 'Knocked Up'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'You think that just because you don''t yell, you''re not mean? This is mean!' and movie_title = 'Knocked Up';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'He''ll never fall for your tricks!', 'Shrek the Third', 2007, 'Comedy', '2000s', 'Pinocchio', 'Cody Cameron', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'He''ll never fall for your tricks!' and movie_title = 'Shrek the Third'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'He''ll never fall for your tricks!' and movie_title = 'Shrek the Third';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Here comes your ex-husband. Uh-oh, not the best time to be feeling groovy!', 'It''s Complicated', 2009, 'Comedy', '2000s', 'Adam Schaffer', 'Steve Martin', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Here comes your ex-husband. Uh-oh, not the best time to be feeling groovy!' and movie_title = 'It''s Complicated'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Here comes your ex-husband. Uh-oh, not the best time to be feeling groovy!' and movie_title = 'It''s Complicated';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'What does she want you to do, call the National Guard and have her airlifted out of there?', 'The Devil Wears Prada', 2006, 'Comedy', '2000s', 'Richard Sachs', 'David Marshall Grant', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'What does she want you to do, call the National Guard and have her airlifted out of there?' and movie_title = 'The Devil Wears Prada'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'What does she want you to do, call the National Guard and have her airlifted out of there?' and movie_title = 'The Devil Wears Prada';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'What are you saying, Phil? We''re getting married in five hours!', 'The Hangover', 2009, 'Comedy', '2000s', 'Tracy Garner', 'Sasha Barrese', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'What are you saying, Phil? We''re getting married in five hours!' and movie_title = 'The Hangover'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'What are you saying, Phil? We''re getting married in five hours!' and movie_title = 'The Hangover';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You know, you''re really starting to piss me off, lady!', 'Dude, Where''s My Car?', 2000, 'Comedy', '2000s', 'Jesse Montgomery', 'Ashton Kutcher', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You know, you''re really starting to piss me off, lady!' and movie_title = 'Dude, Where''s My Car?'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'You know, you''re really starting to piss me off, lady!' and movie_title = 'Dude, Where''s My Car?';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'He''s not expressing himself! He''s expressing you, okay?', 'About a Boy', 2002, 'Comedy', '2000s', 'Will', 'Hugh Grant', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'He''s not expressing himself! He''s expressing you, okay?' and movie_title = 'About a Boy'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'He''s not expressing himself! He''s expressing you, okay?' and movie_title = 'About a Boy';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Really, it''s not a big deal. Go, go enjoy yourself!', 'Forgetting Sarah Marshall', 2008, 'Comedy', '2000s', 'Rachel Jansen', 'Mila Kunis', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Really, it''s not a big deal. Go, go enjoy yourself!' and movie_title = 'Forgetting Sarah Marshall'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Really, it''s not a big deal. Go, go enjoy yourself!' and movie_title = 'Forgetting Sarah Marshall';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Norbit, what are you doing?!', 'Norbit', 2007, 'Comedy', '2000s', 'Kate Thomas', 'Thandie Newton', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Norbit, what are you doing?!' and movie_title = 'Norbit'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Norbit, what are you doing?!' and movie_title = 'Norbit';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You''ve gotta control yourself and think of something non-sexual. I haven''t even touched you yet and you''re turning into the Sears Tower!', 'American Pie 2', 2001, 'Comedy', '2000s', 'Michelle Flaherty', 'Alyson Hannigan', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You''ve gotta control yourself and think of something non-sexual. I haven''t even touched you yet and you''re turning into the Sears Tower!' and movie_title = 'American Pie 2'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'You''ve gotta control yourself and think of something non-sexual. I haven''t even touched you yet and you''re turning into the Sears Tower!' and movie_title = 'American Pie 2';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'What?! Well, who do they think puts all their toys under the tree?', 'Elf', 2003, 'Comedy', '2000s', 'Buddy', 'Will Ferrell', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'What?! Well, who do they think puts all their toys under the tree?' and movie_title = 'Elf'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'What?! Well, who do they think puts all their toys under the tree?' and movie_title = 'Elf';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Heaven wants us to win this game! I''LL BURN YOUR HOUSE DOWN!', 'Semi-Pro', 2008, 'Comedy', '2000s', 'Jackie Moon', 'Will Ferrell', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Heaven wants us to win this game! I''LL BURN YOUR HOUSE DOWN!' and movie_title = 'Semi-Pro'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Heaven wants us to win this game! I''LL BURN YOUR HOUSE DOWN!' and movie_title = 'Semi-Pro';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Darrell says that you use knowledge to keep me down. He says that I''m a yes person and you are trying to raise us in a no environment!', 'Almost Famous', 2000, 'Comedy', '2000s', 'Anita Miller', 'Zooey Deschanel', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Darrell says that you use knowledge to keep me down. He says that I''m a yes person and you are trying to raise us in a no environment!' and movie_title = 'Almost Famous'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Darrell says that you use knowledge to keep me down. He says that I''m a yes person and you are trying to raise us in a no environment!' and movie_title = 'Almost Famous';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'When it''s an accident, they call it manslaughter!', 'Monster House', 2006, 'Comedy', '2000s', 'Chowder Peterson', 'Sam Lerner', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'When it''s an accident, they call it manslaughter!' and movie_title = 'Monster House'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'When it''s an accident, they call it manslaughter!' and movie_title = 'Monster House';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Because I love this woman! She''s the reason we travel to California!', 'Borat', 2006, 'Comedy', '2000s', 'Borat Sagdiyev', 'Sacha Baron Cohen', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Because I love this woman! She''s the reason we travel to California!' and movie_title = 'Borat'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Because I love this woman! She''s the reason we travel to California!' and movie_title = 'Borat';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You are like a giant cock-blocking robot, like developed in a secret government lab!', 'Zombieland', 2009, 'Comedy', '2000s', 'Columbus', 'Jesse Eisenberg', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You are like a giant cock-blocking robot, like developed in a secret government lab!' and movie_title = 'Zombieland'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'You are like a giant cock-blocking robot, like developed in a secret government lab!' and movie_title = 'Zombieland';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Exactly, she was TOO hot, okay? That''s what sucks!', 'Superbad', 2007, 'Comedy', '2000s', 'Seth', 'Jonah Hill', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Exactly, she was TOO hot, okay? That''s what sucks!' and movie_title = 'Superbad'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Exactly, she was TOO hot, okay? That''s what sucks!' and movie_title = 'Superbad';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'That''s because I have these incredible boobs to fill it out!', '13 Going on 30', 2004, 'Comedy', '2000s', 'Jenna Rink', 'Jennifer Garner', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'That''s because I have these incredible boobs to fill it out!' and movie_title = '13 Going on 30'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'That''s because I have these incredible boobs to fill it out!' and movie_title = '13 Going on 30';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yes, like 50 of ''em! They kept trying to attack my cousins, what the heck would you do in a situation like that?', 'Napoleon Dynamite', 2004, 'Comedy', '2000s', 'Napoleon Dynamite', 'Jon Heder', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yes, like 50 of ''em! They kept trying to attack my cousins, what the heck would you do in a situation like that?' and movie_title = 'Napoleon Dynamite'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Yes, like 50 of ''em! They kept trying to attack my cousins, what the heck would you do in a situation like that?' and movie_title = 'Napoleon Dynamite';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''m Bruce Nolan for Eyewitness News. Back to you, FUCKERS!', 'Bruce Almighty', 2003, 'Comedy', '2000s', 'Bruce Nolan', 'Jim Carrey', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''m Bruce Nolan for Eyewitness News. Back to you, FUCKERS!' and movie_title = 'Bruce Almighty'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I''m Bruce Nolan for Eyewitness News. Back to you, FUCKERS!' and movie_title = 'Bruce Almighty';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'That''s not the sign for poop, that''s the sign for milk! This is the sign for poop!', 'Meet the Fockers', 2004, 'Comedy', '2000s', 'Jack Byrnes', 'Robert De Niro', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'That''s not the sign for poop, that''s the sign for milk! This is the sign for poop!' and movie_title = 'Meet the Fockers'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'That''s not the sign for poop, that''s the sign for milk! This is the sign for poop!' and movie_title = 'Meet the Fockers';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'God damn it, Damien! with all due respect, Les Grossman did not blow up the jungle.', 'Tropic Thunder', 2008, 'Comedy', '2000s', 'Rob Slolom', 'Bill Hader', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'God damn it, Damien! with all due respect, Les Grossman did not blow up the jungle.' and movie_title = 'Tropic Thunder'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'God damn it, Damien! with all due respect, Les Grossman did not blow up the jungle.' and movie_title = 'Tropic Thunder';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Don''t you think you''re a little old to still be having wet dreams? Hi, I''m Tom!', '50 First Dates', 2004, 'Comedy', '2000s', 'Ten Second Tom', 'Allen Covert', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Don''t you think you''re a little old to still be having wet dreams? Hi, I''m Tom!' and movie_title = '50 First Dates'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Don''t you think you''re a little old to still be having wet dreams? Hi, I''m Tom!' and movie_title = '50 First Dates';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I am NOT on the non-plan plan!', 'Along Came Polly', 2004, 'Comedy', '2000s', 'Polly Prince', 'Jennifer Aniston', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I am NOT on the non-plan plan!' and movie_title = 'Along Came Polly'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I am NOT on the non-plan plan!' and movie_title = 'Along Came Polly';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'If she wants to be some immature little bitch and blow everybody... well, hey, that''s love.', 'The 40-Year-Old Virgin', 2005, 'Comedy', '2000s', 'David', 'Paul Rudd', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'If she wants to be some immature little bitch and blow everybody... well, hey, that''s love.' and movie_title = 'The 40-Year-Old Virgin'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'If she wants to be some immature little bitch and blow everybody... well, hey, that''s love.' and movie_title = 'The 40-Year-Old Virgin';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'So here''s how we stop that: I lead now! I''m the one with field experience, and you know nothing!', 'Get Smart', 2008, 'Comedy', '2000s', 'Agent 99', 'Anne Hathaway', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'So here''s how we stop that: I lead now! I''m the one with field experience, and you know nothing!' and movie_title = 'Get Smart'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'So here''s how we stop that: I lead now! I''m the one with field experience, and you know nothing!' and movie_title = 'Get Smart';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You pay for that pee stick when you''re done! Don''t think it''s yours just cuz ya marked it with your urine!', 'Juno', 2007, 'Comedy', '2000s', 'Rollo', 'Rainn Wilson', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You pay for that pee stick when you''re done! Don''t think it''s yours just cuz ya marked it with your urine!' and movie_title = 'Juno'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'You pay for that pee stick when you''re done! Don''t think it''s yours just cuz ya marked it with your urine!' and movie_title = 'Juno';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You miserable little snake! You stole from my kin!', 'O Brother, Where Art Thou?', 2000, 'Comedy', '2000s', 'Pete', 'John Turturro', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You miserable little snake! You stole from my kin!' and movie_title = 'O Brother, Where Art Thou?'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'You miserable little snake! You stole from my kin!' and movie_title = 'O Brother, Where Art Thou?';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I bought a ticket to the States. I''m off in three weeks!', 'Love Actually', 2003, 'Comedy', '2000s', 'Colin Frissell', 'Kris Marshall', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I bought a ticket to the States. I''m off in three weeks!' and movie_title = 'Love Actually'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I bought a ticket to the States. I''m off in three weeks!' and movie_title = 'Love Actually';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I knew it! That bear has corrupted my buck.', 'Open Season', 2006, 'Comedy', '2000s', 'Shaw the Hunter', 'Gary Sinise', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I knew it! That bear has corrupted my buck.' and movie_title = 'Open Season'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I knew it! That bear has corrupted my buck.' and movie_title = 'Open Season';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Uh, Earth to Brint, I''m not so sure you did cuz you were all ''well, I''m sure he''s heard of styling gel'' like you *didn''t* know it was a joke! Ahaha!', 'Zoolander', 2001, 'Comedy', '2000s', 'Meekus', 'Alexander Skarsgård', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Uh, Earth to Brint, I''m not so sure you did cuz you were all ''well, I''m sure he''s heard of styling gel'' like you *didn''t* know it was a joke! Ahaha!' and movie_title = 'Zoolander'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Uh, Earth to Brint, I''m not so sure you did cuz you were all ''well, I''m sure he''s heard of styling gel'' like you *didn''t* know it was a joke! Ahaha!' and movie_title = 'Zoolander';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Maybe you have seen me on TV. NACHOOOOOOOOOO!', 'Nacho Libre', 2006, 'Comedy', '2000s', 'Nacho', 'Jack Black', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Maybe you have seen me on TV. NACHOOOOOOOOOO!' and movie_title = 'Nacho Libre'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Maybe you have seen me on TV. NACHOOOOOOOOOO!' and movie_title = 'Nacho Libre';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'So what if he passed some test? He''s still not good for Pam!', 'Meet the Parents', 2000, 'Comedy', '2000s', 'Jack Tiberius Byrnes', 'Robert De Niro', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'So what if he passed some test? He''s still not good for Pam!' and movie_title = 'Meet the Parents'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'So what if he passed some test? He''s still not good for Pam!' and movie_title = 'Meet the Parents';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Google me, bitch! I might be famous one day.', 'Four Christmases', 2008, 'Comedy', '2000s', 'Connor McVie', 'Skyler Gisondo', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Google me, bitch! I might be famous one day.' and movie_title = 'Four Christmases'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Google me, bitch! I might be famous one day.' and movie_title = 'Four Christmases';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select '[flipping through the Bible But this book doesn''t have any answers!', 'The Simpsons Movie', 2007, 'Comedy', '2000s', 'Homer Simpson', 'Dan Castellaneta', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = '[flipping through the Bible But this book doesn''t have any answers!' and movie_title = 'The Simpsons Movie'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = '[flipping through the Bible But this book doesn''t have any answers!' and movie_title = 'The Simpsons Movie';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Just remember this, Ricky: you wreck that car, that''s $200,000 out of your pocket!', 'Talladega Nights: The Ballad of Ricky Bobby', 2006, 'Comedy', '2000s', 'Lucius Washington', 'Michael Clarke Duncan', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Just remember this, Ricky: you wreck that car, that''s $200,000 out of your pocket!' and movie_title = 'Talladega Nights: The Ballad of Ricky Bobby'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Just remember this, Ricky: you wreck that car, that''s $200,000 out of your pocket!' and movie_title = 'Talladega Nights: The Ballad of Ricky Bobby';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''ll get inside your face!', 'Blades of Glory', 2007, 'Comedy', '2000s', 'Chazz Michael Michaels', 'Will Ferrell', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''ll get inside your face!' and movie_title = 'Blades of Glory'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I''ll get inside your face!' and movie_title = 'Blades of Glory';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'If anyone orders Merlot I am leaving. I am not drinking fucking Merlot!', 'Sideways', 2004, 'Comedy', '2000s', 'Miles', 'Paul Giamatti', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'If anyone orders Merlot I am leaving. I am not drinking fucking Merlot!' and movie_title = 'Sideways'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'If anyone orders Merlot I am leaving. I am not drinking fucking Merlot!' and movie_title = 'Sideways';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Frank! Bring your head in this window before I roll it up in there.', 'Men in Black II', 2002, 'Comedy', '2000s', 'Agent J', 'Will Smith', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Frank! Bring your head in this window before I roll it up in there.' and movie_title = 'Men in Black II'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Frank! Bring your head in this window before I roll it up in there.' and movie_title = 'Men in Black II';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'If you liked Sunset Manor so much, you shouldn''t have gotten yourself kicked out of there, right?', 'Little Miss Sunshine', 2006, 'Comedy', '2000s', 'Richard', 'Greg Kinnear', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'If you liked Sunset Manor so much, you shouldn''t have gotten yourself kicked out of there, right?' and movie_title = 'Little Miss Sunshine'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'If you liked Sunset Manor so much, you shouldn''t have gotten yourself kicked out of there, right?' and movie_title = 'Little Miss Sunshine';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'The only difference is he has your support. What''s really your problem with me racing?!', 'Herbie: Fully Loaded', 2005, 'Comedy', '2000s', 'Maggie Peyton', 'Lindsay Lohan', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'The only difference is he has your support. What''s really your problem with me racing?!' and movie_title = 'Herbie: Fully Loaded'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'The only difference is he has your support. What''s really your problem with me racing?!' and movie_title = 'Herbie: Fully Loaded';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Ah! So you admit that believing in marriage is kind of like believing in Santa Claus!', '27 Dresses', 2008, 'Comedy', '2000s', 'Kevin Doyle', 'James Marsden', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Ah! So you admit that believing in marriage is kind of like believing in Santa Claus!' and movie_title = '27 Dresses'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Ah! So you admit that believing in marriage is kind of like believing in Santa Claus!' and movie_title = '27 Dresses';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'A dog doesn''t care if you''re rich or poor, educated or illiterate, clever or dull. Give him your heart and he will give you his.', 'Marley & Me', 2008, 'Comedy', '2000s', 'Johnny "John" Grogan', 'Owen Wilson', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'A dog doesn''t care if you''re rich or poor, educated or illiterate, clever or dull. Give him your heart and he will give you his.' and movie_title = 'Marley & Me'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'A dog doesn''t care if you''re rich or poor, educated or illiterate, clever or dull. Give him your heart and he will give you his.' and movie_title = 'Marley & Me';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Would you please shut up with that stepping?! Put your glass down!', 'American Wedding', 2003, 'Comedy', '2000s', 'Paul Finch', 'Eddie Kaye Thomas', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Would you please shut up with that stepping?! Put your glass down!' and movie_title = 'American Wedding'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Would you please shut up with that stepping?! Put your glass down!' and movie_title = 'American Wedding';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well, you know what they say: smile and the world smiles with you. This man should be in a straightjacket!', 'The Producers', 2005, 'Comedy', '2000s', 'Max Bialystock', 'Nathan Lane', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well, you know what they say: smile and the world smiles with you. This man should be in a straightjacket!' and movie_title = 'The Producers'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Well, you know what they say: smile and the world smiles with you. This man should be in a straightjacket!' and movie_title = 'The Producers';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Come on, Buck! Your kid went and scared us all half to death!', 'Chicken Little', 2005, 'Comedy', '2000s', 'Mayor Turkey Lurkey', 'Don Knotts', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Come on, Buck! Your kid went and scared us all half to death!' and movie_title = 'Chicken Little'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Come on, Buck! Your kid went and scared us all half to death!' and movie_title = 'Chicken Little';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, bless your heart, no, just a few pictorials,Girls from the Midwest and Girls with GEDs. Girls with Charlie Sheen.', 'The House Bunny', 2008, 'Comedy', '2000s', 'Shelley Darlington', 'Anna Faris', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, bless your heart, no, just a few pictorials,Girls from the Midwest and Girls with GEDs. Girls with Charlie Sheen.' and movie_title = 'The House Bunny'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Oh, bless your heart, no, just a few pictorials,Girls from the Midwest and Girls with GEDs. Girls with Charlie Sheen.' and movie_title = 'The House Bunny';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Six Seven days! Yeah, I saw that one with Josh last weekend!', 'Scary Movie 3', 2003, 'Comedy', '2000s', 'Kate', 'Jenny McCarthy', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Six Seven days! Yeah, I saw that one with Josh last weekend!' and movie_title = 'Scary Movie 3'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Six Seven days! Yeah, I saw that one with Josh last weekend!' and movie_title = 'Scary Movie 3';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Hey look everyone, I''ve got a brand new mantra! Paul''s a big fat cunt.', 'Walk Hard: The Dewey Cox Story', 2007, 'Comedy', '2000s', 'John Lennon', 'Paul Rudd', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Hey look everyone, I''ve got a brand new mantra! Paul''s a big fat cunt.' and movie_title = 'Walk Hard: The Dewey Cox Story'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Hey look everyone, I''ve got a brand new mantra! Paul''s a big fat cunt.' and movie_title = 'Walk Hard: The Dewey Cox Story';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'There is no water in this air! What''s your excuse, run out of muscle?', 'The Incredibles', 2004, 'Comedy', '2000s', 'Lucius Best', 'Samuel L. Jackson', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'There is no water in this air! What''s your excuse, run out of muscle?' and movie_title = 'The Incredibles'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'There is no water in this air! What''s your excuse, run out of muscle?' and movie_title = 'The Incredibles';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Welcome to noonteen sheventy five, Austin Powers and Fahza!', 'Austin Powers in Goldmember', 2002, 'Comedy', '2000s', 'Goldmember', 'John Travolta', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Welcome to noonteen sheventy five, Austin Powers and Fahza!' and movie_title = 'Austin Powers in Goldmember'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Welcome to noonteen sheventy five, Austin Powers and Fahza!' and movie_title = 'Austin Powers in Goldmember';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I feel comfortable using legal jargon in everyday life. I object!', 'Legally Blonde', 2001, 'Comedy', '2000s', 'Elle Woods', 'Reese Witherspoon', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I feel comfortable using legal jargon in everyday life. I object!' and movie_title = 'Legally Blonde'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I feel comfortable using legal jargon in everyday life. I object!' and movie_title = 'Legally Blonde';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'The apartment. I have to get some new sprinklers and a back-up security system installed.', 'The Royal Tenenbaums', 2001, 'Comedy', '2000s', 'Chas Tenenbaum', 'Ben Stiller', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'The apartment. I have to get some new sprinklers and a back-up security system installed.' and movie_title = 'The Royal Tenenbaums'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'The apartment. I have to get some new sprinklers and a back-up security system installed.' and movie_title = 'The Royal Tenenbaums';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well... why do you have to point out how stupid everybody is all the time?', 'Lost in Translation', 2003, 'Comedy', '2000s', 'John', 'Giovanni Ribisi', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well... why do you have to point out how stupid everybody is all the time?' and movie_title = 'Lost in Translation'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Well... why do you have to point out how stupid everybody is all the time?' and movie_title = 'Lost in Translation';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh. Get used to it, twiggy; you''re going to be seeing a lot more of me around here!', 'Bringing Down the House', 2003, 'Comedy', '2000s', 'Charlene Morton', 'Queen Latifah', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh. Get used to it, twiggy; you''re going to be seeing a lot more of me around here!' and movie_title = 'Bringing Down the House'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Oh. Get used to it, twiggy; you''re going to be seeing a lot more of me around here!' and movie_title = 'Bringing Down the House';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''m throwing seven different kinds of smoke!', 'You, Me and Dupree', 2006, 'Comedy', '2000s', 'Randolph "Randy" Dupree', 'Owen Wilson', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''m throwing seven different kinds of smoke!' and movie_title = 'You, Me and Dupree'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I''m throwing seven different kinds of smoke!' and movie_title = 'You, Me and Dupree';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Hey, I have a great idea. Why don''t the two of you go into your time machines and go back in time and each other?', 'Knocked Up', 2007, 'Comedy', '2000s', 'Debbie', 'Leslie Mann', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Hey, I have a great idea. Why don''t the two of you go into your time machines and go back in time and each other?' and movie_title = 'Knocked Up'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Hey, I have a great idea. Why don''t the two of you go into your time machines and go back in time and each other?' and movie_title = 'Knocked Up';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'On the contrary, I''m possibly more or less not definitely rejecting the idea that in no way. With any amount of uncertainty that I undeniably.', 'Shrek the Third', 2007, 'Comedy', '2000s', 'Pinocchio', 'Cody Cameron', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'On the contrary, I''m possibly more or less not definitely rejecting the idea that in no way. With any amount of uncertainty that I undeniably.' and movie_title = 'Shrek the Third'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'On the contrary, I''m possibly more or less not definitely rejecting the idea that in no way. With any amount of uncertainty that I undeniably.' and movie_title = 'Shrek the Third';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I wouldn''t have considered it, if I wasn''t!', 'It''s Complicated', 2009, 'Comedy', '2000s', 'Jake Adler', 'Alec Baldwin', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I wouldn''t have considered it, if I wasn''t!' and movie_title = 'It''s Complicated'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I wouldn''t have considered it, if I wasn''t!' and movie_title = 'It''s Complicated';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Throw it over! Then I give you Doug.', 'The Hangover', 2009, 'Comedy', '2000s', 'Leslie Chow', 'Ken Jeong', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Throw it over! Then I give you Doug.' and movie_title = 'The Hangover'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Throw it over! Then I give you Doug.' and movie_title = 'The Hangover';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Hey, I refuse to play your Chinese Food mind games!', 'Dude, Where''s My Car?', 2000, 'Comedy', '2000s', 'Jesse Montgomery', 'Ashton Kutcher', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Hey, I refuse to play your Chinese Food mind games!' and movie_title = 'Dude, Where''s My Car?'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Hey, I refuse to play your Chinese Food mind games!' and movie_title = 'Dude, Where''s My Car?';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''m a bloody island! I''m bloody Ibiza!', 'About a Boy', 2002, 'Comedy', '2000s', 'Will', 'Hugh Grant', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''m a bloody island! I''m bloody Ibiza!' and movie_title = 'About a Boy'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I''m a bloody island! I''m bloody Ibiza!' and movie_title = 'About a Boy';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Do you want to put some clothes on?!', 'Forgetting Sarah Marshall', 2008, 'Comedy', '2000s', 'Sarah Marshall', 'Kristen Bell', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Do you want to put some clothes on?!' and movie_title = 'Forgetting Sarah Marshall'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Do you want to put some clothes on?!' and movie_title = 'Forgetting Sarah Marshall';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Wow, that was some nice show, Norbit.', 'Norbit', 2007, 'Comedy', '2000s', 'Kate Thomas', 'Thandie Newton', '{"funny"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Wow, that was some nice show, Norbit.' and movie_title = 'Norbit'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Wow, that was some nice show, Norbit.' and movie_title = 'Norbit';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'My name is Petey, and I have gigantic balls!', 'American Pie 2', 2001, 'Comedy', '2000s', 'Jim Levenstein', 'Jason Biggs', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'My name is Petey, and I have gigantic balls!' and movie_title = 'American Pie 2'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'My name is Petey, and I have gigantic balls!' and movie_title = 'American Pie 2';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'As much as, uh, Buddy was accepted by his family and friends, there were a few drawbacks to being, uh, a human in, uh an elf''s world.', 'Elf', 2003, 'Comedy', '2000s', 'Papa Elf', 'Bob Newhart', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'As much as, uh, Buddy was accepted by his family and friends, there were a few drawbacks to being, uh, a human in, uh an elf''s world.' and movie_title = 'Elf'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'As much as, uh, Buddy was accepted by his family and friends, there were a few drawbacks to being, uh, a human in, uh an elf''s world.' and movie_title = 'Elf';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh my God...what the fuck is that, it''s incredible!', 'Semi-Pro', 2008, 'Comedy', '2000s', 'Lou Redwood', 'Will Arnett', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh my God...what the fuck is that, it''s incredible!' and movie_title = 'Semi-Pro'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Oh my God...what the fuck is that, it''s incredible!' and movie_title = 'Semi-Pro';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I can''t live here! I hate you, even William hates you!', 'Almost Famous', 2000, 'Comedy', '2000s', 'Anita Miller', 'Zooey Deschanel', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I can''t live here! I hate you, even William hates you!' and movie_title = 'Almost Famous'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I can''t live here! I hate you, even William hates you!' and movie_title = 'Almost Famous';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Elizabeth will be here in a few hours. If anything happens, call the police and hide in your closet.', 'Monster House', 2006, 'Comedy', '2000s', 'Mrs. Walters', 'Catherine O''Hara', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Elizabeth will be here in a few hours. If anything happens, call the police and hide in your closet.' and movie_title = 'Monster House'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Elizabeth will be here in a few hours. If anything happens, call the police and hide in your closet.' and movie_title = 'Monster House';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Why do you care who I pleasure myself to?!', 'Borat', 2006, 'Comedy', '2000s', 'Azamat Bagatov', 'Ken Davitian', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Why do you care who I pleasure myself to?!' and movie_title = 'Borat'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Why do you care who I pleasure myself to?!' and movie_title = 'Borat';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'See, I told you we should''ve gone to Russell Crowe''s, but nobody ever listens to me!', 'Zombieland', 2009, 'Comedy', '2000s', 'Wichita', 'Emma Stone', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'See, I told you we should''ve gone to Russell Crowe''s, but nobody ever listens to me!' and movie_title = 'Zombieland'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'See, I told you we should''ve gone to Russell Crowe''s, but nobody ever listens to me!' and movie_title = 'Zombieland';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yes, and 3/4 of a blowjob, but who''s counting, Evan? Look, it was the peak of my ass-getting career and it happened WAY, way too early.', 'Superbad', 2007, 'Comedy', '2000s', 'Seth', 'Jonah Hill', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yes, and 3/4 of a blowjob, but who''s counting, Evan? Look, it was the peak of my ass-getting career and it happened WAY, way too early.' and movie_title = 'Superbad'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Yes, and 3/4 of a blowjob, but who''s counting, Evan? Look, it was the peak of my ass-getting career and it happened WAY, way too early.' and movie_title = 'Superbad';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh for the love of Pete! You taught it to me!', '13 Going on 30', 2004, 'Comedy', '2000s', 'Jenna Rink', 'Jennifer Garner', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh for the love of Pete! You taught it to me!' and movie_title = '13 Going on 30'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Oh for the love of Pete! You taught it to me!' and movie_title = '13 Going on 30';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I told you! I spent it with my uncle in Alaska hunting wolverines!', 'Napoleon Dynamite', 2004, 'Comedy', '2000s', 'Napoleon Dynamite', 'Jon Heder', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I told you! I spent it with my uncle in Alaska hunting wolverines!' and movie_title = 'Napoleon Dynamite'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I told you! I spent it with my uncle in Alaska hunting wolverines!' and movie_title = 'Napoleon Dynamite';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yes, you can! That''s the beauty of it!', 'Bruce Almighty', 2003, 'Comedy', '2000s', 'God', 'Morgan Freeman', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yes, you can! That''s the beauty of it!' and movie_title = 'Bruce Almighty'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Yes, you can! That''s the beauty of it!' and movie_title = 'Bruce Almighty';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''m wondering why you run around with a rubber boob strapped to your chest!', 'Meet the Fockers', 2004, 'Comedy', '2000s', 'Roz Focker', 'Barbra Streisand', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''m wondering why you run around with a rubber boob strapped to your chest!' and movie_title = 'Meet the Fockers'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I''m wondering why you run around with a rubber boob strapped to your chest!' and movie_title = 'Meet the Fockers';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'This is all your fault, you Limey fuck! You shit the money-bed, my friend.', 'Tropic Thunder', 2008, 'Comedy', '2000s', 'Les Grossman', 'Tom Cruise', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'This is all your fault, you Limey fuck! You shit the money-bed, my friend.' and movie_title = 'Tropic Thunder'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'This is all your fault, you Limey fuck! You shit the money-bed, my friend.' and movie_title = 'Tropic Thunder';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You kids suck; you''re good at everything!', '50 First Dates', 2004, 'Comedy', '2000s', 'Ula', 'Rob Schneider', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You kids suck; you''re good at everything!' and movie_title = '50 First Dates'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'You kids suck; you''re good at everything!' and movie_title = '50 First Dates';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You''re on the non-plan plan!', 'Along Came Polly', 2004, 'Comedy', '2000s', 'Reuben Feffer', 'Ben Stiller', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You''re on the non-plan plan!' and movie_title = 'Along Came Polly'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'You''re on the non-plan plan!' and movie_title = 'Along Came Polly';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'He''s a really nice guy and all, but I''m pretty sure that he is a serial murderer.', 'The 40-Year-Old Virgin', 2005, 'Comedy', '2000s', 'Cal', 'Seth Rogen', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'He''s a really nice guy and all, but I''m pretty sure that he is a serial murderer.' and movie_title = 'The 40-Year-Old Virgin'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'He''s a really nice guy and all, but I''m pretty sure that he is a serial murderer.' and movie_title = 'The 40-Year-Old Virgin';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You are dead! Bang, bang, bang, bang, bang, bang bang!', 'Get Smart', 2008, 'Comedy', '2000s', 'Agent 99', 'Anne Hathaway', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You are dead! Bang, bang, bang, bang, bang, bang bang!' and movie_title = 'Get Smart'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'You are dead! Bang, bang, bang, bang, bang, bang bang!' and movie_title = 'Get Smart';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Silencio, old man! Look, I just drank my weight in Sunny-D and I gotta go, pronto!', 'Juno', 2007, 'Comedy', '2000s', 'Juno MacGuff', 'Elliot Page', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Silencio, old man! Look, I just drank my weight in Sunny-D and I gotta go, pronto!' and movie_title = 'Juno'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Silencio, old man! Look, I just drank my weight in Sunny-D and I gotta go, pronto!' and movie_title = 'Juno';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'What the hell are you saying?! Wash is kin!', 'O Brother, Where Art Thou?', 2000, 'Comedy', '2000s', 'Pete', 'John Turturro', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'What the hell are you saying?! Wash is kin!' and movie_title = 'O Brother, Where Art Thou?'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'What the hell are you saying?! Wash is kin!' and movie_title = 'O Brother, Where Art Thou?';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, fuck, wank, bugger, shitting, arse, head and hole!', 'Love Actually', 2003, 'Comedy', '2000s', 'Billy Mack', 'Bill Nighy', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, fuck, wank, bugger, shitting, arse, head and hole!' and movie_title = 'Love Actually'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Oh, fuck, wank, bugger, shitting, arse, head and hole!' and movie_title = 'Love Actually';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'That bear''s turned them all!', 'Open Season', 2006, 'Comedy', '2000s', 'Shaw the Hunter', 'Gary Sinise', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'That bear''s turned them all!' and movie_title = 'Open Season'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'That bear''s turned them all!' and movie_title = 'Open Season';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You''re goddamn right he wasn''t, but the two lookers who capped Kennedy across the grassy knoll sure as shit were!', 'Zoolander', 2001, 'Comedy', '2000s', 'J.P. Prewitt', 'David Duchovny', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You''re goddamn right he wasn''t, but the two lookers who capped Kennedy across the grassy knoll sure as shit were!' and movie_title = 'Zoolander'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'You''re goddamn right he wasn''t, but the two lookers who capped Kennedy across the grassy knoll sure as shit were!' and movie_title = 'Zoolander';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, you messed with the wrong guy this time!', 'Nacho Libre', 2006, 'Comedy', '2000s', 'Nacho', 'Jack Black', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, you messed with the wrong guy this time!' and movie_title = 'Nacho Libre'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Oh, you messed with the wrong guy this time!' and movie_title = 'Nacho Libre';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You''re telling me Jews don''t pray, honey? Unless you have some objection.', 'Meet the Parents', 2000, 'Comedy', '2000s', 'Jack Tiberius Byrnes', 'Robert De Niro', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You''re telling me Jews don''t pray, honey? Unless you have some objection.' and movie_title = 'Meet the Parents'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'You''re telling me Jews don''t pray, honey? Unless you have some objection.' and movie_title = 'Meet the Parents';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Boys, I don''t want to speak ill of your mother on Christmas, but she''s nothing but a common street whore.', 'Four Christmases', 2008, 'Comedy', '2000s', 'Howard McVie', 'Robert Duvall', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Boys, I don''t want to speak ill of your mother on Christmas, but she''s nothing but a common street whore.' and movie_title = 'Four Christmases'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Boys, I don''t want to speak ill of your mother on Christmas, but she''s nothing but a common street whore.' and movie_title = 'Four Christmases';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Hey, I am VERY passionate about the Planet!', 'The Simpsons Movie', 2007, 'Comedy', '2000s', 'Milhouse Van Houten', 'Pamela Hayden', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Hey, I am VERY passionate about the Planet!' and movie_title = 'The Simpsons Movie'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Hey, I am VERY passionate about the Planet!' and movie_title = 'The Simpsons Movie';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Hot dog! I mean, that''s like lookin'' up Yasmine Bleeth''s skirt!', 'Talladega Nights: The Ballad of Ricky Bobby', 2006, 'Comedy', '2000s', 'Ricky Bobby', 'Will Ferrell', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Hot dog! I mean, that''s like lookin'' up Yasmine Bleeth''s skirt!' and movie_title = 'Talladega Nights: The Ballad of Ricky Bobby'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Hot dog! I mean, that''s like lookin'' up Yasmine Bleeth''s skirt!' and movie_title = 'Talladega Nights: The Ballad of Ricky Bobby';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Get out of my face!', 'Blades of Glory', 2007, 'Comedy', '2000s', 'Jimmy MacElroy', 'Jon Heder', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Get out of my face!' and movie_title = 'Blades of Glory'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Get out of my face!' and movie_title = 'Blades of Glory';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'To open a bottle of 61 cheval blanc is enough reason to open a bottle of 61 cheval blanc.', 'Sideways', 2004, 'Comedy', '2000s', 'Maya', 'Virginia Madsen', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'To open a bottle of 61 cheval blanc is enough reason to open a bottle of 61 cheval blanc.' and movie_title = 'Sideways'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'To open a bottle of 61 cheval blanc is enough reason to open a bottle of 61 cheval blanc.' and movie_title = 'Sideways';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'About to lay the smack-down on your candy ass!', 'Men in Black II', 2002, 'Comedy', '2000s', 'Agent J', 'Will Smith', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'About to lay the smack-down on your candy ass!' and movie_title = 'Men in Black II'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'About to lay the smack-down on your candy ass!' and movie_title = 'Men in Black II';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'There were a lot of reasons, mainly though I fell in love with someone who didn''t love me back.', 'Little Miss Sunshine', 2006, 'Comedy', '2000s', 'Frank', 'Steve Carell', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'There were a lot of reasons, mainly though I fell in love with someone who didn''t love me back.' and movie_title = 'Little Miss Sunshine'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'There were a lot of reasons, mainly though I fell in love with someone who didn''t love me back.' and movie_title = 'Little Miss Sunshine';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''m being carjacked by my own car!', 'Herbie: Fully Loaded', 2005, 'Comedy', '2000s', 'Maggie Peyton', 'Lindsay Lohan', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''m being carjacked by my own car!' and movie_title = 'Herbie: Fully Loaded'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I''m being carjacked by my own car!' and movie_title = 'Herbie: Fully Loaded';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You''d rather focus on other people''s Kodak moments than make memories of your own!', '27 Dresses', 2008, 'Comedy', '2000s', 'Kevin Doyle', 'James Marsden', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You''d rather focus on other people''s Kodak moments than make memories of your own!' and movie_title = '27 Dresses'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'You''d rather focus on other people''s Kodak moments than make memories of your own!' and movie_title = '27 Dresses';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Lisa, it''s going to be okay, we''re going to sit here with you and wait for the police to get here, it''s going to be alright.', 'Marley & Me', 2008, 'Comedy', '2000s', 'Johnny "John" Grogan', 'Owen Wilson', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Lisa, it''s going to be okay, we''re going to sit here with you and wait for the police to get here, it''s going to be alright.' and movie_title = 'Marley & Me'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Lisa, it''s going to be okay, we''re going to sit here with you and wait for the police to get here, it''s going to be alright.' and movie_title = 'Marley & Me';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Hey, Finch, what''s the capital of Thailand? Bangkok!', 'American Wedding', 2003, 'Comedy', '2000s', 'Steve Stifler', 'Seann William Scott', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Hey, Finch, what''s the capital of Thailand? Bangkok!' and movie_title = 'American Wedding'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Hey, Finch, what''s the capital of Thailand? Bangkok!' and movie_title = 'American Wedding';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'For once, I would love to see someone on that couch who''s under eighty-five!', 'The Producers', 2005, 'Comedy', '2000s', 'Max Bialystock', 'Nathan Lane', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'For once, I would love to see someone on that couch who''s under eighty-five!' and movie_title = 'The Producers'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'For once, I would love to see someone on that couch who''s under eighty-five!' and movie_title = 'The Producers';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well, I''m sorry! I''m very bad at reading facial cues.', 'Chicken Little', 2005, 'Comedy', '2000s', 'Master Runt of the Litter', 'Steve Zahn', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well, I''m sorry! I''m very bad at reading facial cues.' and movie_title = 'Chicken Little'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Well, I''m sorry! I''m very bad at reading facial cues.' and movie_title = 'Chicken Little';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'What if Oliver is one of those guys who wants to have a conversation with a girl before he hooks up with her?', 'The House Bunny', 2008, 'Comedy', '2000s', 'Natalie', 'Emma Stone', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'What if Oliver is one of those guys who wants to have a conversation with a girl before he hooks up with her?' and movie_title = 'The House Bunny'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'What if Oliver is one of those guys who wants to have a conversation with a girl before he hooks up with her?' and movie_title = 'The House Bunny';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You were with Josh last weekend? Oh, my God!', 'Scary Movie 3', 2003, 'Comedy', '2000s', 'Becca', 'Pamela Anderson', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You were with Josh last weekend? Oh, my God!' and movie_title = 'Scary Movie 3'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'You were with Josh last weekend? Oh, my God!' and movie_title = 'Scary Movie 3';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'No, Dewey, you don''t want this. Get outta here!', 'Walk Hard: The Dewey Cox Story', 2007, 'Comedy', '2000s', 'Sam', 'Tim Meadows', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'No, Dewey, you don''t want this. Get outta here!' and movie_title = 'Walk Hard: The Dewey Cox Story'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'No, Dewey, you don''t want this. Get outta here!' and movie_title = 'Walk Hard: The Dewey Cox Story';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I never look back, darling. It distracts from the now!', 'The Incredibles', 2004, 'Comedy', '2000s', 'Edna Mode Security Guard', 'Donald Fullilove', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I never look back, darling. It distracts from the now!' and movie_title = 'The Incredibles'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I never look back, darling. It distracts from the now!' and movie_title = 'The Incredibles';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, the one that was all sixes and sevens!', 'Austin Powers in Goldmember', 2002, 'Comedy', '2000s', 'Austin Powers', 'Mike Myers', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, the one that was all sixes and sevens!' and movie_title = 'Austin Powers in Goldmember'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Oh, the one that was all sixes and sevens!' and movie_title = 'Austin Powers in Goldmember';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''ll show you how valuable Elle Woods can be!', 'Legally Blonde', 2001, 'Comedy', '2000s', 'Elle Woods', 'Reese Witherspoon', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''ll show you how valuable Elle Woods can be!' and movie_title = 'Legally Blonde'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I''ll show you how valuable Elle Woods can be!' and movie_title = 'Legally Blonde';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Anybody interested in grabbing a couple of burgers and hitting the cemetery?', 'The Royal Tenenbaums', 2001, 'Comedy', '2000s', 'Royal Tenenbaum', 'Gene Hackman', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Anybody interested in grabbing a couple of burgers and hitting the cemetery?' and movie_title = 'The Royal Tenenbaums'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Anybody interested in grabbing a couple of burgers and hitting the cemetery?' and movie_title = 'The Royal Tenenbaums';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You''re probably just having a mid-life crisis. Did you buy a Porsche yet?', 'Lost in Translation', 2003, 'Comedy', '2000s', 'Charlotte', 'Scarlett Johansson', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You''re probably just having a mid-life crisis. Did you buy a Porsche yet?' and movie_title = 'Lost in Translation'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'You''re probably just having a mid-life crisis. Did you buy a Porsche yet?' and movie_title = 'Lost in Translation';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'If I HAVE a broom, it''s only because I''m here to sweep up the white trash!', 'Bringing Down the House', 2003, 'Comedy', '2000s', 'Charlene Morton', 'Queen Latifah', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'If I HAVE a broom, it''s only because I''m here to sweep up the white trash!' and movie_title = 'Bringing Down the House'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'If I HAVE a broom, it''s only because I''m here to sweep up the white trash!' and movie_title = 'Bringing Down the House';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''m running... trying to gain my wife back!', 'You, Me and Dupree', 2006, 'Comedy', '2000s', 'Carl Peterson', 'Matt Dillon', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''m running... trying to gain my wife back!' and movie_title = 'You, Me and Dupree'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I''m running... trying to gain my wife back!' and movie_title = 'You, Me and Dupree';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Why did we go to Costco and buy a year''s supply of condoms if you weren''t gonna use ''em, man?', 'Knocked Up', 2007, 'Comedy', '2000s', 'Jason', 'Jason Segel', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Why did we go to Costco and buy a year''s supply of condoms if you weren''t gonna use ''em, man?' and movie_title = 'Knocked Up'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Why did we go to Costco and buy a year''s supply of condoms if you weren''t gonna use ''em, man?' and movie_title = 'Knocked Up';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'It wouldn''t be inaccurate to assume that I couldn''t exactly not say that is or isn''t almost partially incorrect.', 'Shrek the Third', 2007, 'Comedy', '2000s', 'Pinocchio', 'Cody Cameron', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'It wouldn''t be inaccurate to assume that I couldn''t exactly not say that is or isn''t almost partially incorrect.' and movie_title = 'Shrek the Third'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'It wouldn''t be inaccurate to assume that I couldn''t exactly not say that is or isn''t almost partially incorrect.' and movie_title = 'Shrek the Third';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Because! THAT''S WHAT THIS IS!', 'It''s Complicated', 2009, 'Comedy', '2000s', 'Jane Adler', 'Meryl Streep', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Because! THAT''S WHAT THIS IS!' and movie_title = 'It''s Complicated'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Because! THAT''S WHAT THIS IS!' and movie_title = 'It''s Complicated';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'That is not how this works!', 'The Hangover', 2009, 'Comedy', '2000s', 'Melissa', 'Rachael Harris', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'That is not how this works!' and movie_title = 'The Hangover'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'That is not how this works!' and movie_title = 'The Hangover';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Nelson, your dog''s a stoner!', 'Dude, Where''s My Car?', 2000, 'Comedy', '2000s', 'Jesse Montgomery', 'Ashton Kutcher', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Nelson, your dog''s a stoner!' and movie_title = 'Dude, Where''s My Car?'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Nelson, your dog''s a stoner!' and movie_title = 'Dude, Where''s My Car?';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'The kid seemed to think this was a date. As for his mum, she was clearly insane and appeared to be wearing some kind of Yeti costume.', 'About a Boy', 2002, 'Comedy', '2000s', 'Will', 'Hugh Grant', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'The kid seemed to think this was a date. As for his mum, she was clearly insane and appeared to be wearing some kind of Yeti costume.' and movie_title = 'About a Boy'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'The kid seemed to think this was a date. As for his mum, she was clearly insane and appeared to be wearing some kind of Yeti costume.' and movie_title = 'About a Boy';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Off to find the mythical clitoris!', 'Forgetting Sarah Marshall', 2008, 'Comedy', '2000s', 'Darald Braden', 'Jack McBrayer', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Off to find the mythical clitoris!' and movie_title = 'Forgetting Sarah Marshall'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Off to find the mythical clitoris!' and movie_title = 'Forgetting Sarah Marshall';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Look''s like the wedding''s off, bro.', 'Norbit', 2007, 'Comedy', '2000s', 'Pope Sweet Jesus', 'Eddie Griffin', '{"funny"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Look''s like the wedding''s off, bro.' and movie_title = 'Norbit'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Look''s like the wedding''s off, bro.' and movie_title = 'Norbit';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'When a girl tells you how many guys she''s slept with, multiply it by three and that''s the real number. Didn''t you fuckers learn anything in college?', 'American Pie 2', 2001, 'Comedy', '2000s', 'Steve Stifler', 'Seann William Scott', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'When a girl tells you how many guys she''s slept with, multiply it by three and that''s the real number. Didn''t you fuckers learn anything in college?' and movie_title = 'American Pie 2'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'When a girl tells you how many guys she''s slept with, multiply it by three and that''s the real number. Didn''t you fuckers learn anything in college?' and movie_title = 'American Pie 2';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'As you can imagine, it''s, uh, dangerous having an oven in an oak tree during the dry season.', 'Elf', 2003, 'Comedy', '2000s', 'Papa Elf', 'Bob Newhart', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'As you can imagine, it''s, uh, dangerous having an oven in an oak tree during the dry season.' and movie_title = 'Elf'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'As you can imagine, it''s, uh, dangerous having an oven in an oak tree during the dry season.' and movie_title = 'Elf';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''m so excited, I can''t even...feel my arms!', 'Semi-Pro', 2008, 'Comedy', '2000s', 'Jackie Moon', 'Will Ferrell', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''m so excited, I can''t even...feel my arms!' and movie_title = 'Semi-Pro'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I''m so excited, I can''t even...feel my arms!' and movie_title = 'Semi-Pro';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'We''re like nobody else I know!', 'Almost Famous', 2000, 'Comedy', '2000s', 'Anita Miller', 'Zooey Deschanel', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'We''re like nobody else I know!' and movie_title = 'Almost Famous'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'We''re like nobody else I know!' and movie_title = 'Almost Famous';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Somebody''s hitting puberty. What''s happening to my body, right, buddy?', 'Monster House', 2006, 'Comedy', '2000s', 'Mr. Walters', 'Fred Willard', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Somebody''s hitting puberty. What''s happening to my body, right, buddy?' and movie_title = 'Monster House'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Somebody''s hitting puberty. What''s happening to my body, right, buddy?' and movie_title = 'Monster House';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'How dare you make hand-party over Pamela!', 'Borat', 2006, 'Comedy', '2000s', 'Borat Sagdiyev', 'Sacha Baron Cohen', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'How dare you make hand-party over Pamela!' and movie_title = 'Borat'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'How dare you make hand-party over Pamela!' and movie_title = 'Borat';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Where are ya, ya spongy yellow delicious bastards?! Where are ya?!', 'Zombieland', 2009, 'Comedy', '2000s', 'Tallahassee', 'Woody Harrelson', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Where are ya, ya spongy yellow delicious bastards?! Where are ya?!' and movie_title = 'Zombieland'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Where are ya, ya spongy yellow delicious bastards?! Where are ya?!' and movie_title = 'Zombieland';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Why the fuck would it between that and Muhammad? Why don''t you just pick a common name like a normal person?', 'Superbad', 2007, 'Comedy', '2000s', 'Seth', 'Jonah Hill', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Why the fuck would it between that and Muhammad? Why don''t you just pick a common name like a normal person?' and movie_title = 'Superbad'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Why the fuck would it between that and Muhammad? Why don''t you just pick a common name like a normal person?' and movie_title = 'Superbad';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I don''t get in the car with strangers!', '13 Going on 30', 2004, 'Comedy', '2000s', 'Jenna Rink', 'Jennifer Garner', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I don''t get in the car with strangers!' and movie_title = '13 Going on 30'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I don''t get in the car with strangers!' and movie_title = '13 Going on 30';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Six dollars? That''s like a dollar an hour!', 'Napoleon Dynamite', 2004, 'Comedy', '2000s', 'Napoleon Dynamite', 'Jon Heder', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Six dollars? That''s like a dollar an hour!' and movie_title = 'Napoleon Dynamite'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Six dollars? That''s like a dollar an hour!' and movie_title = 'Napoleon Dynamite';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I am Bruce Almighty! My will be done!', 'Bruce Almighty', 2003, 'Comedy', '2000s', 'Bruce Nolan', 'Jim Carrey', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I am Bruce Almighty! My will be done!' and movie_title = 'Bruce Almighty'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I am Bruce Almighty! My will be done!' and movie_title = 'Bruce Almighty';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'What is wrong with you people?!', 'Meet the Fockers', 2004, 'Comedy', '2000s', 'Jack Byrnes', 'Robert De Niro', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'What is wrong with you people?!' and movie_title = 'Meet the Fockers'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'What is wrong with you people?!' and movie_title = 'Meet the Fockers';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yeah! Smack it up, flip up, rub it down, hoo!!', 'Tropic Thunder', 2008, 'Comedy', '2000s', 'Rob Slolom', 'Bill Hader', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yeah! Smack it up, flip up, rub it down, hoo!!' and movie_title = 'Tropic Thunder'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Yeah! Smack it up, flip up, rub it down, hoo!!' and movie_title = 'Tropic Thunder';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Get your brother out of the dishwasher!', '50 First Dates', 2004, 'Comedy', '2000s', 'Ula', 'Rob Schneider', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Get your brother out of the dishwasher!' and movie_title = '50 First Dates'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Get your brother out of the dishwasher!' and movie_title = '50 First Dates';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Rat! Rat in the house!', 'Along Came Polly', 2004, 'Comedy', '2000s', 'Reuben Feffer', 'Ben Stiller', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Rat! Rat in the house!' and movie_title = 'Along Came Polly'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Rat! Rat in the house!' and movie_title = 'Along Came Polly';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'It''s not about tossing salad. It''s not about cock, and ass, and tits.', 'The 40-Year-Old Virgin', 2005, 'Comedy', '2000s', 'Mooj', 'Gerry Bednob', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'It''s not about tossing salad. It''s not about cock, and ass, and tits.' and movie_title = 'The 40-Year-Old Virgin'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'It''s not about tossing salad. It''s not about cock, and ass, and tits.' and movie_title = 'The 40-Year-Old Virgin';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, my lord, you are Agent 99? I am a huge fan!', 'Get Smart', 2008, 'Comedy', '2000s', 'Maxwell Smart', 'Steve Carell', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, my lord, you are Agent 99? I am a huge fan!' and movie_title = 'Get Smart'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Oh, my lord, you are Agent 99? I am a huge fan!' and movie_title = 'Get Smart';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Dude, what are you doing here!? I''m supposed to come get you at 4.', 'Juno', 2007, 'Comedy', '2000s', 'Leah', 'Olivia Thirlby', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Dude, what are you doing here!? I''m supposed to come get you at 4.' and movie_title = 'Juno'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Dude, what are you doing here!? I''m supposed to come get you at 4.' and movie_title = 'Juno';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You lousy, low-down, yellow-bellied goat!', 'O Brother, Where Art Thou?', 2000, 'Comedy', '2000s', 'Pete', 'John Turturro', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You lousy, low-down, yellow-bellied goat!' and movie_title = 'O Brother, Where Art Thou?'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'You lousy, low-down, yellow-bellied goat!' and movie_title = 'O Brother, Where Art Thou?';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yes! To a fantastic little place called Wisconsin!', 'Love Actually', 2003, 'Comedy', '2000s', 'Colin Frissell', 'Kris Marshall', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yes! To a fantastic little place called Wisconsin!' and movie_title = 'Love Actually'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Yes! To a fantastic little place called Wisconsin!' and movie_title = 'Love Actually';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'No, I didn''t do it!', 'Open Season', 2006, 'Comedy', '2000s', 'Elliot the Deer', 'Ashton Kutcher', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'No, I didn''t do it!' and movie_title = 'Open Season'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'No, I didn''t do it!' and movie_title = 'Open Season';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Or like, doesn''t, it''s like, ex-squeeze me, but have you ever heard of styling gel? Mmmhahaha!', 'Zoolander', 2001, 'Comedy', '2000s', 'Meekus', 'Alexander Skarsgård', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Or like, doesn''t, it''s like, ex-squeeze me, but have you ever heard of styling gel? Mmmhahaha!' and movie_title = 'Zoolander'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Or like, doesn''t, it''s like, ex-squeeze me, but have you ever heard of styling gel? Mmmhahaha!' and movie_title = 'Zoolander';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'We never win because you are fat!', 'Nacho Libre', 2006, 'Comedy', '2000s', 'Esqueleto', 'Héctor Jiménez', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'We never win because you are fat!' and movie_title = 'Nacho Libre'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'We never win because you are fat!' and movie_title = 'Nacho Libre';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Did you spray-paint the tail of a cat to pass him off as Mr. Jinx?', 'Meet the Parents', 2000, 'Comedy', '2000s', 'Jack Tiberius Byrnes', 'Robert De Niro', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Did you spray-paint the tail of a cat to pass him off as Mr. Jinx?' and movie_title = 'Meet the Parents'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Did you spray-paint the tail of a cat to pass him off as Mr. Jinx?' and movie_title = 'Meet the Parents';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I never had a sexual thought about your mom until I was 30.', 'Four Christmases', 2008, 'Comedy', '2000s', 'Darryl', 'Patrick Van Horn', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I never had a sexual thought about your mom until I was 30.' and movie_title = 'Four Christmases'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I never had a sexual thought about your mom until I was 30.' and movie_title = 'Four Christmases';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'It''s a myth, further study is needed!', 'The Simpsons Movie', 2007, 'Comedy', '2000s', 'Milhouse Van Houten', 'Pamela Hayden', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'It''s a myth, further study is needed!' and movie_title = 'The Simpsons Movie'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'It''s a myth, further study is needed!' and movie_title = 'The Simpsons Movie';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Hey, is that a Huffy? That''s a nice-lookin'' bike, boy!', 'Talladega Nights: The Ballad of Ricky Bobby', 2006, 'Comedy', '2000s', 'Reese Bobby', 'Gary Cole', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Hey, is that a Huffy? That''s a nice-lookin'' bike, boy!' and movie_title = 'Talladega Nights: The Ballad of Ricky Bobby'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Hey, is that a Huffy? That''s a nice-lookin'' bike, boy!' and movie_title = 'Talladega Nights: The Ballad of Ricky Bobby';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yeah. You know when things are so crazy, you get your thoughts trapped, like in a bottle.', 'Blades of Glory', 2007, 'Comedy', '2000s', 'Chazz Michael Michaels', 'Will Ferrell', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yeah. You know when things are so crazy, you get your thoughts trapped, like in a bottle.' and movie_title = 'Blades of Glory'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Yeah. You know when things are so crazy, you get your thoughts trapped, like in a bottle.' and movie_title = 'Blades of Glory';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I feel like a thumbprint on the skyscraper of life.', 'Sideways', 2004, 'Comedy', '2000s', 'Miles', 'Paul Giamatti', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I feel like a thumbprint on the skyscraper of life.' and movie_title = 'Sideways'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I feel like a thumbprint on the skyscraper of life.' and movie_title = 'Sideways';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I could really use a steering wheel!', 'Men in Black II', 2002, 'Comedy', '2000s', 'Agent K', 'Tommy Lee Jones', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I could really use a steering wheel!' and movie_title = 'Men in Black II'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I could really use a steering wheel!' and movie_title = 'Men in Black II';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well, no, the boy that I was in love with fell in love with another man. Larry Sugarman.', 'Little Miss Sunshine', 2006, 'Comedy', '2000s', 'Frank', 'Steve Carell', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well, no, the boy that I was in love with fell in love with another man. Larry Sugarman.' and movie_title = 'Little Miss Sunshine'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Well, no, the boy that I was in love with fell in love with another man. Larry Sugarman.' and movie_title = 'Little Miss Sunshine';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'There''s only one car I''m going to drive. And he''s sitting right over there.', 'Herbie: Fully Loaded', 2005, 'Comedy', '2000s', 'Maggie Peyton', 'Lindsay Lohan', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'There''s only one car I''m going to drive. And he''s sitting right over there.' and movie_title = 'Herbie: Fully Loaded'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'There''s only one car I''m going to drive. And he''s sitting right over there.' and movie_title = 'Herbie: Fully Loaded';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'How refreshing! A man who doesn''t believe in marriage.', '27 Dresses', 2008, 'Comedy', '2000s', 'Jane Nichols', 'Katherine Heigl', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'How refreshing! A man who doesn''t believe in marriage.' and movie_title = '27 Dresses'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'How refreshing! A man who doesn''t believe in marriage.' and movie_title = '27 Dresses';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Tell your dog not to worry, sooner or later we all lose our balls.', 'Marley & Me', 2008, 'Comedy', '2000s', 'Arnie Klein', 'Alan Arkin', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Tell your dog not to worry, sooner or later we all lose our balls.' and movie_title = 'Marley & Me'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Tell your dog not to worry, sooner or later we all lose our balls.' and movie_title = 'Marley & Me';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Voltaire can suck on my balls!', 'American Wedding', 2003, 'Comedy', '2000s', 'Paul Finch', 'Eddie Kaye Thomas', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Voltaire can suck on my balls!' and movie_title = 'American Wedding'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Voltaire can suck on my balls!' and movie_title = 'American Wedding';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You were right about one thing. You are a CPA - a certified public asshole!', 'The Producers', 2005, 'Comedy', '2000s', 'Leo Bloom', 'Matthew Broderick', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You were right about one thing. You are a CPA - a certified public asshole!' and movie_title = 'The Producers'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'You were right about one thing. You are a CPA - a certified public asshole!' and movie_title = 'The Producers';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, no, Dad. It was definitely a piece of the sky!', 'Chicken Little', 2005, 'Comedy', '2000s', 'Chicken Little', 'Zach Braff', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, no, Dad. It was definitely a piece of the sky!' and movie_title = 'Chicken Little'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Oh, no, Dad. It was definitely a piece of the sky!' and movie_title = 'Chicken Little';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yes, I think I''ll have the mahi-mahi, but can I get it with just one mahi? Because I''m not that hungry.', 'The House Bunny', 2008, 'Comedy', '2000s', 'Shelley Darlington', 'Anna Faris', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yes, I think I''ll have the mahi-mahi, but can I get it with just one mahi? Because I''m not that hungry.' and movie_title = 'The House Bunny'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Yes, I think I''ll have the mahi-mahi, but can I get it with just one mahi? Because I''m not that hungry.' and movie_title = 'The House Bunny';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'That''s because it''s a rat, fool!', 'Scary Movie 3', 2003, 'Comedy', '2000s', 'Mahalik', 'Anthony Anderson', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'That''s because it''s a rat, fool!' and movie_title = 'Scary Movie 3'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'That''s because it''s a rat, fool!' and movie_title = 'Scary Movie 3';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'It doesn''t give you a hangover!', 'Walk Hard: The Dewey Cox Story', 2007, 'Comedy', '2000s', 'Sam', 'Tim Meadows', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'It doesn''t give you a hangover!' and movie_title = 'Walk Hard: The Dewey Cox Story'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'It doesn''t give you a hangover!' and movie_title = 'Walk Hard: The Dewey Cox Story';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'We look like bad guys! Incompetent bad guys!', 'The Incredibles', 2004, 'Comedy', '2000s', 'Lucius Best', 'Samuel L. Jackson', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'We look like bad guys! Incompetent bad guys!' and movie_title = 'The Incredibles'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'We look like bad guys! Incompetent bad guys!' and movie_title = 'The Incredibles';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yes! Ah, and here he is.', 'Austin Powers in Goldmember', 2002, 'Comedy', '2000s', 'Basil Exposition', 'Michael York', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yes! Ah, and here he is.' and movie_title = 'Austin Powers in Goldmember'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Yes! Ah, and here he is.' and movie_title = 'Austin Powers in Goldmember';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, my God! Do you know who this is?', 'Legally Blonde', 2001, 'Comedy', '2000s', 'Elle Woods', 'Reese Witherspoon', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, my God! Do you know who this is?' and movie_title = 'Legally Blonde'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Oh, my God! Do you know who this is?' and movie_title = 'Legally Blonde';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well, I don''t understand. Did you pack your bags BEFORE you got locked out?', 'The Royal Tenenbaums', 2001, 'Comedy', '2000s', 'Etheline Tenenbaum', 'Anjelica Huston', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well, I don''t understand. Did you pack your bags BEFORE you got locked out?' and movie_title = 'The Royal Tenenbaums'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Well, I don''t understand. Did you pack your bags BEFORE you got locked out?' and movie_title = 'The Royal Tenenbaums';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'My Japanese is getting better. We started speaking English.', 'Lost in Translation', 2003, 'Comedy', '2000s', 'Bob Harris', 'Bill Murray', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'My Japanese is getting better. We started speaking English.' and movie_title = 'Lost in Translation'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'My Japanese is getting better. We started speaking English.' and movie_title = 'Lost in Translation';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I kicked it off the heezy and bounced... for real, though!', 'Bringing Down the House', 2003, 'Comedy', '2000s', 'Charlene Morton', 'Queen Latifah', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I kicked it off the heezy and bounced... for real, though!' and movie_title = 'Bringing Down the House'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I kicked it off the heezy and bounced... for real, though!' and movie_title = 'Bringing Down the House';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'An animal wouldn''t debase himself such!', 'You, Me and Dupree', 2006, 'Comedy', '2000s', 'Randolph "Randy" Dupree', 'Owen Wilson', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'An animal wouldn''t debase himself such!' and movie_title = 'You, Me and Dupree'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'An animal wouldn''t debase himself such!' and movie_title = 'You, Me and Dupree';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'If I didn''t care about these things, you wouldn''t care about anything. Care more.', 'Knocked Up', 2007, 'Comedy', '2000s', 'Debbie', 'Leslie Mann', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'If I didn''t care about these things, you wouldn''t care about anything. Care more.' and movie_title = 'Knocked Up'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'If I didn''t care about these things, you wouldn''t care about anything. Care more.' and movie_title = 'Knocked Up';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'All of them, willing at a moment''s notice to lay down their own lives out of devotion to you.', 'Shrek the Third', 2007, 'Comedy', '2000s', 'Puss in Boots', 'Antonio Banderas', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'All of them, willing at a moment''s notice to lay down their own lives out of devotion to you.' and movie_title = 'Shrek the Third'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'All of them, willing at a moment''s notice to lay down their own lives out of devotion to you.' and movie_title = 'Shrek the Third';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Is it really necessary for you to always say no before you say yes?', 'It''s Complicated', 2009, 'Comedy', '2000s', 'Jake Adler', 'Alec Baldwin', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Is it really necessary for you to always say no before you say yes?' and movie_title = 'It''s Complicated'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Is it really necessary for you to always say no before you say yes?' and movie_title = 'It''s Complicated';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Don''t you think it''s strange that you''ve been in a relationship for three years, and you still have to lie about going to Vegas?', 'The Hangover', 2009, 'Comedy', '2000s', 'Phil Wenneck', 'Bradley Cooper', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Don''t you think it''s strange that you''ve been in a relationship for three years, and you still have to lie about going to Vegas?' and movie_title = 'The Hangover'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Don''t you think it''s strange that you''ve been in a relationship for three years, and you still have to lie about going to Vegas?' and movie_title = 'The Hangover';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Is it possible that we got so wasted last night that we bought a lifetime supply of pudding and then totally forgot about it?', 'Dude, Where''s My Car?', 2000, 'Comedy', '2000s', 'Jesse Montgomery', 'Ashton Kutcher', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Is it possible that we got so wasted last night that we bought a lifetime supply of pudding and then totally forgot about it?' and movie_title = 'Dude, Where''s My Car?'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Is it possible that we got so wasted last night that we bought a lifetime supply of pudding and then totally forgot about it?' and movie_title = 'Dude, Where''s My Car?';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''ll come if you take my mom, too. She hasn''t got any money, so either we''ll have to go somewhere cheap, or you''ll have to treat us.', 'About a Boy', 2002, 'Comedy', '2000s', 'Marcus', 'Nicholas Hoult', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''ll come if you take my mom, too. She hasn''t got any money, so either we''ll have to go somewhere cheap, or you''ll have to treat us.' and movie_title = 'About a Boy'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I''ll come if you take my mom, too. She hasn''t got any money, so either we''ll have to go somewhere cheap, or you''ll have to treat us.' and movie_title = 'About a Boy';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, right! Hey, I''m Aldous Snow.', 'Forgetting Sarah Marshall', 2008, 'Comedy', '2000s', 'Aldous Snow', 'Russell Brand', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, right! Hey, I''m Aldous Snow.' and movie_title = 'Forgetting Sarah Marshall'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Oh, right! Hey, I''m Aldous Snow.' and movie_title = 'Forgetting Sarah Marshall';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''m so sorry, Mrs. Rice.', 'Norbit', 2007, 'Comedy', '2000s', 'Kate Thomas', 'Thandie Newton', '{"funny"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''m so sorry, Mrs. Rice.' and movie_title = 'Norbit'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I''m so sorry, Mrs. Rice.' and movie_title = 'Norbit';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Finch, stay the fuck away from that ficus. That is a jizz-free ficus.', 'American Pie 2', 2001, 'Comedy', '2000s', 'Steve Stifler', 'Seann William Scott', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Finch, stay the fuck away from that ficus. That is a jizz-free ficus.' and movie_title = 'American Pie 2'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Finch, stay the fuck away from that ficus. That is a jizz-free ficus.' and movie_title = 'American Pie 2';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Papa says my real father lives in a magical place far away. I don''t know what to do.', 'Elf', 2003, 'Comedy', '2000s', 'Buddy', 'Will Ferrell', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Papa says my real father lives in a magical place far away. I don''t know what to do.' and movie_title = 'Elf'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Papa says my real father lives in a magical place far away. I don''t know what to do.' and movie_title = 'Elf';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I wish you were still a washing machine!', 'Semi-Pro', 2008, 'Comedy', '2000s', 'Jackie Moon', 'Will Ferrell', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I wish you were still a washing machine!' and movie_title = 'Semi-Pro'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I wish you were still a washing machine!' and movie_title = 'Semi-Pro';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'This is a house of lies!', 'Almost Famous', 2000, 'Comedy', '2000s', 'Anita Miller', 'Zooey Deschanel', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'This is a house of lies!' and movie_title = 'Almost Famous'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'This is a house of lies!' and movie_title = 'Almost Famous';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well, you would be so happy if he was under the car, wouldn''t you?', 'Monster House', 2006, 'Comedy', '2000s', 'Mr. Walters', 'Fred Willard', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well, you would be so happy if he was under the car, wouldn''t you?' and movie_title = 'Monster House'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Well, you would be so happy if he was under the car, wouldn''t you?' and movie_title = 'Monster House';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Look! The Jews have shifted their shapes!', 'Borat', 2006, 'Comedy', '2000s', 'Azamat Bagatov', 'Ken Davitian', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Look! The Jews have shifted their shapes!' and movie_title = 'Borat'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Look! The Jews have shifted their shapes!' and movie_title = 'Borat';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I used to avoid people like they were zombies before they were zombies. Now that they are all now zombies, I kinda miss people.', 'Zombieland', 2009, 'Comedy', '2000s', 'Columbus', 'Jesse Eisenberg', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I used to avoid people like they were zombies before they were zombies. Now that they are all now zombies, I kinda miss people.' and movie_title = 'Zombieland'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I used to avoid people like they were zombies before they were zombies. Now that they are all now zombies, I kinda miss people.' and movie_title = 'Zombieland';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'What, so I gotta sit here and eat dessert alone like I''m fucking Steven Glandsberg?', 'Superbad', 2007, 'Comedy', '2000s', 'Seth', 'Jonah Hill', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'What, so I gotta sit here and eat dessert alone like I''m fucking Steven Glandsberg?' and movie_title = 'Superbad'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'What, so I gotta sit here and eat dessert alone like I''m fucking Steven Glandsberg?' and movie_title = 'Superbad';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, no! Oh, my God, no!', '13 Going on 30', 2004, 'Comedy', '2000s', 'Jenna Rink', 'Jennifer Garner', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, no! Oh, my God, no!' and movie_title = '13 Going on 30'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Oh, no! Oh, my God, no!' and movie_title = '13 Going on 30';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Bow to your sensei. BOW TO YOUR SENSEI!', 'Napoleon Dynamite', 2004, 'Comedy', '2000s', 'Rex', 'Diedrich Bader', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Bow to your sensei. BOW TO YOUR SENSEI!' and movie_title = 'Napoleon Dynamite'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Bow to your sensei. BOW TO YOUR SENSEI!' and movie_title = 'Napoleon Dynamite';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Are you spying on me?! Who are you?', 'Bruce Almighty', 2003, 'Comedy', '2000s', 'Bruce Nolan', 'Jim Carrey', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Are you spying on me?! Who are you?' and movie_title = 'Bruce Almighty'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Are you spying on me?! Who are you?' and movie_title = 'Bruce Almighty';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I said No monkey business!', 'Meet the Fockers', 2004, 'Comedy', '2000s', 'Jack Byrnes', 'Robert De Niro', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I said No monkey business!' and movie_title = 'Meet the Fockers'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I said No monkey business!' and movie_title = 'Meet the Fockers';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I wrote the book as a tribute! I''m a patriot.', 'Tropic Thunder', 2008, 'Comedy', '2000s', 'John "Four Leaf" Tayback', 'Nick Nolte', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I wrote the book as a tribute! I''m a patriot.' and movie_title = 'Tropic Thunder'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I wrote the book as a tribute! I''m a patriot.' and movie_title = 'Tropic Thunder';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Wha? I don''t smoke weed!', '50 First Dates', 2004, 'Comedy', '2000s', 'Ula', 'Rob Schneider', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Wha? I don''t smoke weed!' and movie_title = '50 First Dates'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Wha? I don''t smoke weed!' and movie_title = '50 First Dates';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'It''s an art opening for this Dutch guy, Jost. His art sucks, but he used to sell me really good pot.', 'Along Came Polly', 2004, 'Comedy', '2000s', 'Sandy Lyle', 'Philip Seymour Hoffman', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'It''s an art opening for this Dutch guy, Jost. His art sucks, but he used to sell me really good pot.' and movie_title = 'Along Came Polly'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'It''s an art opening for this Dutch guy, Jost. His art sucks, but he used to sell me really good pot.' and movie_title = 'Along Came Polly';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I hope you have a big trunk, ''cause I''m putting my bike in it.', 'The 40-Year-Old Virgin', 2005, 'Comedy', '2000s', 'Andy', 'Steve Carell', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I hope you have a big trunk, ''cause I''m putting my bike in it.' and movie_title = 'The 40-Year-Old Virgin'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I hope you have a big trunk, ''cause I''m putting my bike in it.' and movie_title = 'The 40-Year-Old Virgin';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You know what- Hey! What was that?!', 'Get Smart', 2008, 'Comedy', '2000s', 'Maxwell Smart', 'Steve Carell', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You know what- Hey! What was that?!' and movie_title = 'Get Smart'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'You know what- Hey! What was that?!' and movie_title = 'Get Smart';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Only the one in my pants!', 'Juno', 2007, 'Comedy', '2000s', 'Leah', 'Olivia Thirlby', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Only the one in my pants!' and movie_title = 'Juno'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Only the one in my pants!' and movie_title = 'Juno';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You didn''t know that at the time!', 'O Brother, Where Art Thou?', 2000, 'Comedy', '2000s', 'Pete', 'John Turturro', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You didn''t know that at the time!' and movie_title = 'O Brother, Where Art Thou?'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'You didn''t know that at the time!' and movie_title = 'O Brother, Where Art Thou?';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yes, I do! I''m going to America.', 'Love Actually', 2003, 'Comedy', '2000s', 'Colin Frissell', 'Kris Marshall', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yes, I do! I''m going to America.' and movie_title = 'Love Actually'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Yes, I do! I''m going to America.' and movie_title = 'Love Actually';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I understand what''s going on here. You''re a little crabby, because you''re hungry.', 'Open Season', 2006, 'Comedy', '2000s', 'Elliot the Deer', 'Ashton Kutcher', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I understand what''s going on here. You''re a little crabby, because you''re hungry.' and movie_title = 'Open Season'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I understand what''s going on here. You''re a little crabby, because you''re hungry.' and movie_title = 'Open Season';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Words can only hurt you if you try to read them. Don''t play their game!', 'Zoolander', 2001, 'Comedy', '2000s', 'Derek Zoolander', 'Ben Stiller', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Words can only hurt you if you try to read them. Don''t play their game!' and movie_title = 'Zoolander'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Words can only hurt you if you try to read them. Don''t play their game!' and movie_title = 'Zoolander';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'It sucks to be me right now!', 'Nacho Libre', 2006, 'Comedy', '2000s', 'Nacho', 'Jack Black', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'It sucks to be me right now!' and movie_title = 'Nacho Libre'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'It sucks to be me right now!' and movie_title = 'Nacho Libre';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'And you did that because you were desperately seeking my approval?', 'Meet the Parents', 2000, 'Comedy', '2000s', 'Jack Tiberius Byrnes', 'Robert De Niro', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'And you did that because you were desperately seeking my approval?' and movie_title = 'Meet the Parents'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'And you did that because you were desperately seeking my approval?' and movie_title = 'Meet the Parents';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Could you hold her for a sec? I need to make another layer.', 'Four Christmases', 2008, 'Comedy', '2000s', 'Susan McVie', 'Katy Mixon', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Could you hold her for a sec? I need to make another layer.' and movie_title = 'Four Christmases'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Could you hold her for a sec? I need to make another layer.' and movie_title = 'Four Christmases';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Tell them you dared me to do it!', 'The Simpsons Movie', 2007, 'Comedy', '2000s', 'Bart Simpson', 'Nancy Cartwright', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Tell them you dared me to do it!' and movie_title = 'The Simpsons Movie'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Tell them you dared me to do it!' and movie_title = 'The Simpsons Movie';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Your injury is one of ignorance and pride. Au revoir!', 'Talladega Nights: The Ballad of Ricky Bobby', 2006, 'Comedy', '2000s', 'Jean Girard', 'Sacha Baron Cohen', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Your injury is one of ignorance and pride. Au revoir!' and movie_title = 'Talladega Nights: The Ballad of Ricky Bobby'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Your injury is one of ignorance and pride. Au revoir!' and movie_title = 'Talladega Nights: The Ballad of Ricky Bobby';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I don''t think un-adopting is the right word for it. Well, legally I''m disowning you.', 'Blades of Glory', 2007, 'Comedy', '2000s', 'Darren MacElroy', 'William Fichtner', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I don''t think un-adopting is the right word for it. Well, legally I''m disowning you.' and movie_title = 'Blades of Glory'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I don''t think un-adopting is the right word for it. Well, legally I''m disowning you.' and movie_title = 'Blades of Glory';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Silly little planet. I could rule the place with the right set of mammary glands.', 'Men in Black II', 2002, 'Comedy', '2000s', 'Serleena', 'Lara Flynn Boyle', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Silly little planet. I could rule the place with the right set of mammary glands.' and movie_title = 'Men in Black II'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Silly little planet. I could rule the place with the right set of mammary glands.' and movie_title = 'Men in Black II';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Larry Sugarman is perhaps the second most highly regarded Proust scholar in the U.S.', 'Little Miss Sunshine', 2006, 'Comedy', '2000s', 'Frank', 'Steve Carell', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Larry Sugarman is perhaps the second most highly regarded Proust scholar in the U.S.' and movie_title = 'Little Miss Sunshine'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Larry Sugarman is perhaps the second most highly regarded Proust scholar in the U.S.' and movie_title = 'Little Miss Sunshine';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Slight problem. I promised I''d meet a friend out in the desert.', 'Herbie: Fully Loaded', 2005, 'Comedy', '2000s', 'Maggie Peyton', 'Lindsay Lohan', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Slight problem. I promised I''d meet a friend out in the desert.' and movie_title = 'Herbie: Fully Loaded'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Slight problem. I promised I''d meet a friend out in the desert.' and movie_title = 'Herbie: Fully Loaded';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Hey, do you wanna come over to my place before the party? Some of the guys from Shipping are coming and they''re bringing tequila and bubble wrap.', '27 Dresses', 2008, 'Comedy', '2000s', 'Casey', 'Judy Greer', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Hey, do you wanna come over to my place before the party? Some of the guys from Shipping are coming and they''re bringing tequila and bubble wrap.' and movie_title = '27 Dresses'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Hey, do you wanna come over to my place before the party? Some of the guys from Shipping are coming and they''re bringing tequila and bubble wrap.' and movie_title = '27 Dresses';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'It''s not that bad, in all the drama, I didn''t catch your name.', 'Marley & Me', 2008, 'Comedy', '2000s', 'Johnny "John" Grogan', 'Owen Wilson', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'It''s not that bad, in all the drama, I didn''t catch your name.' and movie_title = 'Marley & Me'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'It''s not that bad, in all the drama, I didn''t catch your name.' and movie_title = 'Marley & Me';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Guys, here''s to the next step!', 'American Wedding', 2003, 'Comedy', '2000s', 'Kevin Myers', 'Thomas Ian Nicholas', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Guys, here''s to the next step!' and movie_title = 'American Wedding'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Guys, here''s to the next step!' and movie_title = 'American Wedding';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Leo, you are nervous, over-stimulated. GIVE ME THOSE FRIGGIN'' BOOKS!', 'The Producers', 2005, 'Comedy', '2000s', 'Max Bialystock', 'Nathan Lane', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Leo, you are nervous, over-stimulated. GIVE ME THOSE FRIGGIN'' BOOKS!' and movie_title = 'The Producers'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Leo, you are nervous, over-stimulated. GIVE ME THOSE FRIGGIN'' BOOKS!' and movie_title = 'The Producers';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Calm down, Runt! Just do what Fish is doing.', 'Chicken Little', 2005, 'Comedy', '2000s', 'Abby Mallard', 'Julianne Buescher', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Calm down, Runt! Just do what Fish is doing.' and movie_title = 'Chicken Little'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Calm down, Runt! Just do what Fish is doing.' and movie_title = 'Chicken Little';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Shelley knows how to meet guys, hence, we will learn how to meet guys.', 'The House Bunny', 2008, 'Comedy', '2000s', 'Natalie', 'Emma Stone', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Shelley knows how to meet guys, hence, we will learn how to meet guys.' and movie_title = 'The House Bunny'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Shelley knows how to meet guys, hence, we will learn how to meet guys.' and movie_title = 'The House Bunny';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I just got a weird feeling something bad is heading my way. Like when you see an Asian person behind the wheel of a car.', 'Scary Movie 3', 2003, 'Comedy', '2000s', 'Brenda Meeks', 'Regina Hall', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I just got a weird feeling something bad is heading my way. Like when you see an Asian person behind the wheel of a car.' and movie_title = 'Scary Movie 3'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I just got a weird feeling something bad is heading my way. Like when you see an Asian person behind the wheel of a car.' and movie_title = 'Scary Movie 3';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'It makes sex even better!', 'Walk Hard: The Dewey Cox Story', 2007, 'Comedy', '2000s', 'Sam', 'Tim Meadows', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'It makes sex even better!' and movie_title = 'Walk Hard: The Dewey Cox Story'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'It makes sex even better!' and movie_title = 'Walk Hard: The Dewey Cox Story';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I can help you. You''re making a mista---hey!', 'The Incredibles', 2004, 'Comedy', '2000s', 'Syndrome', 'Jason Lee', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I can help you. You''re making a mista---hey!' and movie_title = 'The Incredibles'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I can help you. You''re making a mista---hey!' and movie_title = 'The Incredibles';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Listen, dad, if you are gonna talk about naughty things in front of these American girls then at least speak English English.', 'Austin Powers in Goldmember', 2002, 'Comedy', '2000s', 'Austin Powers', 'Mike Myers', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Listen, dad, if you are gonna talk about naughty things in front of these American girls then at least speak English English.' and movie_title = 'Austin Powers in Goldmember'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Listen, dad, if you are gonna talk about naughty things in front of these American girls then at least speak English English.' and movie_title = 'Austin Powers in Goldmember';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''m takin'' the dog, Dumbass!', 'Legally Blonde', 2001, 'Comedy', '2000s', 'Paulette Bonafonté', 'Jennifer Coolidge', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''m takin'' the dog, Dumbass!' and movie_title = 'Legally Blonde'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I''m takin'' the dog, Dumbass!' and movie_title = 'Legally Blonde';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I know. You''re in love with Richie, which is sick and gross.', 'The Royal Tenenbaums', 2001, 'Comedy', '2000s', 'Eli Cash', 'Owen Wilson', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I know. You''re in love with Richie, which is sick and gross.' and movie_title = 'The Royal Tenenbaums'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I know. You''re in love with Richie, which is sick and gross.' and movie_title = 'The Royal Tenenbaums';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I don''t get that close to the glass until I''m on the floor.', 'Lost in Translation', 2003, 'Comedy', '2000s', 'Bob Harris', 'Bill Murray', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I don''t get that close to the glass until I''m on the floor.' and movie_title = 'Lost in Translation'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I don''t get that close to the glass until I''m on the floor.' and movie_title = 'Lost in Translation';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, you have no idea. You got me straight trippin'' boo!', 'Bringing Down the House', 2003, 'Comedy', '2000s', 'Howie Rottman', 'Eugene Levy', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, you have no idea. You got me straight trippin'' boo!' and movie_title = 'Bringing Down the House'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Oh, you have no idea. You got me straight trippin'' boo!' and movie_title = 'Bringing Down the House';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Carl, Carl! Wait, what are you doing?', 'You, Me and Dupree', 2006, 'Comedy', '2000s', 'Randolph "Randy" Dupree', 'Owen Wilson', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Carl, Carl! Wait, what are you doing?' and movie_title = 'You, Me and Dupree'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Carl, Carl! Wait, what are you doing?' and movie_title = 'You, Me and Dupree';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I had the chicken pox three times. I have no immunity to it.', 'Knocked Up', 2007, 'Comedy', '2000s', 'Jason', 'Jason Segel', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I had the chicken pox three times. I have no immunity to it.' and movie_title = 'Knocked Up'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I had the chicken pox three times. I have no immunity to it.' and movie_title = 'Knocked Up';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'They taste the food before the King eats, to make sure it''s not poisoned.', 'Shrek the Third', 2007, 'Comedy', '2000s', 'Puss in Boots', 'Antonio Banderas', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'They taste the food before the King eats, to make sure it''s not poisoned.' and movie_title = 'Shrek the Third'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'They taste the food before the King eats, to make sure it''s not poisoned.' and movie_title = 'Shrek the Third';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Pedro dictates most meals and he has a very... limited palate.', 'It''s Complicated', 2009, 'Comedy', '2000s', 'Jake Adler', 'Alec Baldwin', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Pedro dictates most meals and he has a very... limited palate.' and movie_title = 'It''s Complicated'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Pedro dictates most meals and he has a very... limited palate.' and movie_title = 'It''s Complicated';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I want you to know, Doug, I''m a steel trap. Whatever happens tonight, I will never, ever, ever speak a word of it.', 'The Hangover', 2009, 'Comedy', '2000s', 'Alan Garner', 'Zach Galifianakis', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I want you to know, Doug, I''m a steel trap. Whatever happens tonight, I will never, ever, ever speak a word of it.' and movie_title = 'The Hangover'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I want you to know, Doug, I''m a steel trap. Whatever happens tonight, I will never, ever, ever speak a word of it.' and movie_title = 'The Hangover';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Uh, uh, no, no, see all, all I want is the three orders of the garlic chicken and the three orders of the white rice.', 'Dude, Where''s My Car?', 2000, 'Comedy', '2000s', 'Jesse Montgomery', 'Ashton Kutcher', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Uh, uh, no, no, see all, all I want is the three orders of the garlic chicken and the three orders of the white rice.' and movie_title = 'Dude, Where''s My Car?'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Uh, uh, no, no, see all, all I want is the three orders of the garlic chicken and the three orders of the white rice.' and movie_title = 'Dude, Where''s My Car?';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well I didn''t think I''d have to remember it, did I? Did you read the part where I said I''d always love you?', 'About a Boy', 2002, 'Comedy', '2000s', 'Fiona', 'Toni Collette', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well I didn''t think I''d have to remember it, did I? Did you read the part where I said I''d always love you?' and movie_title = 'About a Boy'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Well I didn''t think I''d have to remember it, did I? Did you read the part where I said I''d always love you?' and movie_title = 'About a Boy';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Let me just say that if God was a city planner, he would not put a playground next to a sewage system.', 'Forgetting Sarah Marshall', 2008, 'Comedy', '2000s', 'Darald Braden', 'Jack McBrayer', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Let me just say that if God was a city planner, he would not put a playground next to a sewage system.' and movie_title = 'Forgetting Sarah Marshall'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Let me just say that if God was a city planner, he would not put a playground next to a sewage system.' and movie_title = 'Forgetting Sarah Marshall';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Now don''t freak out. I''m gonna do something to push your threshold.', 'American Pie 2', 2001, 'Comedy', '2000s', 'Michelle Flaherty', 'Alyson Hannigan', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Now don''t freak out. I''m gonna do something to push your threshold.' and movie_title = 'American Pie 2'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Now don''t freak out. I''m gonna do something to push your threshold.' and movie_title = 'American Pie 2';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well, silly as it sounds, a lot of people down south don''t believe in Santa Claus.', 'Elf', 2003, 'Comedy', '2000s', 'Papa Elf', 'Bob Newhart', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well, silly as it sounds, a lot of people down south don''t believe in Santa Claus.' and movie_title = 'Elf'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Well, silly as it sounds, a lot of people down south don''t believe in Santa Claus.' and movie_title = 'Elf';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'It feels like I got cat piss in my eyes!', 'Semi-Pro', 2008, 'Comedy', '2000s', 'Jackie Moon', 'Will Ferrell', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'It feels like I got cat piss in my eyes!' and movie_title = 'Semi-Pro'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'It feels like I got cat piss in my eyes!' and movie_title = 'Semi-Pro';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Great art is about guilt and longing and, you know, love disguised as sex, and sex disguised as love.', 'Almost Famous', 2000, 'Comedy', '2000s', 'Lester Bangs', 'Philip Seymour Hoffman', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Great art is about guilt and longing and, you know, love disguised as sex, and sex disguised as love.' and movie_title = 'Almost Famous'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Great art is about guilt and longing and, you know, love disguised as sex, and sex disguised as love.' and movie_title = 'Almost Famous';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Why do I have to roll down my window? We''re going to be late.', 'Monster House', 2006, 'Comedy', '2000s', 'Mr. Walters', 'Fred Willard', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Why do I have to roll down my window? We''re going to be late.' and movie_title = 'Monster House'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Why do I have to roll down my window? We''re going to be late.' and movie_title = 'Monster House';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'What''s the matter with you?!', 'Borat', 2006, 'Comedy', '2000s', 'Azamat Bagatov', 'Ken Davitian', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'What''s the matter with you?!' and movie_title = 'Borat'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'What''s the matter with you?!' and movie_title = 'Borat';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'My momma always told me Someday you''ll be good at somethin''. Who''d have guessed that somethin'' would be zombie killin''?', 'Zombieland', 2009, 'Comedy', '2000s', 'Tallahassee', 'Woody Harrelson', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'My momma always told me Someday you''ll be good at somethin''. Who''d have guessed that somethin'' would be zombie killin''?' and movie_title = 'Zombieland'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'My momma always told me Someday you''ll be good at somethin''. Who''d have guessed that somethin'' would be zombie killin''?' and movie_title = 'Zombieland';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You know it''s been like two years since I''ve seen an actual human female nipple?', 'Superbad', 2007, 'Comedy', '2000s', 'Seth', 'Jonah Hill', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You know it''s been like two years since I''ve seen an actual human female nipple?' and movie_title = 'Superbad'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'You know it''s been like two years since I''ve seen an actual human female nipple?' and movie_title = 'Superbad';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I want a fluffy pillow!', '13 Going on 30', 2004, 'Comedy', '2000s', 'Jenna Rink', 'Jennifer Garner', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I want a fluffy pillow!' and movie_title = '13 Going on 30'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I want a fluffy pillow!' and movie_title = '13 Going on 30';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Whatever I feel like I wanna do. Gosh!', 'Napoleon Dynamite', 2004, 'Comedy', '2000s', 'Napoleon Dynamite', 'Jon Heder', '{"funny","sarcastic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Whatever I feel like I wanna do. Gosh!' and movie_title = 'Napoleon Dynamite'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Whatever I feel like I wanna do. Gosh!' and movie_title = 'Napoleon Dynamite';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Come on! What are you DOING?!', 'Bruce Almighty', 2003, 'Comedy', '2000s', 'Grace Connelly', 'Jennifer Aniston', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Come on! What are you DOING?!' and movie_title = 'Bruce Almighty'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Come on! What are you DOING?!' and movie_title = 'Bruce Almighty';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Mom, I''m truly not comfortable having this conversation with you. I''ve been telling you that since I was eleven.', 'Meet the Fockers', 2004, 'Comedy', '2000s', 'Greg Focker', 'Ben Stiller', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Mom, I''m truly not comfortable having this conversation with you. I''ve been telling you that since I was eleven.' and movie_title = 'Meet the Fockers'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Mom, I''m truly not comfortable having this conversation with you. I''ve been telling you that since I was eleven.' and movie_title = 'Meet the Fockers';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Huh! What do you mean, you people?', 'Tropic Thunder', 2008, 'Comedy', '2000s', 'Kirk Lazarus', 'Robert Downey Jr.', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Huh! What do you mean, you people?' and movie_title = 'Tropic Thunder'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Huh! What do you mean, you people?' and movie_title = 'Tropic Thunder';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'It musta been my huge back swing. Honah Lee, you think you can stitch me up tonight after I get back from surfing?', '50 First Dates', 2004, 'Comedy', '2000s', 'Ula', 'Rob Schneider', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'It musta been my huge back swing. Honah Lee, you think you can stitch me up tonight after I get back from surfing?' and movie_title = '50 First Dates'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'It musta been my huge back swing. Honah Lee, you think you can stitch me up tonight after I get back from surfing?' and movie_title = '50 First Dates';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You''re the most disgusting person I''ve ever met in my life.', 'Along Came Polly', 2004, 'Comedy', '2000s', 'Reuben Feffer', 'Ben Stiller', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You''re the most disgusting person I''ve ever met in my life.' and movie_title = 'Along Came Polly'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'You''re the most disgusting person I''ve ever met in my life.' and movie_title = 'Along Came Polly';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'From now on, your dick is my dick. I''m getting you some pussy.', 'The 40-Year-Old Virgin', 2005, 'Comedy', '2000s', 'Jay', 'Romany Malco', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'From now on, your dick is my dick. I''m getting you some pussy.' and movie_title = 'The 40-Year-Old Virgin'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'From now on, your dick is my dick. I''m getting you some pussy.' and movie_title = 'The 40-Year-Old Virgin';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I told you to freeze!', 'Get Smart', 2008, 'Comedy', '2000s', 'Agent 99', 'Anne Hathaway', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I told you to freeze!' and movie_title = 'Get Smart'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I told you to freeze!' and movie_title = 'Get Smart';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'But then you''re gonna get, like, huge, and your chest is gonna milktate, and you''re gonna have to, like, tell people that you''re pregnant.', 'Juno', 2007, 'Comedy', '2000s', 'Leah', 'Olivia Thirlby', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'But then you''re gonna get, like, huge, and your chest is gonna milktate, and you''re gonna have to, like, tell people that you''re pregnant.' and movie_title = 'Juno'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'But then you''re gonna get, like, huge, and your chest is gonna milktate, and you''re gonna have to, like, tell people that you''re pregnant.' and movie_title = 'Juno';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Damn, we''re in a tight spot!', 'O Brother, Where Art Thou?', 2000, 'Comedy', '2000s', 'Ulysses Everett McGill', 'George Clooney', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Damn, we''re in a tight spot!' and movie_title = 'O Brother, Where Art Thou?'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Damn, we''re in a tight spot!' and movie_title = 'O Brother, Where Art Thou?';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You know, Sammy, I''m sure she''s unique and extraordinary, but... the general wisdom is that, in the end, there isn''t just one person for each of us.', 'Love Actually', 2003, 'Comedy', '2000s', 'Daniel', 'Liam Neeson', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You know, Sammy, I''m sure she''s unique and extraordinary, but... the general wisdom is that, in the end, there isn''t just one person for each of us.' and movie_title = 'Love Actually'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'You know, Sammy, I''m sure she''s unique and extraordinary, but... the general wisdom is that, in the end, there isn''t just one person for each of us.' and movie_title = 'Love Actually';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I do what I want, when I want, and I come and go as I please.', 'Open Season', 2006, 'Comedy', '2000s', 'Boog the Bear', 'Martin Lawrence', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I do what I want, when I want, and I come and go as I please.' and movie_title = 'Open Season'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I do what I want, when I want, and I come and go as I please.' and movie_title = 'Open Season';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I knew it was a joke Meekus, I just didn''t get it right away!', 'Zoolander', 2001, 'Comedy', '2000s', 'Brint', 'Alexandre Manning', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I knew it was a joke Meekus, I just didn''t get it right away!' and movie_title = 'Zoolander'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I knew it was a joke Meekus, I just didn''t get it right away!' and movie_title = 'Zoolander';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I saw a bum here, there were two bums actually. And I said to myself, Let''s talk to these guys about the Gospel.', 'Nacho Libre', 2006, 'Comedy', '2000s', 'Nacho', 'Jack Black', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I saw a bum here, there were two bums actually. And I said to myself, Let''s talk to these guys about the Gospel.' and movie_title = 'Nacho Libre'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I saw a bum here, there were two bums actually. And I said to myself, Let''s talk to these guys about the Gospel.' and movie_title = 'Nacho Libre';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Could you at least try, maybe, to consider another profession?', 'Meet the Parents', 2000, 'Comedy', '2000s', 'Jack Tiberius Byrnes', 'Robert De Niro', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Could you at least try, maybe, to consider another profession?' and movie_title = 'Meet the Parents'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Could you at least try, maybe, to consider another profession?' and movie_title = 'Meet the Parents';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Homer, they can hear you inside!', 'The Simpsons Movie', 2007, 'Comedy', '2000s', 'Marge Simpson', 'Julie Kavner', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Homer, they can hear you inside!' and movie_title = 'The Simpsons Movie'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Homer, they can hear you inside!' and movie_title = 'The Simpsons Movie';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'One''a you turds is about to get smacked in the mouth!', 'Talladega Nights: The Ballad of Ricky Bobby', 2006, 'Comedy', '2000s', 'Texas Ranger Bobby', 'Grayson Russell', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'One''a you turds is about to get smacked in the mouth!' and movie_title = 'Talladega Nights: The Ballad of Ricky Bobby'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'One''a you turds is about to get smacked in the mouth!' and movie_title = 'Talladega Nights: The Ballad of Ricky Bobby';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Ugh, I''m getting sick. You smell like aftershave and taco meat.', 'Blades of Glory', 2007, 'Comedy', '2000s', 'Jimmy MacElroy', 'Jon Heder', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Ugh, I''m getting sick. You smell like aftershave and taco meat.' and movie_title = 'Blades of Glory'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Ugh, I''m getting sick. You smell like aftershave and taco meat.' and movie_title = 'Blades of Glory';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Still working on the Alien Affirmative Action Program; I''ll keep you posted.', 'Men in Black II', 2002, 'Comedy', '2000s', 'Zed', 'Rip Torn', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Still working on the Alien Affirmative Action Program; I''ll keep you posted.' and movie_title = 'Men in Black II'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Still working on the Alien Affirmative Action Program; I''ll keep you posted.' and movie_title = 'Men in Black II';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''m sorry, I don''t think it''s an appropriate conversation for a seven year-old.', 'Little Miss Sunshine', 2006, 'Comedy', '2000s', 'Richard', 'Greg Kinnear', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''m sorry, I don''t think it''s an appropriate conversation for a seven year-old.' and movie_title = 'Little Miss Sunshine'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I''m sorry, I don''t think it''s an appropriate conversation for a seven year-old.' and movie_title = 'Little Miss Sunshine';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Anyway, I thought I''d come back to start our road trip early.', 'Herbie: Fully Loaded', 2005, 'Comedy', '2000s', 'Charisma', 'Jill Ritchie', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Anyway, I thought I''d come back to start our road trip early.' and movie_title = 'Herbie: Fully Loaded'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Anyway, I thought I''d come back to start our road trip early.' and movie_title = 'Herbie: Fully Loaded';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Are you kidding? The only reason to wear this monstrous dress is so that some drunken groomsman can rip it to shreds with his teeth.', '27 Dresses', 2008, 'Comedy', '2000s', 'Casey', 'Judy Greer', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Are you kidding? The only reason to wear this monstrous dress is so that some drunken groomsman can rip it to shreds with his teeth.' and movie_title = '27 Dresses'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Are you kidding? The only reason to wear this monstrous dress is so that some drunken groomsman can rip it to shreds with his teeth.' and movie_title = '27 Dresses';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I told myself not to scream, but I screamed and he stabbed me.', 'Marley & Me', 2008, 'Comedy', '2000s', 'Lisa', 'Haley Bennett', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I told myself not to scream, but I screamed and he stabbed me.' and movie_title = 'Marley & Me'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I told myself not to scream, but I screamed and he stabbed me.' and movie_title = 'Marley & Me';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I did fuck your Mom... Twice!', 'American Wedding', 2003, 'Comedy', '2000s', 'Paul Finch', 'Eddie Kaye Thomas', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I did fuck your Mom... Twice!' and movie_title = 'American Wedding'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I did fuck your Mom... Twice!' and movie_title = 'American Wedding';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'There''s a lot more to you than there is to you! What the fuck?', 'The Producers', 2005, 'Comedy', '2000s', 'Max Bialystock', 'Nathan Lane', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'There''s a lot more to you than there is to you! What the fuck?' and movie_title = 'The Producers'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'There''s a lot more to you than there is to you! What the fuck?' and movie_title = 'The Producers';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Run for your lives! Everyone run for cover!', 'Chicken Little', 2005, 'Comedy', '2000s', 'Chicken Little', 'Zach Braff', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Run for your lives! Everyone run for cover!' and movie_title = 'Chicken Little'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Run for your lives! Everyone run for cover!' and movie_title = 'Chicken Little';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I hate to say this, Shelley, but maybe it''s because of your age.', 'The House Bunny', 2008, 'Comedy', '2000s', 'Marvin', 'Owen Benjamin', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I hate to say this, Shelley, but maybe it''s because of your age.' and movie_title = 'The House Bunny'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I hate to say this, Shelley, but maybe it''s because of your age.' and movie_title = 'The House Bunny';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'But what if a mouse goes outside does it become a rat, and if a rat is in the house, is it a mouse?', 'Scary Movie 3', 2003, 'Comedy', '2000s', 'Mahalik', 'Anthony Anderson', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'But what if a mouse goes outside does it become a rat, and if a rat is in the house, is it a mouse?' and movie_title = 'Scary Movie 3'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'But what if a mouse goes outside does it become a rat, and if a rat is in the house, is it a mouse?' and movie_title = 'Scary Movie 3';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You can''t OD on it!', 'Walk Hard: The Dewey Cox Story', 2007, 'Comedy', '2000s', 'Sam', 'Tim Meadows', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You can''t OD on it!' and movie_title = 'Walk Hard: The Dewey Cox Story'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'You can''t OD on it!' and movie_title = 'Walk Hard: The Dewey Cox Story';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'It means it''s hot! And I''m dehydrated, Bob!', 'The Incredibles', 2004, 'Comedy', '2000s', 'Lucius Best', 'Samuel L. Jackson', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'It means it''s hot! And I''m dehydrated, Bob!' and movie_title = 'The Incredibles'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'It means it''s hot! And I''m dehydrated, Bob!' and movie_title = 'The Incredibles';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Okay. Basil, there''s only one person in the world who truly understands the psychology of a madman.', 'Austin Powers in Goldmember', 2002, 'Comedy', '2000s', 'Austin Powers', 'Mike Myers', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Okay. Basil, there''s only one person in the world who truly understands the psychology of a madman.' and movie_title = 'Austin Powers in Goldmember'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Okay. Basil, there''s only one person in the world who truly understands the psychology of a madman.' and movie_title = 'Austin Powers in Goldmember';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I once had to judge a tighty-whitey contest for Lambda Kappa Pi. Trust me; I can handle anything.', 'Legally Blonde', 2001, 'Comedy', '2000s', 'Elle Woods', 'Reese Witherspoon', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I once had to judge a tighty-whitey contest for Lambda Kappa Pi. Trust me; I can handle anything.' and movie_title = 'Legally Blonde'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I once had to judge a tighty-whitey contest for Lambda Kappa Pi. Trust me; I can handle anything.' and movie_title = 'Legally Blonde';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'He looks pretty good for a suicide. Attempted, anyway.', 'The Royal Tenenbaums', 2001, 'Comedy', '2000s', 'Royal Tenenbaum', 'Gene Hackman', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'He looks pretty good for a suicide. Attempted, anyway.' and movie_title = 'The Royal Tenenbaums'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'He looks pretty good for a suicide. Attempted, anyway.' and movie_title = 'The Royal Tenenbaums';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''m not sure yet, actually. I just graduated last spring.', 'Lost in Translation', 2003, 'Comedy', '2000s', 'Charlotte', 'Scarlett Johansson', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''m not sure yet, actually. I just graduated last spring.' and movie_title = 'Lost in Translation'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I''m not sure yet, actually. I just graduated last spring.' and movie_title = 'Lost in Translation';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Compliments of the hood: 24 hours a day all my life!', 'Bringing Down the House', 2003, 'Comedy', '2000s', 'Charlene Morton', 'Queen Latifah', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Compliments of the hood: 24 hours a day all my life!' and movie_title = 'Bringing Down the House'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Compliments of the hood: 24 hours a day all my life!' and movie_title = 'Bringing Down the House';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''ve wracked my little Duprees!', 'You, Me and Dupree', 2006, 'Comedy', '2000s', 'Randolph "Randy" Dupree', 'Owen Wilson', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''ve wracked my little Duprees!' and movie_title = 'You, Me and Dupree'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I''ve wracked my little Duprees!' and movie_title = 'You, Me and Dupree';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Look, here are all the sex offenders in our neighborhood.', 'Knocked Up', 2007, 'Comedy', '2000s', 'Debbie', 'Leslie Mann', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Look, here are all the sex offenders in our neighborhood.' and movie_title = 'Knocked Up'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Look, here are all the sex offenders in our neighborhood.' and movie_title = 'Knocked Up';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Si, and the whole kingdom will look to you for wisdom and guidance.', 'Shrek the Third', 2007, 'Comedy', '2000s', 'Puss in Boots', 'Antonio Banderas', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Si, and the whole kingdom will look to you for wisdom and guidance.' and movie_title = 'Shrek the Third'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Si, and the whole kingdom will look to you for wisdom and guidance.' and movie_title = 'Shrek the Third';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yes we are, and we''d appreciate it if you didn''t tell anyone.', 'It''s Complicated', 2009, 'Comedy', '2000s', 'Jake Adler', 'Alec Baldwin', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yes we are, and we''d appreciate it if you didn''t tell anyone.' and movie_title = 'It''s Complicated'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Yes we are, and we''d appreciate it if you didn''t tell anyone.' and movie_title = 'It''s Complicated';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I called that bed and breakfast in Napa. They said they had no record of you even checking in.', 'The Hangover', 2009, 'Comedy', '2000s', 'Melissa', 'Rachael Harris', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I called that bed and breakfast in Napa. They said they had no record of you even checking in.' and movie_title = 'The Hangover'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I called that bed and breakfast in Napa. They said they had no record of you even checking in.' and movie_title = 'The Hangover';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'And then uh, you can it in a brown paper bag and come put it in my hand cause I''m ready to eat.', 'Dude, Where''s My Car?', 2000, 'Comedy', '2000s', 'Jesse Montgomery', 'Ashton Kutcher', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'And then uh, you can it in a brown paper bag and come put it in my hand cause I''m ready to eat.' and movie_title = 'Dude, Where''s My Car?'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'And then uh, you can it in a brown paper bag and come put it in my hand cause I''m ready to eat.' and movie_title = 'Dude, Where''s My Car?';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I can understand why you''re angry, Marcus. But I don''t feel the same as I did yesterday, if it''s any help.', 'About a Boy', 2002, 'Comedy', '2000s', 'Fiona', 'Toni Collette', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I can understand why you''re angry, Marcus. But I don''t feel the same as I did yesterday, if it''s any help.' and movie_title = 'About a Boy'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I can understand why you''re angry, Marcus. But I don''t feel the same as I did yesterday, if it''s any help.' and movie_title = 'About a Boy';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Hey, what''s going on up there? I''m getting complaints about a woman, crying hysterically?', 'Forgetting Sarah Marshall', 2008, 'Comedy', '2000s', 'Rachel Jansen', 'Mila Kunis', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Hey, what''s going on up there? I''m getting complaints about a woman, crying hysterically?' and movie_title = 'Forgetting Sarah Marshall'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Hey, what''s going on up there? I''m getting complaints about a woman, crying hysterically?' and movie_title = 'Forgetting Sarah Marshall';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, sorry. I just, ah, I could give you some pointers, if you want.', 'American Pie 2', 2001, 'Comedy', '2000s', 'Michelle Flaherty', 'Alyson Hannigan', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, sorry. I just, ah, I could give you some pointers, if you want.' and movie_title = 'American Pie 2'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Oh, sorry. I just, ah, I could give you some pointers, if you want.' and movie_title = 'American Pie 2';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well, there''s a rumor floating around that, uh, that the parents do it.', 'Elf', 2003, 'Comedy', '2000s', 'Papa Elf', 'Bob Newhart', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well, there''s a rumor floating around that, uh, that the parents do it.' and movie_title = 'Elf'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Well, there''s a rumor floating around that, uh, that the parents do it.' and movie_title = 'Elf';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'They do make an excellent fuck picture!', 'Semi-Pro', 2008, 'Comedy', '2000s', 'Jackie Moon', 'Will Ferrell', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'They do make an excellent fuck picture!' and movie_title = 'Semi-Pro'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'They do make an excellent fuck picture!' and movie_title = 'Semi-Pro';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Look at this: an entire generation of Cinderellas and there''s no glass slipper.', 'Almost Famous', 2000, 'Comedy', '2000s', 'Elaine Miller', 'Frances McDormand', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Look at this: an entire generation of Cinderellas and there''s no glass slipper.' and movie_title = 'Almost Famous'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Look at this: an entire generation of Cinderellas and there''s no glass slipper.' and movie_title = 'Almost Famous';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, no, the boy''s too busy. He''s got his spying to do.', 'Monster House', 2006, 'Comedy', '2000s', 'Mr. Walters', 'Fred Willard', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, no, the boy''s too busy. He''s got his spying to do.' and movie_title = 'Monster House'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Oh, no, the boy''s too busy. He''s got his spying to do.' and movie_title = 'Monster House';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'This-a suit is NOT BLACK!', 'Borat', 2006, 'Comedy', '2000s', 'Borat Sagdiyev', 'Sacha Baron Cohen', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'This-a suit is NOT BLACK!' and movie_title = 'Borat'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'This-a suit is NOT BLACK!' and movie_title = 'Borat';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'So, Tallahassee, you wanna stick together? At least - at least for a while?', 'Zombieland', 2009, 'Comedy', '2000s', 'Columbus', 'Jesse Eisenberg', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'So, Tallahassee, you wanna stick together? At least - at least for a while?' and movie_title = 'Zombieland'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'So, Tallahassee, you wanna stick together? At least - at least for a while?' and movie_title = 'Zombieland';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Hey, don''t keep me waiting much longer, Miroki. I''m getting impatient up here.', 'Superbad', 2007, 'Comedy', '2000s', 'Evan', 'Michael Cera', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Hey, don''t keep me waiting much longer, Miroki. I''m getting impatient up here.' and movie_title = 'Superbad'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Hey, don''t keep me waiting much longer, Miroki. I''m getting impatient up here.' and movie_title = 'Superbad';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'It doesn''t matter what Lucy said. I stopped trusting her after she stole my Pop Rocks in the third grade.', '13 Going on 30', 2004, 'Comedy', '2000s', 'Matt Flamhaff', 'Mark Ruffalo', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'It doesn''t matter what Lucy said. I stopped trusting her after she stole my Pop Rocks in the third grade.' and movie_title = '13 Going on 30'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'It doesn''t matter what Lucy said. I stopped trusting her after she stole my Pop Rocks in the third grade.' and movie_title = '13 Going on 30';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Tina, come get some ham!', 'Napoleon Dynamite', 2004, 'Comedy', '2000s', 'Napoleon Dynamite', 'Jon Heder', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Tina, come get some ham!' and movie_title = 'Napoleon Dynamite'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Tina, come get some ham!' and movie_title = 'Napoleon Dynamite';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'In other news, the Prime Minister of Sweden visited Washington today, and my tiny little nipples went to France.', 'Bruce Almighty', 2003, 'Comedy', '2000s', 'Evan Baxter', 'Steve Carell', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'In other news, the Prime Minister of Sweden visited Washington today, and my tiny little nipples went to France.' and movie_title = 'Bruce Almighty'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'In other news, the Prime Minister of Sweden visited Washington today, and my tiny little nipples went to France.' and movie_title = 'Bruce Almighty';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'If your family''s circle joins in my family''s circle, they''ll form a chain. I can''t have a chink in my chain.', 'Meet the Fockers', 2004, 'Comedy', '2000s', 'Jack Byrnes', 'Robert De Niro', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'If your family''s circle joins in my family''s circle, they''ll form a chain. I can''t have a chink in my chain.' and movie_title = 'Meet the Fockers'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'If your family''s circle joins in my family''s circle, they''ll form a chain. I can''t have a chink in my chain.' and movie_title = 'Meet the Fockers';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'What do YOU mean, you people!?', 'Tropic Thunder', 2008, 'Comedy', '2000s', 'Alpa Chino', 'Brandon T. Jackson', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'What do YOU mean, you people!?' and movie_title = 'Tropic Thunder'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'What do YOU mean, you people!?' and movie_title = 'Tropic Thunder';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'He has lung problems because he smoked too much turtle weed, which is bad for you. Right, Ula?', '50 First Dates', 2004, 'Comedy', '2000s', 'Henry Roth', 'Adam Sandler', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'He has lung problems because he smoked too much turtle weed, which is bad for you. Right, Ula?' and movie_title = '50 First Dates'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'He has lung problems because he smoked too much turtle weed, which is bad for you. Right, Ula?' and movie_title = '50 First Dates';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Reuben, I''m in a situation here. We have to leave now.', 'Along Came Polly', 2004, 'Comedy', '2000s', 'Sandy Lyle', 'Philip Seymour Hoffman', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Reuben, I''m in a situation here. We have to leave now.' and movie_title = 'Along Came Polly'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Reuben, I''m in a situation here. We have to leave now.' and movie_title = 'Along Came Polly';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'It''s not about fucking and balls and pussy. It''s about love.', 'The 40-Year-Old Virgin', 2005, 'Comedy', '2000s', 'Mooj', 'Gerry Bednob', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'It''s not about fucking and balls and pussy. It''s about love.' and movie_title = 'The 40-Year-Old Virgin'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'It''s not about fucking and balls and pussy. It''s about love.' and movie_title = 'The 40-Year-Old Virgin';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'No, no, no, radioactive hot. Although, yes, he did have a certain rugged quality that some find appealing.', 'Get Smart', 2008, 'Comedy', '2000s', 'Maxwell Smart', 'Steve Carell', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'No, no, no, radioactive hot. Although, yes, he did have a certain rugged quality that some find appealing.' and movie_title = 'Get Smart'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'No, no, no, radioactive hot. Although, yes, he did have a certain rugged quality that some find appealing.' and movie_title = 'Get Smart';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You''re not gonna be a Pop Pop. Somebody else is going to find a precious blessing from Jesus in this garbage dump of a situation.', 'Juno', 2007, 'Comedy', '2000s', 'Bren MacGuff', 'Allison Janney', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You''re not gonna be a Pop Pop. Somebody else is going to find a precious blessing from Jesus in this garbage dump of a situation.' and movie_title = 'Juno'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'You''re not gonna be a Pop Pop. Somebody else is going to find a precious blessing from Jesus in this garbage dump of a situation.' and movie_title = 'Juno';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'That don''t make no sense!', 'O Brother, Where Art Thou?', 2000, 'Comedy', '2000s', 'Pete', 'John Turturro', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'That don''t make no sense!' and movie_title = 'O Brother, Where Art Thou?'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'That don''t make no sense!' and movie_title = 'O Brother, Where Art Thou?';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Okay. Option Three: kidnap her and keep her tied up in your room until she agrees to marry you.', 'Love Actually', 2003, 'Comedy', '2000s', 'Daniel', 'Liam Neeson', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Okay. Option Three: kidnap her and keep her tied up in your room until she agrees to marry you.' and movie_title = 'Love Actually'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Okay. Option Three: kidnap her and keep her tied up in your room until she agrees to marry you.' and movie_title = 'Love Actually';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Hey, what are you looking at? I told you not to wait up.', 'Open Season', 2006, 'Comedy', '2000s', 'Boog the Bear', 'Martin Lawrence', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Hey, what are you looking at? I told you not to wait up.' and movie_title = 'Open Season'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Hey, what are you looking at? I told you not to wait up.' and movie_title = 'Open Season';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yeah, baby! That''s what I''ve been waitin'' for!', 'Zoolander', 2001, 'Comedy', '2000s', 'Maury Ballstein', 'Jerry Stiller', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yeah, baby! That''s what I''ve been waitin'' for!' and movie_title = 'Zoolander'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Yeah, baby! That''s what I''ve been waitin'' for!' and movie_title = 'Zoolander';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I don''t know why you always have to be judging me, because I only believe in science.', 'Nacho Libre', 2006, 'Comedy', '2000s', 'Esqueleto', 'Héctor Jiménez', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I don''t know why you always have to be judging me, because I only believe in science.' and movie_title = 'Nacho Libre'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I don''t know why you always have to be judging me, because I only believe in science.' and movie_title = 'Nacho Libre';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'If I lighten up, would you consider marrying my daughter?', 'Meet the Parents', 2000, 'Comedy', '2000s', 'Jack Tiberius Byrnes', 'Robert De Niro', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'If I lighten up, would you consider marrying my daughter?' and movie_title = 'Meet the Parents'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'If I lighten up, would you consider marrying my daughter?' and movie_title = 'Meet the Parents';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Dad, we can''t see the movie!', 'The Simpsons Movie', 2007, 'Comedy', '2000s', 'Lisa Simpson', 'Yeardley Smith', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Dad, we can''t see the movie!' and movie_title = 'The Simpsons Movie'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Dad, we can''t see the movie!' and movie_title = 'The Simpsons Movie';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Here, we''ll use this knife to pry the other one out!', 'Talladega Nights: The Ballad of Ricky Bobby', 2006, 'Comedy', '2000s', 'Lucius Washington', 'Michael Clarke Duncan', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Here, we''ll use this knife to pry the other one out!' and movie_title = 'Talladega Nights: The Ballad of Ricky Bobby'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Here, we''ll use this knife to pry the other one out!' and movie_title = 'Talladega Nights: The Ballad of Ricky Bobby';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'So, Coach. I was thinking about the music for our routine.', 'Blades of Glory', 2007, 'Comedy', '2000s', 'Jimmy MacElroy', 'Jon Heder', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'So, Coach. I was thinking about the music for our routine.' and movie_title = 'Blades of Glory'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'So, Coach. I was thinking about the music for our routine.' and movie_title = 'Blades of Glory';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Get a mop, and escort all civilian personnel from this site immediately.', 'Men in Black II', 2002, 'Comedy', '2000s', 'Agent K', 'Tommy Lee Jones', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Get a mop, and escort all civilian personnel from this site immediately.' and movie_title = 'Men in Black II'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Get a mop, and escort all civilian personnel from this site immediately.' and movie_title = 'Men in Black II';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Whenever you are ready to cook your own food, you''re more than welcome to it.', 'Little Miss Sunshine', 2006, 'Comedy', '2000s', 'Richard', 'Greg Kinnear', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Whenever you are ready to cook your own food, you''re more than welcome to it.' and movie_title = 'Little Miss Sunshine'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Whenever you are ready to cook your own food, you''re more than welcome to it.' and movie_title = 'Little Miss Sunshine';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I race in Herbie, or I don''t race at all.', 'Herbie: Fully Loaded', 2005, 'Comedy', '2000s', 'Maggie Peyton', 'Lindsay Lohan', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I race in Herbie, or I don''t race at all.' and movie_title = 'Herbie: Fully Loaded'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I race in Herbie, or I don''t race at all.' and movie_title = 'Herbie: Fully Loaded';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'That was yesterday. Today you''re just the bitch who broke my heart and cut up my mother''s wedding dress.', '27 Dresses', 2008, 'Comedy', '2000s', 'Jane Nichols', 'Katherine Heigl', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'That was yesterday. Today you''re just the bitch who broke my heart and cut up my mother''s wedding dress.' and movie_title = '27 Dresses'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'That was yesterday. Today you''re just the bitch who broke my heart and cut up my mother''s wedding dress.' and movie_title = '27 Dresses';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Then go to someplace where it''s painful and sad.', 'Marley & Me', 2008, 'Comedy', '2000s', 'Arnie Klein', 'Alan Arkin', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Then go to someplace where it''s painful and sad.' and movie_title = 'Marley & Me'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Then go to someplace where it''s painful and sad.' and movie_title = 'Marley & Me';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'It''s time for me to boom-boom with the bridesmaids, Finch-fucker. ''Cause I''m gonna hang out with my wang out, and I''m gonna rock out with my cock out.', 'American Wedding', 2003, 'Comedy', '2000s', 'Steve Stifler', 'Seann William Scott', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'It''s time for me to boom-boom with the bridesmaids, Finch-fucker. ''Cause I''m gonna hang out with my wang out, and I''m gonna rock out with my cock out.' and movie_title = 'American Wedding'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'It''s time for me to boom-boom with the bridesmaids, Finch-fucker. ''Cause I''m gonna hang out with my wang out, and I''m gonna rock out with my cock out.' and movie_title = 'American Wedding';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''m not going into the toilet! I''m going into show business!', 'The Producers', 2005, 'Comedy', '2000s', 'Leo Bloom', 'Matthew Broderick', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''m not going into the toilet! I''m going into show business!' and movie_title = 'The Producers'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I''m not going into the toilet! I''m going into show business!' and movie_title = 'The Producers';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'The sky is falling! The sky is falling!', 'Chicken Little', 2005, 'Comedy', '2000s', 'Chicken Little', 'Zach Braff', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'The sky is falling! The sky is falling!' and movie_title = 'Chicken Little'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'The sky is falling! The sky is falling!' and movie_title = 'Chicken Little';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I don''t think he likes me. He didn''t fall for any of my tricks.', 'The House Bunny', 2008, 'Comedy', '2000s', 'Shelley Darlington', 'Anna Faris', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I don''t think he likes me. He didn''t fall for any of my tricks.' and movie_title = 'The House Bunny'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I don''t think he likes me. He didn''t fall for any of my tricks.' and movie_title = 'The House Bunny';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'My wife and I wanted a child, but she couldn''t get pregnant. Neither could I.', 'Scary Movie 3', 2003, 'Comedy', '2000s', 'The Architect', 'George Carlin', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'My wife and I wanted a child, but she couldn''t get pregnant. Neither could I.' and movie_title = 'Scary Movie 3'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'My wife and I wanted a child, but she couldn''t get pregnant. Neither could I.' and movie_title = 'Scary Movie 3';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well, we''re big fans of your records too. We like to think that Hard Day''s Night is our Guilty As Charged.', 'Walk Hard: The Dewey Cox Story', 2007, 'Comedy', '2000s', 'Paul McCartney', 'Jack Black', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well, we''re big fans of your records too. We like to think that Hard Day''s Night is our Guilty As Charged.' and movie_title = 'Walk Hard: The Dewey Cox Story'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Well, we''re big fans of your records too. We like to think that Hard Day''s Night is our Guilty As Charged.' and movie_title = 'Walk Hard: The Dewey Cox Story';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Et ton costume est complètement ridicule!', 'The Incredibles', 2004, 'Comedy', '2000s', 'Bomb Voyage', 'Dominique Louis', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Et ton costume est complètement ridicule!' and movie_title = 'The Incredibles'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Et ton costume est complètement ridicule!' and movie_title = 'The Incredibles';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'All right, my son: I could''ve had it away with this cracking Julie, my old China.', 'Austin Powers in Goldmember', 2002, 'Comedy', '2000s', 'Nigel Powers', 'Michael Caine', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'All right, my son: I could''ve had it away with this cracking Julie, my old China.' and movie_title = 'Austin Powers in Goldmember'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'All right, my son: I could''ve had it away with this cracking Julie, my old China.' and movie_title = 'Austin Powers in Goldmember';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'This is the type of girl Warner wants to marry. This is what I need to become to be serious.', 'Legally Blonde', 2001, 'Comedy', '2000s', 'Elle Woods', 'Reese Witherspoon', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'This is the type of girl Warner wants to marry. This is what I need to become to be serious.' and movie_title = 'Legally Blonde'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'This is the type of girl Warner wants to marry. This is what I need to become to be serious.' and movie_title = 'Legally Blonde';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Let''s not make this harder than it already is.', 'The Royal Tenenbaums', 2001, 'Comedy', '2000s', 'Eli Cash', 'Owen Wilson', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Let''s not make this harder than it already is.' and movie_title = 'The Royal Tenenbaums'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Let''s not make this harder than it already is.' and movie_title = 'The Royal Tenenbaums';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Twenty-five years. That''s, uh, well it''s impressive.', 'Lost in Translation', 2003, 'Comedy', '2000s', 'Charlotte', 'Scarlett Johansson', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Twenty-five years. That''s, uh, well it''s impressive.' and movie_title = 'Lost in Translation'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Twenty-five years. That''s, uh, well it''s impressive.' and movie_title = 'Lost in Translation';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Bitch! I will kick the bulimia out of your ass!', 'Bringing Down the House', 2003, 'Comedy', '2000s', 'Charlene Morton', 'Queen Latifah', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Bitch! I will kick the bulimia out of your ass!' and movie_title = 'Bringing Down the House'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Bitch! I will kick the bulimia out of your ass!' and movie_title = 'Bringing Down the House';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I don''t know. I have a hard time imagining Audrey Hepburn getting buttered up to Funky Cold Medina.', 'You, Me and Dupree', 2006, 'Comedy', '2000s', 'Molly Thompson-Peterson', 'Kate Hudson', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I don''t know. I have a hard time imagining Audrey Hepburn getting buttered up to Funky Cold Medina.' and movie_title = 'You, Me and Dupree'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I don''t know. I have a hard time imagining Audrey Hepburn getting buttered up to Funky Cold Medina.' and movie_title = 'You, Me and Dupree';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Look, I don''t even know what I''m supposed to say to you.', 'Knocked Up', 2007, 'Comedy', '2000s', 'Pete', 'Paul Rudd', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Look, I don''t even know what I''m supposed to say to you.' and movie_title = 'Knocked Up'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Look, I don''t even know what I''m supposed to say to you.' and movie_title = 'Knocked Up';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'But I thought we agreed we''d go by the name Team Super-cool.', 'Shrek the Third', 2007, 'Comedy', '2000s', 'Pinocchio', 'Cody Cameron', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'But I thought we agreed we''d go by the name Team Super-cool.' and movie_title = 'Shrek the Third'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'But I thought we agreed we''d go by the name Team Super-cool.' and movie_title = 'Shrek the Third';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'It probably would of worked, if you hadn''t been married.', 'It''s Complicated', 2009, 'Comedy', '2000s', 'Jane Adler', 'Meryl Streep', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'It probably would of worked, if you hadn''t been married.' and movie_title = 'It''s Complicated'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'It probably would of worked, if you hadn''t been married.' and movie_title = 'It''s Complicated';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, so you can''t go to Vegas, but she can fuck a bellhop on a Carnival Cruise Line?', 'The Hangover', 2009, 'Comedy', '2000s', 'Phil Wenneck', 'Bradley Cooper', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, so you can''t go to Vegas, but she can fuck a bellhop on a Carnival Cruise Line?' and movie_title = 'The Hangover'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Oh, so you can''t go to Vegas, but she can fuck a bellhop on a Carnival Cruise Line?' and movie_title = 'The Hangover';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'And then, and then um, and then um, and then nothin'' else cause I''m done ordering, okay?', 'Dude, Where''s My Car?', 2000, 'Comedy', '2000s', 'Jesse Montgomery', 'Ashton Kutcher', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'And then, and then um, and then um, and then nothin'' else cause I''m done ordering, okay?' and movie_title = 'Dude, Where''s My Car?'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'And then, and then um, and then um, and then nothin'' else cause I''m done ordering, okay?' and movie_title = 'Dude, Where''s My Car?';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I want to go out with her, OK. I''d like her to be my girlfriend, here I said it.', 'About a Boy', 2002, 'Comedy', '2000s', 'Will', 'Hugh Grant', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I want to go out with her, OK. I''d like her to be my girlfriend, here I said it.' and movie_title = 'About a Boy'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I want to go out with her, OK. I''d like her to be my girlfriend, here I said it.' and movie_title = 'About a Boy';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, yeah, it''s Sarah Marshall from Crime Scene. People are excited that she''s here.', 'Forgetting Sarah Marshall', 2008, 'Comedy', '2000s', 'Rachel Jansen', 'Mila Kunis', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, yeah, it''s Sarah Marshall from Crime Scene. People are excited that she''s here.' and movie_title = 'Forgetting Sarah Marshall'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Oh, yeah, it''s Sarah Marshall from Crime Scene. People are excited that she''s here.' and movie_title = 'Forgetting Sarah Marshall';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I just shoved a trumpet in your ass. Aren''t instruments fun?', 'American Pie 2', 2001, 'Comedy', '2000s', 'Michelle Flaherty', 'Alyson Hannigan', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I just shoved a trumpet in your ass. Aren''t instruments fun?' and movie_title = 'American Pie 2'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I just shoved a trumpet in your ass. Aren''t instruments fun?' and movie_title = 'American Pie 2';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Seems like everyone else have the same talents except for me.', 'Elf', 2003, 'Comedy', '2000s', 'Buddy', 'Will Ferrell', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Seems like everyone else have the same talents except for me.' and movie_title = 'Elf'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Seems like everyone else have the same talents except for me.' and movie_title = 'Elf';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I am not a boner machine!', 'Semi-Pro', 2008, 'Comedy', '2000s', 'Dick Pepperfield', 'Andrew Daly', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I am not a boner machine!' and movie_title = 'Semi-Pro'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I am not a boner machine!' and movie_title = 'Semi-Pro';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I am trying to give you the cliff notes on how to live life in this world.', 'Almost Famous', 2000, 'Comedy', '2000s', 'Elaine Miller', 'Frances McDormand', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I am trying to give you the cliff notes on how to live life in this world.' and movie_title = 'Almost Famous'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I am trying to give you the cliff notes on how to live life in this world.' and movie_title = 'Almost Famous';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, yeah, the incisor. You don''t wanna forget that.', 'Monster House', 2006, 'Comedy', '2000s', 'Mrs. Walters', 'Catherine O''Hara', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, yeah, the incisor. You don''t wanna forget that.' and movie_title = 'Monster House'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Oh, yeah, the incisor. You don''t wanna forget that.' and movie_title = 'Monster House';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Look, there is woman in car. Can we follow her, get her and maybe have sexy time with her?', 'Borat', 2006, 'Comedy', '2000s', 'Borat Sagdiyev', 'Sacha Baron Cohen', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Look, there is woman in car. Can we follow her, get her and maybe have sexy time with her?' and movie_title = 'Borat'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Look, there is woman in car. Can we follow her, get her and maybe have sexy time with her?' and movie_title = 'Borat';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Are you one of these guys that tries to one-up everybody else''s story?', 'Zombieland', 2009, 'Comedy', '2000s', 'Columbus', 'Jesse Eisenberg', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Are you one of these guys that tries to one-up everybody else''s story?' and movie_title = 'Zombieland'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Are you one of these guys that tries to one-up everybody else''s story?' and movie_title = 'Zombieland';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well, Jules the funny thing about my back is that it''s located on my cock.', 'Superbad', 2007, 'Comedy', '2000s', 'Seth', 'Jonah Hill', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well, Jules the funny thing about my back is that it''s located on my cock.' and movie_title = 'Superbad'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Well, Jules the funny thing about my back is that it''s located on my cock.' and movie_title = 'Superbad';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Honey, I know I''m your best friend, but the slip-dress is a little ''97... unless it''s retro.', '13 Going on 30', 2004, 'Comedy', '2000s', 'Lucy Wyman', 'Judy Greer', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Honey, I know I''m your best friend, but the slip-dress is a little ''97... unless it''s retro.' and movie_title = '13 Going on 30'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Honey, I know I''m your best friend, but the slip-dress is a little ''97... unless it''s retro.' and movie_title = '13 Going on 30';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yeah, there''s like a boat-load of gangs at this school. This one gang kept wanting me to join ''cause I''m pretty good with a bo staff.', 'Napoleon Dynamite', 2004, 'Comedy', '2000s', 'Napoleon Dynamite', 'Jon Heder', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yeah, there''s like a boat-load of gangs at this school. This one gang kept wanting me to join ''cause I''m pretty good with a bo staff.' and movie_title = 'Napoleon Dynamite'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Yeah, there''s like a boat-load of gangs at this school. This one gang kept wanting me to join ''cause I''m pretty good with a bo staff.' and movie_title = 'Napoleon Dynamite';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You can''t kneel down in the middle of a highway and live to talk about it, son.', 'Bruce Almighty', 2003, 'Comedy', '2000s', 'God', 'Morgan Freeman', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You can''t kneel down in the middle of a highway and live to talk about it, son.' and movie_title = 'Bruce Almighty'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'You can''t kneel down in the middle of a highway and live to talk about it, son.' and movie_title = 'Bruce Almighty';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, honey, he was trying to save his pet. I mean, what if it was Jinxy who got flushed into a toilet?', 'Meet the Fockers', 2004, 'Comedy', '2000s', 'Dina Byrnes', 'Blythe Danner', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, honey, he was trying to save his pet. I mean, what if it was Jinxy who got flushed into a toilet?' and movie_title = 'Meet the Fockers'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Oh, honey, he was trying to save his pet. I mean, what if it was Jinxy who got flushed into a toilet?' and movie_title = 'Meet the Fockers';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I don''t believe you people!', 'Tropic Thunder', 2008, 'Comedy', '2000s', 'Tugg Speedman', 'Ben Stiller', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I don''t believe you people!' and movie_title = 'Tropic Thunder'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I don''t believe you people!' and movie_title = 'Tropic Thunder';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Your golf ball hit the cart, bounced back and hit ya in the head. It was freakin'' hilarious.', '50 First Dates', 2004, 'Comedy', '2000s', 'Ula', 'Rob Schneider', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Your golf ball hit the cart, bounced back and hit ya in the head. It was freakin'' hilarious.' and movie_title = '50 First Dates'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Your golf ball hit the cart, bounced back and hit ya in the head. It was freakin'' hilarious.' and movie_title = '50 First Dates';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'No. Can we stay a couple more minutes, please?', 'Along Came Polly', 2004, 'Comedy', '2000s', 'Reuben Feffer', 'Ben Stiller', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'No. Can we stay a couple more minutes, please?' and movie_title = 'Along Came Polly'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'No. Can we stay a couple more minutes, please?' and movie_title = 'Along Came Polly';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Today''s forecast: dark and cloudy, with chance of drive-by.', 'The 40-Year-Old Virgin', 2005, 'Comedy', '2000s', 'Haziz', 'Shelly Malil', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Today''s forecast: dark and cloudy, with chance of drive-by.' and movie_title = 'The 40-Year-Old Virgin'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Today''s forecast: dark and cloudy, with chance of drive-by.' and movie_title = 'The 40-Year-Old Virgin';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Time to take my pill... There was a guy in the bathroom who''s really hot.', 'Get Smart', 2008, 'Comedy', '2000s', 'Maxwell Smart', 'Steve Carell', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Time to take my pill... There was a guy in the bathroom who''s really hot.' and movie_title = 'Get Smart'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Time to take my pill... There was a guy in the bathroom who''s really hot.' and movie_title = 'Get Smart';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Or maybe they''ll, like, totally shit and be really, really mad and not let you graduate or go to Cabo for Spring Break.', 'Juno', 2007, 'Comedy', '2000s', 'Leah', 'Olivia Thirlby', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Or maybe they''ll, like, totally shit and be really, really mad and not let you graduate or go to Cabo for Spring Break.' and movie_title = 'Juno'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Or maybe they''ll, like, totally shit and be really, really mad and not let you graduate or go to Cabo for Spring Break.' and movie_title = 'Juno';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'He said we wouldn''t get it. He said we wouldn''t get the treasure we seek on account of our obstacles.', 'O Brother, Where Art Thou?', 2000, 'Comedy', '2000s', 'Pete', 'John Turturro', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'He said we wouldn''t get it. He said we wouldn''t get the treasure we seek on account of our obstacles.' and movie_title = 'O Brother, Where Art Thou?'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'He said we wouldn''t get it. He said we wouldn''t get the treasure we seek on account of our obstacles.' and movie_title = 'O Brother, Where Art Thou?';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Sarah, turn off your phone and tell me exactly how long you''ve been working for us.', 'Love Actually', 2003, 'Comedy', '2000s', 'Harry', 'Alan Rickman', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Sarah, turn off your phone and tell me exactly how long you''ve been working for us.' and movie_title = 'Love Actually'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Sarah, turn off your phone and tell me exactly how long you''ve been working for us.' and movie_title = 'Love Actually';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Hey, could you keep it down? I''m trying to sleep here.', 'Open Season', 2006, 'Comedy', '2000s', 'Elliot the Deer', 'Ashton Kutcher', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Hey, could you keep it down? I''m trying to sleep here.' and movie_title = 'Open Season'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Hey, could you keep it down? I''m trying to sleep here.' and movie_title = 'Open Season';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Uh, Earth to Meekus, duh, okay, I knew that!', 'Zoolander', 2001, 'Comedy', '2000s', 'Brint', 'Alexandre Manning', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Uh, Earth to Meekus, duh, okay, I knew that!' and movie_title = 'Zoolander'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Uh, Earth to Meekus, duh, okay, I knew that!' and movie_title = 'Zoolander';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Be grateful, Juan Pablo. Today is especially delicious.', 'Nacho Libre', 2006, 'Comedy', '2000s', 'Nacho', 'Jack Black', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Be grateful, Juan Pablo. Today is especially delicious.' and movie_title = 'Nacho Libre'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Be grateful, Juan Pablo. Today is especially delicious.' and movie_title = 'Nacho Libre';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I promise not to interfere in your lives all the time.', 'Meet the Parents', 2000, 'Comedy', '2000s', 'Jack Tiberius Byrnes', 'Robert De Niro', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I promise not to interfere in your lives all the time.' and movie_title = 'Meet the Parents'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I promise not to interfere in your lives all the time.' and movie_title = 'Meet the Parents';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You didn''t bring my pants!', 'The Simpsons Movie', 2007, 'Comedy', '2000s', 'Bart Simpson', 'Nancy Cartwright', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You didn''t bring my pants!' and movie_title = 'The Simpsons Movie'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'You didn''t bring my pants!' and movie_title = 'The Simpsons Movie';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Shut those mutts up before I cook ''em and eat ''em!', 'Talladega Nights: The Ballad of Ricky Bobby', 2006, 'Comedy', '2000s', 'Texas Ranger Bobby', 'Grayson Russell', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Shut those mutts up before I cook ''em and eat ''em!' and movie_title = 'Talladega Nights: The Ballad of Ricky Bobby'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Shut those mutts up before I cook ''em and eat ''em!' and movie_title = 'Talladega Nights: The Ballad of Ricky Bobby';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I see you still look like a 15-year-old girl but not hot.', 'Blades of Glory', 2007, 'Comedy', '2000s', 'Chazz Michael Michaels', 'Will Ferrell', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I see you still look like a 15-year-old girl but not hot.' and movie_title = 'Blades of Glory'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I see you still look like a 15-year-old girl but not hot.' and movie_title = 'Blades of Glory';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Actually, it came wit a black dude, but he kept gettin'' pulled over.', 'Men in Black II', 2002, 'Comedy', '2000s', 'Agent J', 'Will Smith', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Actually, it came wit a black dude, but he kept gettin'' pulled over.' and movie_title = 'Men in Black II'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Actually, it came wit a black dude, but he kept gettin'' pulled over.' and movie_title = 'Men in Black II';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, hey, Olive. Wow, you''re getting big, almost like a real person.', 'Little Miss Sunshine', 2006, 'Comedy', '2000s', 'Frank', 'Steve Carell', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, hey, Olive. Wow, you''re getting big, almost like a real person.' and movie_title = 'Little Miss Sunshine'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Oh, hey, Olive. Wow, you''re getting big, almost like a real person.' and movie_title = 'Little Miss Sunshine';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You would rather hang out with Italian models than come with me to my awesome work party?', '27 Dresses', 2008, 'Comedy', '2000s', 'Jane Nichols', 'Katherine Heigl', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You would rather hang out with Italian models than come with me to my awesome work party?' and movie_title = '27 Dresses'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'You would rather hang out with Italian models than come with me to my awesome work party?' and movie_title = '27 Dresses';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'That''s pretty, why don''t you put it there?', 'Marley & Me', 2008, 'Comedy', '2000s', 'Johnny "John" Grogan', 'Owen Wilson', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'That''s pretty, why don''t you put it there?' and movie_title = 'Marley & Me'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'That''s pretty, why don''t you put it there?' and movie_title = 'Marley & Me';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Wow, Steve Stifler just gave a rose to a girl and meant it. This is huge; it''s like, monkeys learning to use tools for the first time.', 'American Wedding', 2003, 'Comedy', '2000s', 'Michelle Flaherty', 'Alyson Hannigan', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Wow, Steve Stifler just gave a rose to a girl and meant it. This is huge; it''s like, monkeys learning to use tools for the first time.' and movie_title = 'American Wedding'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Wow, Steve Stifler just gave a rose to a girl and meant it. This is huge; it''s like, monkeys learning to use tools for the first time.' and movie_title = 'American Wedding';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Broadway! I haven''t been zis happy since we crushed Poland!', 'The Producers', 2005, 'Comedy', '2000s', 'Franz Liebkind', 'Will Ferrell', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Broadway! I haven''t been zis happy since we crushed Poland!' and movie_title = 'The Producers'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Broadway! I haven''t been zis happy since we crushed Poland!' and movie_title = 'The Producers';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Piece of the sky. It''s okay, everyone!', 'Chicken Little', 2005, 'Comedy', '2000s', 'Buck Cluck', 'Greg Berg', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Piece of the sky. It''s okay, everyone!' and movie_title = 'Chicken Little'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Piece of the sky. It''s okay, everyone!' and movie_title = 'Chicken Little';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'That''s so sweet. How long have you guys been going out?', 'The House Bunny', 2008, 'Comedy', '2000s', 'Shelley Darlington', 'Anna Faris', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'That''s so sweet. How long have you guys been going out?' and movie_title = 'The House Bunny'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'That''s so sweet. How long have you guys been going out?' and movie_title = 'The House Bunny';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'These men died for their country; send flowers to their bitches and hos.', 'Scary Movie 3', 2003, 'Comedy', '2000s', 'President Harris', 'Leslie Nielsen', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'These men died for their country; send flowers to their bitches and hos.' and movie_title = 'Scary Movie 3'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'These men died for their country; send flowers to their bitches and hos.' and movie_title = 'Scary Movie 3';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'And as Ringo Starr, I''m not so interested in meditation. I just like to have fun.', 'Walk Hard: The Dewey Cox Story', 2007, 'Comedy', '2000s', 'Ringo Starr', 'Jason Schwartzman', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'And as Ringo Starr, I''m not so interested in meditation. I just like to have fun.' and movie_title = 'Walk Hard: The Dewey Cox Story'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'And as Ringo Starr, I''m not so interested in meditation. I just like to have fun.' and movie_title = 'Walk Hard: The Dewey Cox Story';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, the mask! You still got the mask.', 'The Incredibles', 2004, 'Comedy', '2000s', 'Lucius Best', 'Samuel L. Jackson', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, the mask! You still got the mask.' and movie_title = 'The Incredibles'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Oh, the mask! You still got the mask.' and movie_title = 'The Incredibles';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I took a Viagra and it got stuck in my throat. I''ve had a stiff neck for hours.', 'Austin Powers in Goldmember', 2002, 'Comedy', '2000s', 'Nigel Powers', 'Michael Caine', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I took a Viagra and it got stuck in my throat. I''ve had a stiff neck for hours.' and movie_title = 'Austin Powers in Goldmember'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I took a Viagra and it got stuck in my throat. I''ve had a stiff neck for hours.' and movie_title = 'Austin Powers in Goldmember';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Elle, if I''m gonna be a senator by the time I''m 30, I need to marry a Jackie, not a Marilyn.', 'Legally Blonde', 2001, 'Comedy', '2000s', 'Warner Huntington III', 'Matthew Davis', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Elle, if I''m gonna be a senator by the time I''m 30, I need to marry a Jackie, not a Marilyn.' and movie_title = 'Legally Blonde'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Elle, if I''m gonna be a senator by the time I''m 30, I need to marry a Jackie, not a Marilyn.' and movie_title = 'Legally Blonde';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'OK, I''m not in love with you any more either.', 'The Royal Tenenbaums', 2001, 'Comedy', '2000s', 'Margot Tenenbaum', 'Gwyneth Paltrow', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'OK, I''m not in love with you any more either.' and movie_title = 'The Royal Tenenbaums'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'OK, I''m not in love with you any more either.' and movie_title = 'The Royal Tenenbaums';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'John, John. You are my favorite photographer.', 'Lost in Translation', 2003, 'Comedy', '2000s', 'Kelly', 'Anna Faris', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'John, John. You are my favorite photographer.' and movie_title = 'Lost in Translation'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'John, John. You are my favorite photographer.' and movie_title = 'Lost in Translation';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well, whatever it is, the taste is explosive!', 'Bringing Down the House', 2003, 'Comedy', '2000s', 'Peter Sanderson', 'Steve Martin', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well, whatever it is, the taste is explosive!' and movie_title = 'Bringing Down the House'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Well, whatever it is, the taste is explosive!' and movie_title = 'Bringing Down the House';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'What''s with this Roman Holiday obsession? Your favorite movie is Fletch.', 'You, Me and Dupree', 2006, 'Comedy', '2000s', 'Carl Peterson', 'Matt Dillon', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'What''s with this Roman Holiday obsession? Your favorite movie is Fletch.' and movie_title = 'You, Me and Dupree'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'What''s with this Roman Holiday obsession? Your favorite movie is Fletch.' and movie_title = 'You, Me and Dupree';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I can''t believe you did this. You messed everything up.', 'Knocked Up', 2007, 'Comedy', '2000s', 'Jonah', 'Jonah Hill', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I can''t believe you did this. You messed everything up.' and movie_title = 'Knocked Up'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I can''t believe you did this. You messed everything up.' and movie_title = 'Knocked Up';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'And fortunately you''ll have the royal food tasters.', 'Shrek the Third', 2007, 'Comedy', '2000s', 'Puss in Boots', 'Antonio Banderas', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'And fortunately you''ll have the royal food tasters.' and movie_title = 'Shrek the Third'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'And fortunately you''ll have the royal food tasters.' and movie_title = 'Shrek the Third';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'And what''s with the big guy? Is it because I''m fat?', 'It''s Complicated', 2009, 'Comedy', '2000s', 'Jake Adler', 'Alec Baldwin', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'And what''s with the big guy? Is it because I''m fat?' and movie_title = 'It''s Complicated'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'And what''s with the big guy? Is it because I''m fat?' and movie_title = 'It''s Complicated';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'The man purse. You actually gonna wear that, or you guys just fuckin'' with me?', 'The Hangover', 2009, 'Comedy', '2000s', 'Phil Wenneck', 'Bradley Cooper', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'The man purse. You actually gonna wear that, or you guys just fuckin'' with me?' and movie_title = 'The Hangover'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'The man purse. You actually gonna wear that, or you guys just fuckin'' with me?' and movie_title = 'The Hangover';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I refuse to let us go down in history as the dudes who destroyed the universe.', 'Dude, Where''s My Car?', 2000, 'Comedy', '2000s', 'Jesse Montgomery', 'Ashton Kutcher', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I refuse to let us go down in history as the dudes who destroyed the universe.' and movie_title = 'Dude, Where''s My Car?'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I refuse to let us go down in history as the dudes who destroyed the universe.' and movie_title = 'Dude, Where''s My Car?';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'The crying in the morning thing, the depression. Let''s get that fixed.', 'About a Boy', 2002, 'Comedy', '2000s', 'Will', 'Hugh Grant', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'The crying in the morning thing, the depression. Let''s get that fixed.' and movie_title = 'About a Boy'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'The crying in the morning thing, the depression. Let''s get that fixed.' and movie_title = 'About a Boy';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, I was gonna listen to your CD, but then I just went on living my life.', 'Forgetting Sarah Marshall', 2008, 'Comedy', '2000s', 'Aldous Snow', 'Russell Brand', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, I was gonna listen to your CD, but then I just went on living my life.' and movie_title = 'Forgetting Sarah Marshall'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Oh, I was gonna listen to your CD, but then I just went on living my life.' and movie_title = 'Forgetting Sarah Marshall';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Okay, pretend I''m a hot girl. Now what do you want to do?', 'American Pie 2', 2001, 'Comedy', '2000s', 'Michelle Flaherty', 'Alyson Hannigan', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Okay, pretend I''m a hot girl. Now what do you want to do?' and movie_title = 'American Pie 2'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Okay, pretend I''m a hot girl. Now what do you want to do?' and movie_title = 'American Pie 2';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'So, I hear you''re going on a little journey to the big city.', 'Elf', 2003, 'Comedy', '2000s', 'Santa Claus', 'Edward Asner', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'So, I hear you''re going on a little journey to the big city.' and movie_title = 'Elf'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'So, I hear you''re going on a little journey to the big city.' and movie_title = 'Elf';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well, he sat on the bench, right? I mean, if you watch a porn movie, doesn''t mean you got laid.', 'Semi-Pro', 2008, 'Comedy', '2000s', 'Lou Redwood', 'Will Arnett', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well, he sat on the bench, right? I mean, if you watch a porn movie, doesn''t mean you got laid.' and movie_title = 'Semi-Pro'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Well, he sat on the bench, right? I mean, if you watch a porn movie, doesn''t mean you got laid.' and movie_title = 'Semi-Pro';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yes, it is poetry about drugs and promiscuous sex. Honey, they''re on pot.', 'Almost Famous', 2000, 'Comedy', '2000s', 'Elaine Miller', 'Frances McDormand', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yes, it is poetry about drugs and promiscuous sex. Honey, they''re on pot.' and movie_title = 'Almost Famous'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Yes, it is poetry about drugs and promiscuous sex. Honey, they''re on pot.' and movie_title = 'Almost Famous';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Bye-bye, baby. Tell him you love him dear, please.', 'Monster House', 2006, 'Comedy', '2000s', 'Mrs. Walters', 'Catherine O''Hara', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Bye-bye, baby. Tell him you love him dear, please.' and movie_title = 'Monster House'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Bye-bye, baby. Tell him you love him dear, please.' and movie_title = 'Monster House';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I want to say I very sorry how they treat you at this house.', 'Borat', 2006, 'Comedy', '2000s', 'Borat Sagdiyev', 'Sacha Baron Cohen', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I want to say I very sorry how they treat you at this house.' and movie_title = 'Borat'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I want to say I very sorry how they treat you at this house.' and movie_title = 'Borat';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Finally got to first base. Not bad for that scrawny little spit-fuck.', 'Zombieland', 2009, 'Comedy', '2000s', 'Tallahassee', 'Woody Harrelson', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Finally got to first base. Not bad for that scrawny little spit-fuck.' and movie_title = 'Zombieland'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Finally got to first base. Not bad for that scrawny little spit-fuck.' and movie_title = 'Zombieland';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yeah, but it doesn''t actually show dick going IN, which is a huge concern.', 'Superbad', 2007, 'Comedy', '2000s', 'Seth', 'Jonah Hill', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yeah, but it doesn''t actually show dick going IN, which is a huge concern.' and movie_title = 'Superbad'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Yeah, but it doesn''t actually show dick going IN, which is a huge concern.' and movie_title = 'Superbad';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You don''t always get the dream house, but you get awfully close, you know?', '13 Going on 30', 2004, 'Comedy', '2000s', 'Matt Flamhaff', 'Mark Ruffalo', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You don''t always get the dream house, but you get awfully close, you know?' and movie_title = '13 Going on 30'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'You don''t always get the dream house, but you get awfully close, you know?' and movie_title = '13 Going on 30';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Sorry I''m late. I just got done taming a wild honeymoon stallion for you guys.', 'Napoleon Dynamite', 2004, 'Comedy', '2000s', 'Napoleon Dynamite', 'Jon Heder', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Sorry I''m late. I just got done taming a wild honeymoon stallion for you guys.' and movie_title = 'Napoleon Dynamite'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Sorry I''m late. I just got done taming a wild honeymoon stallion for you guys.' and movie_title = 'Napoleon Dynamite';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Lord, feed the hungry and bring peace to all of mankind. How''s that?', 'Bruce Almighty', 2003, 'Comedy', '2000s', 'Bruce Nolan', 'Jim Carrey', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Lord, feed the hungry and bring peace to all of mankind. How''s that?' and movie_title = 'Bruce Almighty'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Lord, feed the hungry and bring peace to all of mankind. How''s that?' and movie_title = 'Bruce Almighty';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Greg, a man reaches a certain age when he realizes what''s truly important. Do you know what that is?', 'Meet the Fockers', 2004, 'Comedy', '2000s', 'Jack Byrnes', 'Robert De Niro', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Greg, a man reaches a certain age when he realizes what''s truly important. Do you know what that is?' and movie_title = 'Meet the Fockers'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Greg, a man reaches a certain age when he realizes what''s truly important. Do you know what that is?' and movie_title = 'Meet the Fockers';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Writers lie all the time!', 'Tropic Thunder', 2008, 'Comedy', '2000s', 'John "Four Leaf" Tayback', 'Nick Nolte', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Writers lie all the time!' and movie_title = 'Tropic Thunder'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Writers lie all the time!' and movie_title = 'Tropic Thunder';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Thith ith from Nick and Thue. They thend their betht witheth for a thafe trip.', '50 First Dates', 2004, 'Comedy', '2000s', 'Doug Whitmore', 'Sean Astin', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Thith ith from Nick and Thue. They thend their betht witheth for a thafe trip.' and movie_title = '50 First Dates'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Thith ith from Nick and Thue. They thend their betht witheth for a thafe trip.' and movie_title = '50 First Dates';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'It''s like zee story of zee heeppo.', 'Along Came Polly', 2004, 'Comedy', '2000s', 'Claude', 'Hank Azaria', '{"funny"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'It''s like zee story of zee heeppo.' and movie_title = 'Along Came Polly'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'It''s like zee story of zee heeppo.' and movie_title = 'Along Came Polly';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Tell me, when your son is born, is he already on parole?', 'The 40-Year-Old Virgin', 2005, 'Comedy', '2000s', 'Mooj', 'Gerry Bednob', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Tell me, when your son is born, is he already on parole?' and movie_title = 'The 40-Year-Old Virgin'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Tell me, when your son is born, is he already on parole?' and movie_title = 'The 40-Year-Old Virgin';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'It''s not over Max, I''ll take that briefcase.', 'Get Smart', 2008, 'Comedy', '2000s', 'Agent 23', 'Dwayne Johnson', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'It''s not over Max, I''ll take that briefcase.' and movie_title = 'Get Smart'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'It''s not over Max, I''ll take that briefcase.' and movie_title = 'Get Smart';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well, I was just asking; it seemed plausible enough, given your record of generally being the worst human in existence.', 'Juno', 2007, 'Comedy', '2000s', 'Bren MacGuff', 'Allison Janney', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well, I was just asking; it seemed plausible enough, given your record of generally being the worst human in existence.' and movie_title = 'Juno'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Well, I was just asking; it seemed plausible enough, given your record of generally being the worst human in existence.' and movie_title = 'Juno';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'The preacher said all my sins is washed away, including that Piggly Wiggly I knocked over in Yazoo.', 'O Brother, Where Art Thou?', 2000, 'Comedy', '2000s', 'Delmar O'' Donnell', 'Tim Blake Nelson', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'The preacher said all my sins is washed away, including that Piggly Wiggly I knocked over in Yazoo.' and movie_title = 'O Brother, Where Art Thou?'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'The preacher said all my sins is washed away, including that Piggly Wiggly I knocked over in Yazoo.' and movie_title = 'O Brother, Where Art Thou?';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'That''s where you''re wrong. American girls would dig me with my cute British accent.', 'Love Actually', 2003, 'Comedy', '2000s', 'Colin Frissell', 'Kris Marshall', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'That''s where you''re wrong. American girls would dig me with my cute British accent.' and movie_title = 'Love Actually'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'That''s where you''re wrong. American girls would dig me with my cute British accent.' and movie_title = 'Love Actually';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'And he''s a good dancer. We''re going to be in a show.', 'Open Season', 2006, 'Comedy', '2000s', 'Elliot the Deer', 'Ashton Kutcher', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'And he''s a good dancer. We''re going to be in a show.' and movie_title = 'Open Season'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'And he''s a good dancer. We''re going to be in a show.' and movie_title = 'Open Season';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Lee Harvey Oswald was not a male model!', 'Zoolander', 2001, 'Comedy', '2000s', 'Matilda Jeffries', 'Christine Taylor', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Lee Harvey Oswald was not a male model!' and movie_title = 'Zoolander'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Lee Harvey Oswald was not a male model!' and movie_title = 'Zoolander';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I don''t see them. They should be coming back.', 'Nacho Libre', 2006, 'Comedy', '2000s', 'Nacho', 'Jack Black', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I don''t see them. They should be coming back.' and movie_title = 'Nacho Libre'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I don''t see them. They should be coming back.' and movie_title = 'Nacho Libre';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, honey, why don''t you read Greg your poem?', 'Meet the Parents', 2000, 'Comedy', '2000s', 'Dina Byrnes', 'Blythe Danner', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, honey, why don''t you read Greg your poem?' and movie_title = 'Meet the Parents'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Oh, honey, why don''t you read Greg your poem?' and movie_title = 'Meet the Parents';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well, I hate going. Why can''t I worship the Lord in my own way, like praying like hell on my deathbed?', 'The Simpsons Movie', 2007, 'Comedy', '2000s', 'Homer Simpson', 'Dan Castellaneta', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well, I hate going. Why can''t I worship the Lord in my own way, like praying like hell on my deathbed?' and movie_title = 'The Simpsons Movie'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Well, I hate going. Why can''t I worship the Lord in my own way, like praying like hell on my deathbed?' and movie_title = 'The Simpsons Movie';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Chip, I''m gonna come at you like a spider monkey!', 'Talladega Nights: The Ballad of Ricky Bobby', 2006, 'Comedy', '2000s', 'Texas Ranger Bobby', 'Grayson Russell', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Chip, I''m gonna come at you like a spider monkey!' and movie_title = 'Talladega Nights: The Ballad of Ricky Bobby'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Chip, I''m gonna come at you like a spider monkey!' and movie_title = 'Talladega Nights: The Ballad of Ricky Bobby';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I don''t share shit. The night is a very dark time for me.', 'Blades of Glory', 2007, 'Comedy', '2000s', 'Chazz Michael Michaels', 'Will Ferrell', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I don''t share shit. The night is a very dark time for me.' and movie_title = 'Blades of Glory'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I don''t share shit. The night is a very dark time for me.' and movie_title = 'Blades of Glory';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I never worked in a funeral home. Somethin'' I can do for you, Slick?', 'Men in Black II', 2002, 'Comedy', '2000s', 'Agent K', 'Tommy Lee Jones', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I never worked in a funeral home. Somethin'' I can do for you, Slick?' and movie_title = 'Men in Black II'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I never worked in a funeral home. Somethin'' I can do for you, Slick?' and movie_title = 'Men in Black II';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Is that Nietzsche? You don''t speak because of Friedrich Nietzsche?', 'Little Miss Sunshine', 2006, 'Comedy', '2000s', 'Frank', 'Steve Carell', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Is that Nietzsche? You don''t speak because of Friedrich Nietzsche?' and movie_title = 'Little Miss Sunshine'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Is that Nietzsche? You don''t speak because of Friedrich Nietzsche?' and movie_title = 'Little Miss Sunshine';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I feel like I just found out my favorite love song was written about a sandwich.', '27 Dresses', 2008, 'Comedy', '2000s', 'Jane Nichols', 'Katherine Heigl', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I feel like I just found out my favorite love song was written about a sandwich.' and movie_title = '27 Dresses'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I feel like I just found out my favorite love song was written about a sandwich.' and movie_title = '27 Dresses';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'My dick looks like a corn dog and I''ve got cake all over my balls. Hey Finch, you want this for here or to go?', 'American Wedding', 2003, 'Comedy', '2000s', 'Steve Stifler', 'Seann William Scott', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'My dick looks like a corn dog and I''ve got cake all over my balls. Hey Finch, you want this for here or to go?' and movie_title = 'American Wedding'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'My dick looks like a corn dog and I''ve got cake all over my balls. Hey Finch, you want this for here or to go?' and movie_title = 'American Wedding';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Stop moving! How can I shoot you if you keep moving?!', 'The Producers', 2005, 'Comedy', '2000s', 'Franz Liebkind', 'Will Ferrell', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Stop moving! How can I shoot you if you keep moving?!' and movie_title = 'The Producers'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Stop moving! How can I shoot you if you keep moving?!' and movie_title = 'The Producers';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Pump it up! Pump it, pump it, pump it!', 'Chicken Little', 2005, 'Comedy', '2000s', 'Foxy Loxy', 'Amy Sedaris', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Pump it up! Pump it, pump it, pump it!' and movie_title = 'Chicken Little'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Pump it up! Pump it, pump it, pump it!' and movie_title = 'Chicken Little';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Kindness is just love with its work boots on.', 'The House Bunny', 2008, 'Comedy', '2000s', 'Shelley Darlington', 'Anna Faris', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Kindness is just love with its work boots on.' and movie_title = 'The House Bunny'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Kindness is just love with its work boots on.' and movie_title = 'The House Bunny';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'But what if we stopped living over here, and started living over there?', 'Scary Movie 3', 2003, 'Comedy', '2000s', 'Mahalik', 'Anthony Anderson', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'But what if we stopped living over here, and started living over there?' and movie_title = 'Scary Movie 3'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'But what if we stopped living over here, and started living over there?' and movie_title = 'Scary Movie 3';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I think I might adjourn to another dimension, take some LSD. You care to join me?', 'Walk Hard: The Dewey Cox Story', 2007, 'Comedy', '2000s', 'Ringo Starr', 'Jason Schwartzman', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I think I might adjourn to another dimension, take some LSD. You care to join me?' and movie_title = 'Walk Hard: The Dewey Cox Story'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'I think I might adjourn to another dimension, take some LSD. You care to join me?' and movie_title = 'Walk Hard: The Dewey Cox Story';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Too late! 15 years too late.', 'The Incredibles', 2004, 'Comedy', '2000s', 'Syndrome', 'Jason Lee', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Too late! 15 years too late.' and movie_title = 'The Incredibles'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Too late! 15 years too late.' and movie_title = 'The Incredibles';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'And that''s the way, uh huh, uh huh, I like it. KC and the Sunshine Band.', 'Austin Powers in Goldmember', 2002, 'Comedy', '2000s', 'Goldmember', 'John Travolta', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'And that''s the way, uh huh, uh huh, I like it. KC and the Sunshine Band.' and movie_title = 'Austin Powers in Goldmember'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'And that''s the way, uh huh, uh huh, I like it. KC and the Sunshine Band.' and movie_title = 'Austin Powers in Goldmember';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Do you think she just woke up one morning and said, ''I think I''ll go to law school today''?', 'Legally Blonde', 2001, 'Comedy', '2000s', 'Professor Callahan', 'Victor Garber', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Do you think she just woke up one morning and said, ''I think I''ll go to law school today''?' and movie_title = 'Legally Blonde'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Do you think she just woke up one morning and said, ''I think I''ll go to law school today''?' and movie_title = 'Legally Blonde';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'We might have to do something about that too.', 'The Royal Tenenbaums', 2001, 'Comedy', '2000s', 'Chas Tenenbaum', 'Ben Stiller', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'We might have to do something about that too.' and movie_title = 'The Royal Tenenbaums'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'We might have to do something about that too.' and movie_title = 'The Royal Tenenbaums';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'For relaxing times, make it Suntory time.', 'Lost in Translation', 2003, 'Comedy', '2000s', 'Bob Harris', 'Bill Murray', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'For relaxing times, make it Suntory time.' and movie_title = 'Lost in Translation'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'For relaxing times, make it Suntory time.' and movie_title = 'Lost in Translation';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Ashley! Who are you doing here?', 'Bringing Down the House', 2003, 'Comedy', '2000s', 'Peter Sanderson', 'Steve Martin', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Ashley! Who are you doing here?' and movie_title = 'Bringing Down the House'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Ashley! Who are you doing here?' and movie_title = 'Bringing Down the House';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Everyone''s asleep and here''s lonely old Dupree wailing away on himself.', 'You, Me and Dupree', 2006, 'Comedy', '2000s', 'Randolph "Randy" Dupree', 'Owen Wilson', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Everyone''s asleep and here''s lonely old Dupree wailing away on himself.' and movie_title = 'You, Me and Dupree'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2000s'
+where quote_text = 'Everyone''s asleep and here''s lonely old Dupree wailing away on himself.' and movie_title = 'You, Me and Dupree';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'The thing is Rex, I have a lot of work I need to get through.', 'Ted', 2012, 'Comedy', '2010s', 'Lori Collins', 'Mila Kunis', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'The thing is Rex, I have a lot of work I need to get through.' and movie_title = 'Ted'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'The thing is Rex, I have a lot of work I need to get through.' and movie_title = 'Ted';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Just so you know, mom, I''m about to do something that''s very very big, very important! When you hear about it, you''re going to be very proud!', 'Despicable Me', 2010, 'Comedy', '2010s', 'Gru', 'Steve Carell', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Just so you know, mom, I''m about to do something that''s very very big, very important! When you hear about it, you''re going to be very proud!' and movie_title = 'Despicable Me'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Just so you know, mom, I''m about to do something that''s very very big, very important! When you hear about it, you''re going to be very proud!' and movie_title = 'Despicable Me';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'What''s up, Randy, is that your loser arsehole, wife-killing buddy boy here was beating the shit out of Bruce!', 'Once Upon a Time in Hollywood', 2019, 'Comedy', '2010s', 'Janet Miller', 'Zoë Bell', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'What''s up, Randy, is that your loser arsehole, wife-killing buddy boy here was beating the shit out of Bruce!' and movie_title = 'Once Upon a Time in Hollywood'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'What''s up, Randy, is that your loser arsehole, wife-killing buddy boy here was beating the shit out of Bruce!' and movie_title = 'Once Upon a Time in Hollywood';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Hey, kids, reel it in! You''re only supposed to make Mom and Dad miserable.', 'Hotel Transylvania', 2012, 'Comedy', '2010s', 'Wayne the Werewolf', 'Steve Buscemi', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Hey, kids, reel it in! You''re only supposed to make Mom and Dad miserable.' and movie_title = 'Hotel Transylvania'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Hey, kids, reel it in! You''re only supposed to make Mom and Dad miserable.' and movie_title = 'Hotel Transylvania';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Hey there Mildred! You didn''t happen to pay a visit to the dentist today, did you?', 'Three Billboards Outside Ebbing, Missouri', 2017, 'Comedy', '2010s', 'William ''Bill'' Willoughby', 'Woody Harrelson', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Hey there Mildred! You didn''t happen to pay a visit to the dentist today, did you?' and movie_title = 'Three Billboards Outside Ebbing, Missouri'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Hey there Mildred! You didn''t happen to pay a visit to the dentist today, did you?' and movie_title = 'Three Billboards Outside Ebbing, Missouri';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Amy, do you know how many girls are gonna be up your vagina next year? Every time I come visit you, you''re gonna be scissoring a different girl.', 'Booksmart', 2019, 'Comedy', '2010s', 'Molly Davidson', 'Beanie Feldstein', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Amy, do you know how many girls are gonna be up your vagina next year? Every time I come visit you, you''re gonna be scissoring a different girl.' and movie_title = 'Booksmart'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Amy, do you know how many girls are gonna be up your vagina next year? Every time I come visit you, you''re gonna be scissoring a different girl.' and movie_title = 'Booksmart';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh my gosh! How do you know Mike Shiner?', 'Birdman', 2014, 'Comedy', '2010s', 'Jake', 'Zach Galifianakis', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh my gosh! How do you know Mike Shiner?' and movie_title = 'Birdman'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Oh my gosh! How do you know Mike Shiner?' and movie_title = 'Birdman';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I do not. If I were a man, I would ravish you!', 'The Favourite', 2018, 'Comedy', '2010s', 'Abigail Hill', 'Emma Stone', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I do not. If I were a man, I would ravish you!' and movie_title = 'The Favourite'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'I do not. If I were a man, I would ravish you!' and movie_title = 'The Favourite';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh! Did you drive a spike through his nuts?', 'Bad Moms', 2016, 'Comedy', '2010s', 'Carla Dunkler', 'Kathryn Hahn', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh! Did you drive a spike through his nuts?' and movie_title = 'Bad Moms'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Oh! Did you drive a spike through his nuts?' and movie_title = 'Bad Moms';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'What are you talking about, you gave me the sign!', 'The World''s End', 2013, 'Comedy', '2010s', 'Gary King', 'Simon Pegg', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'What are you talking about, you gave me the sign!' and movie_title = 'The World''s End'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'What are you talking about, you gave me the sign!' and movie_title = 'The World''s End';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''m JACKED! I''M JACKED TO THE TITS!', 'The Big Short', 2015, 'Comedy', '2010s', 'Jared Vennett', 'Ryan Gosling', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''m JACKED! I''M JACKED TO THE TITS!' and movie_title = 'The Big Short'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'I''m JACKED! I''M JACKED TO THE TITS!' and movie_title = 'The Big Short';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Don''t make such a big deal! Just get another one.', 'American Hustle', 2013, 'Comedy', '2010s', 'Rosalyn Rosenfeld', 'Jennifer Lawrence', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Don''t make such a big deal! Just get another one.' and movie_title = 'American Hustle'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Don''t make such a big deal! Just get another one.' and movie_title = 'American Hustle';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I never knew the son of a bitch even wanted to be a millionaire! He should have thought about that years ago and worked for it!', 'Nebraska', 2013, 'Comedy', '2010s', 'Kate Grant', 'June Squibb', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I never knew the son of a bitch even wanted to be a millionaire! He should have thought about that years ago and worked for it!' and movie_title = 'Nebraska'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'I never knew the son of a bitch even wanted to be a millionaire! He should have thought about that years ago and worked for it!' and movie_title = 'Nebraska';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'If I learn you ever once laid a finger on my mother''s body, living or dead, I swear to God, I''ll cut your throat! You hear me?', 'The Grand Budapest Hotel', 2014, 'Comedy', '2010s', 'Dmitri Desgoffe und Taxis', 'Adrien Brody', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'If I learn you ever once laid a finger on my mother''s body, living or dead, I swear to God, I''ll cut your throat! You hear me?' and movie_title = 'The Grand Budapest Hotel'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'If I learn you ever once laid a finger on my mother''s body, living or dead, I swear to God, I''ll cut your throat! You hear me?' and movie_title = 'The Grand Budapest Hotel';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'When we first met, you had no idea who I was, who my family were. You didn''t care!', 'Crazy Rich Asians', 2018, 'Comedy', '2010s', 'Nicholas "Nick" Young', 'Henry Golding', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'When we first met, you had no idea who I was, who my family were. You didn''t care!' and movie_title = 'Crazy Rich Asians'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'When we first met, you had no idea who I was, who my family were. You didn''t care!' and movie_title = 'Crazy Rich Asians';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Think about what I''m saying. Are you sure you''re ready for this?', 'Moonrise Kingdom', 2012, 'Comedy', '2010s', 'Cousin Ben', 'Jason Schwartzman', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Think about what I''m saying. Are you sure you''re ready for this?' and movie_title = 'Moonrise Kingdom'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Think about what I''m saying. Are you sure you''re ready for this?' and movie_title = 'Moonrise Kingdom';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'That''s when the King pulled out a pump-action Mossberg shotgun!', 'Daddy''s Home', 2015, 'Comedy', '2010s', 'Dusty Mayron', 'Mark Wahlberg', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'That''s when the King pulled out a pump-action Mossberg shotgun!' and movie_title = 'Daddy''s Home'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'That''s when the King pulled out a pump-action Mossberg shotgun!' and movie_title = 'Daddy''s Home';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Tony! I''m sorry about last night.', 'Green Book', 2018, 'Comedy', '2010s', '"Doc" Don Shirley', 'Mahershala Ali', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Tony! I''m sorry about last night.' and movie_title = 'Green Book'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Tony! I''m sorry about last night.' and movie_title = 'Green Book';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'My name''s Alan and I bought a giraffe! Oh, my life is perfect!', 'The Hangover Part III', 2013, 'Comedy', '2010s', 'Alan Garner', 'Zach Galifianakis', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'My name''s Alan and I bought a giraffe! Oh, my life is perfect!' and movie_title = 'The Hangover Part III'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'My name''s Alan and I bought a giraffe! Oh, my life is perfect!' and movie_title = 'The Hangover Part III';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You know what''s great about hitting rock bottom? There''s only one way to go, and that''s up!', 'Sing', 2016, 'Comedy', '2010s', 'Buster Moon', 'Matthew McConaughey', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You know what''s great about hitting rock bottom? There''s only one way to go, and that''s up!' and movie_title = 'Sing'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'You know what''s great about hitting rock bottom? There''s only one way to go, and that''s up!' and movie_title = 'Sing';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yes, I am! I want your big move!', 'Crazy, Stupid, Love', 2011, 'Comedy', '2010s', 'Hannah Weaver', 'Emma Stone', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yes, I am! I want your big move!' and movie_title = 'Crazy, Stupid, Love'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Yes, I am! I want your big move!' and movie_title = 'Crazy, Stupid, Love';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You are the husband they never had! You are that dreamboat guy that never came along!', 'Magic Mike', 2012, 'Comedy', '2010s', 'Dallas', 'Matthew McConaughey', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You are the husband they never had! You are that dreamboat guy that never came along!' and movie_title = 'Magic Mike'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'You are the husband they never had! You are that dreamboat guy that never came along!' and movie_title = 'Magic Mike';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'We are Sex Bob-Omb and we are here to make you think about death and get sad and stuff!', 'Scott Pilgrim vs. the World', 2010, 'Comedy', '2010s', 'Scott Pilgrim', 'Michael Cera', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'We are Sex Bob-Omb and we are here to make you think about death and get sad and stuff!' and movie_title = 'Scott Pilgrim vs. the World'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'We are Sex Bob-Omb and we are here to make you think about death and get sad and stuff!' and movie_title = 'Scott Pilgrim vs. the World';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'First, it''s the falls; then, she is piercing her trunk and the other next thing you know, she is addicted to berries!', 'Ice Age: Continental Drift', 2012, 'Comedy', '2010s', 'Manny', 'Ray Romano', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'First, it''s the falls; then, she is piercing her trunk and the other next thing you know, she is addicted to berries!' and movie_title = 'Ice Age: Continental Drift'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'First, it''s the falls; then, she is piercing her trunk and the other next thing you know, she is addicted to berries!' and movie_title = 'Ice Age: Continental Drift';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Listen, if your mother had had the abortion, we wouldn''t have to sit through this stupid assembly!', 'Lady Bird', 2017, 'Comedy', '2010s', 'Christine ''Lady Bird'' McPherson', 'Saoirse Ronan', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Listen, if your mother had had the abortion, we wouldn''t have to sit through this stupid assembly!' and movie_title = 'Lady Bird'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Listen, if your mother had had the abortion, we wouldn''t have to sit through this stupid assembly!' and movie_title = 'Lady Bird';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Cannot believe I trusted you! I explicitly told you, do not touch the drone!', 'Good Boys', 2019, 'Comedy', '2010s', 'Mr. Newman', 'Will Forte', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Cannot believe I trusted you! I explicitly told you, do not touch the drone!' and movie_title = 'Good Boys'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Cannot believe I trusted you! I explicitly told you, do not touch the drone!' and movie_title = 'Good Boys';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Okay. Phase One: We break into the casino, grab the penguins, and get them to take us back to New York in the Monkey-Powered Super Plane!', 'Madagascar 3: Europe''s Most Wanted', 2012, 'Comedy', '2010s', 'Alex', 'Ben Stiller', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Okay. Phase One: We break into the casino, grab the penguins, and get them to take us back to New York in the Monkey-Powered Super Plane!' and movie_title = 'Madagascar 3: Europe''s Most Wanted'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Okay. Phase One: We break into the casino, grab the penguins, and get them to take us back to New York in the Monkey-Powered Super Plane!' and movie_title = 'Madagascar 3: Europe''s Most Wanted';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Just think, our whole family packed together on a long slow trip across country! We''ll tell stories, we''ll laugh, We''ll become closer as a family!', 'The Croods', 2013, 'Comedy', '2010s', 'Grug Crood', 'Nicolas Cage', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Just think, our whole family packed together on a long slow trip across country! We''ll tell stories, we''ll laugh, We''ll become closer as a family!' and movie_title = 'The Croods'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Just think, our whole family packed together on a long slow trip across country! We''ll tell stories, we''ll laugh, We''ll become closer as a family!' and movie_title = 'The Croods';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You wouldn''t even be with her if it wasn''t for us!', 'The Hangover Part II', 2011, 'Comedy', '2010s', 'Phil Wenneck', 'Bradley Cooper', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You wouldn''t even be with her if it wasn''t for us!' and movie_title = 'The Hangover Part II'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'You wouldn''t even be with her if it wasn''t for us!' and movie_title = 'The Hangover Part II';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I really have to stop buying into this bullshit Hollywood cliche of true love. Shut up, Katherine Heigl, you stupid, little liar!', 'Friends with Benefits', 2011, 'Comedy', '2010s', 'Jamie Rellis', 'Mila Kunis', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I really have to stop buying into this bullshit Hollywood cliche of true love. Shut up, Katherine Heigl, you stupid, little liar!' and movie_title = 'Friends with Benefits'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'I really have to stop buying into this bullshit Hollywood cliche of true love. Shut up, Katherine Heigl, you stupid, little liar!' and movie_title = 'Friends with Benefits';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You''re really doing it, aren''t ya? You''re shitting in the street!', 'Bridesmaids', 2011, 'Comedy', '2010s', 'Annie Walker', 'Kristen Wiig', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You''re really doing it, aren''t ya? You''re shitting in the street!' and movie_title = 'Bridesmaids'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'You''re really doing it, aren''t ya? You''re shitting in the street!' and movie_title = 'Bridesmaids';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yeah, right! I like that!', 'Vice', 2018, 'Comedy', '2010s', 'George W. Bush', 'Sam Rockwell', '{"funny","sarcastic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yeah, right! I like that!' and movie_title = 'Vice'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Yeah, right! I like that!' and movie_title = 'Vice';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Easy, easy, easy, put that down!', 'The Campaign', 2012, 'Comedy', '2010s', 'Mitch Wilson', 'Jason Sudeikis', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Easy, easy, easy, put that down!' and movie_title = 'The Campaign'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Easy, easy, easy, put that down!' and movie_title = 'The Campaign';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Behold the Underminer! I am always beneath you, but nothing is beneath me!', 'Incredibles 2', 2018, 'Comedy', '2010s', 'The Underminer', 'John Ratzenberger', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Behold the Underminer! I am always beneath you, but nothing is beneath me!' and movie_title = 'Incredibles 2'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Behold the Underminer! I am always beneath you, but nothing is beneath me!' and movie_title = 'Incredibles 2';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'We don''t start dialing at 9:30, because our clients are already answering the phone! Three, two, one, LET''S FUCK!', 'The Wolf of Wall Street', 2013, 'Comedy', '2010s', 'Mark Hanna', 'Matthew McConaughey', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'We don''t start dialing at 9:30, because our clients are already answering the phone! Three, two, one, LET''S FUCK!' and movie_title = 'The Wolf of Wall Street'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'We don''t start dialing at 9:30, because our clients are already answering the phone! Three, two, one, LET''S FUCK!' and movie_title = 'The Wolf of Wall Street';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'She said she got diagnosed with active tuberculosis and she was practically shouting over the phone, so upset she could barely control herself!', 'Parasite', 2019, 'Comedy', '2010s', 'Kim Ki-taek', 'Song Kang-ho', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'She said she got diagnosed with active tuberculosis and she was practically shouting over the phone, so upset she could barely control herself!' and movie_title = 'Parasite'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'She said she got diagnosed with active tuberculosis and she was practically shouting over the phone, so upset she could barely control herself!' and movie_title = 'Parasite';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'What''s that thing on your head? Looks like my grandmother''s boobies!', 'Hotel Transylvania 2', 2015, 'Comedy', '2010s', 'Vlad Dracula', 'Mel Brooks', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'What''s that thing on your head? Looks like my grandmother''s boobies!' and movie_title = 'Hotel Transylvania 2'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'What''s that thing on your head? Looks like my grandmother''s boobies!' and movie_title = 'Hotel Transylvania 2';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'YOU are NOT even a woman!', 'No Strings Attached', 2011, 'Comedy', '2010s', 'Patrice', 'Greta Gerwig', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'YOU are NOT even a woman!' and movie_title = 'No Strings Attached'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'YOU are NOT even a woman!' and movie_title = 'No Strings Attached';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I don''t know yet! Can you make it next Sunday?', 'Silver Linings Playbook', 2012, 'Comedy', '2010s', 'Ronnie', 'John Ortiz', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I don''t know yet! Can you make it next Sunday?' and movie_title = 'Silver Linings Playbook'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'I don''t know yet! Can you make it next Sunday?' and movie_title = 'Silver Linings Playbook';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'If you think you can just show up and take our top prize spots, you''re wrong!', 'Toy Story 4', 2019, 'Comedy', '2010s', 'Bunny', '{{w|Jordan Peele}}', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'If you think you can just show up and take our top prize spots, you''re wrong!' and movie_title = 'Toy Story 4'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'If you think you can just show up and take our top prize spots, you''re wrong!' and movie_title = 'Toy Story 4';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Dear God, dear Lord, tell me you didn''t marry and have children with him!', 'Easy A', 2010, 'Comedy', '2010s', 'Olive Penderghast', 'Emma Stone', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Dear God, dear Lord, tell me you didn''t marry and have children with him!' and movie_title = 'Easy A'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Dear God, dear Lord, tell me you didn''t marry and have children with him!' and movie_title = 'Easy A';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'But I can give you love and rocking horses, and dancing.', 'Ted', 2012, 'Comedy', '2010s', 'Donny', 'Giovanni Ribisi', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'But I can give you love and rocking horses, and dancing.' and movie_title = 'Ted'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'But I can give you love and rocking horses, and dancing.' and movie_title = 'Ted';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Look at that fluffy unicorn! He is so fluffy, I''m not going to die!', 'Despicable Me', 2010, 'Comedy', '2010s', 'Agnes', 'Elsie Fisher', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Look at that fluffy unicorn! He is so fluffy, I''m not going to die!' and movie_title = 'Despicable Me'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Look at that fluffy unicorn! He is so fluffy, I''m not going to die!' and movie_title = 'Despicable Me';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I could be one pool party away from starring in a Polanski movie!', 'Once Upon a Time in Hollywood', 2019, 'Comedy', '2010s', 'Rick Dalton', 'Leonardo DiCaprio', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I could be one pool party away from starring in a Polanski movie!' and movie_title = 'Once Upon a Time in Hollywood'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'I could be one pool party away from starring in a Polanski movie!' and movie_title = 'Once Upon a Time in Hollywood';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'This is the most incredible thing I have ever seen!', 'Hotel Transylvania', 2012, 'Comedy', '2010s', 'Mavis Dracula', 'Selena Gomez', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'This is the most incredible thing I have ever seen!' and movie_title = 'Hotel Transylvania'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'This is the most incredible thing I have ever seen!' and movie_title = 'Hotel Transylvania';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Hey there! You know who threw that can?', 'Three Billboards Outside Ebbing, Missouri', 2017, 'Comedy', '2010s', 'Mildred Hayes', 'Frances McDormand', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Hey there! You know who threw that can?' and movie_title = 'Three Billboards Outside Ebbing, Missouri'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Hey there! You know who threw that can?' and movie_title = 'Three Billboards Outside Ebbing, Missouri';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Excuse me, ma''am, are you judging other people''s sexual preferences? ''Cause you fuck a panda every night.', 'Booksmart', 2019, 'Comedy', '2010s', 'Molly Davidson', 'Beanie Feldstein', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Excuse me, ma''am, are you judging other people''s sexual preferences? ''Cause you fuck a panda every night.' and movie_title = 'Booksmart'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Excuse me, ma''am, are you judging other people''s sexual preferences? ''Cause you fuck a panda every night.' and movie_title = 'Booksmart';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'And if we cancel the first preview, the press is gonna smell blood, and we can''t afford to lose any more money at all.', 'Birdman', 2014, 'Comedy', '2010s', 'Jake', 'Zach Galifianakis', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'And if we cancel the first preview, the press is gonna smell blood, and we can''t afford to lose any more money at all.' and movie_title = 'Birdman'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'And if we cancel the first preview, the press is gonna smell blood, and we can''t afford to lose any more money at all.' and movie_title = 'Birdman';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Obviously you have chosen to keep the particulars of your dismissal from me. I shall leave a gap in the conversation for you to remedy that.', 'The Favourite', 2018, 'Comedy', '2010s', 'Sidney Godolphin', 'James Smith', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Obviously you have chosen to keep the particulars of your dismissal from me. I shall leave a gap in the conversation for you to remedy that.' and movie_title = 'The Favourite'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Obviously you have chosen to keep the particulars of your dismissal from me. I shall leave a gap in the conversation for you to remedy that.' and movie_title = 'The Favourite';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Thanks, Mom. You''re the best mom ever!', 'Bad Moms', 2016, 'Comedy', '2010s', 'Jane Mitchell', 'Oona Laurence', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Thanks, Mom. You''re the best mom ever!' and movie_title = 'Bad Moms'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Thanks, Mom. You''re the best mom ever!' and movie_title = 'Bad Moms';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'And we''re back! Just like the five musketeers!', 'The World''s End', 2013, 'Comedy', '2010s', 'Gary King', 'Simon Pegg', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'And we''re back! Just like the five musketeers!' and movie_title = 'The World''s End'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'And we''re back! Just like the five musketeers!' and movie_title = 'The World''s End';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'The NSA has a $52-billion budget and the ability to monitor tens of millions of calls a second. You think they''re not using it?', 'The Big Short', 2015, 'Comedy', '2010s', 'Ben Rickert', 'Brad Pitt', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'The NSA has a $52-billion budget and the ability to monitor tens of millions of calls a second. You think they''re not using it?' and movie_title = 'The Big Short'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'The NSA has a $52-billion budget and the ability to monitor tens of millions of calls a second. You think they''re not using it?' and movie_title = 'The Big Short';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Life is ridiculous. And you know that I would never say anything bad about your father in front of you, but your father is a sick son-of-a-bitch.', 'American Hustle', 2013, 'Comedy', '2010s', 'Rosalyn Rosenfeld', 'Jennifer Lawrence', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Life is ridiculous. And you know that I would never say anything bad about your father in front of you, but your father is a sick son-of-a-bitch.' and movie_title = 'American Hustle'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Life is ridiculous. And you know that I would never say anything bad about your father in front of you, but your father is a sick son-of-a-bitch.' and movie_title = 'American Hustle';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I ain''t fiddlin'' with no cow titties. I''m a city girl!', 'Nebraska', 2013, 'Comedy', '2010s', 'Kate Grant', 'June Squibb', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I ain''t fiddlin'' with no cow titties. I''m a city girl!' and movie_title = 'Nebraska'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'I ain''t fiddlin'' with no cow titties. I''m a city girl!' and movie_title = 'Nebraska';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I was the official witness in Madame D''s presence to the creation of a second will to be executed only in the event of her death by murder.', 'The Grand Budapest Hotel', 2014, 'Comedy', '2010s', 'Serge X.', 'Mathieu Amalric', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I was the official witness in Madame D''s presence to the creation of a second will to be executed only in the event of her death by murder.' and movie_title = 'The Grand Budapest Hotel'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'I was the official witness in Madame D''s presence to the creation of a second will to be executed only in the event of her death by murder.' and movie_title = 'The Grand Budapest Hotel';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Don''t make this harder than it already is!', 'Crazy Rich Asians', 2018, 'Comedy', '2010s', 'Rachel Chu', 'Constance Wu', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Don''t make this harder than it already is!' and movie_title = 'Crazy Rich Asians'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Don''t make this harder than it already is!' and movie_title = 'Crazy Rich Asians';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You think you mean it, in this moment. You''re trying to hurt me.', 'Moonrise Kingdom', 2012, 'Comedy', '2010s', 'Laura Bishop', 'Frances McDormand', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You think you mean it, in this moment. You''re trying to hurt me.' and movie_title = 'Moonrise Kingdom'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'You think you mean it, in this moment. You''re trying to hurt me.' and movie_title = 'Moonrise Kingdom';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'The step-king has had enough of the king''s BULLSHIT!', 'Daddy''s Home', 2015, 'Comedy', '2010s', 'Brad Whitaker', 'Will Ferrell', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'The step-king has had enough of the king''s BULLSHIT!' and movie_title = 'Daddy''s Home'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'The step-king has had enough of the king''s BULLSHIT!' and movie_title = 'Daddy''s Home';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You were only thinking about yourself back there because you know if I miss a show it''d come out of your pocketbook.', 'Green Book', 2018, 'Comedy', '2010s', '"Doc" Don Shirley', 'Mahershala Ali', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You were only thinking about yourself back there because you know if I miss a show it''d come out of your pocketbook.' and movie_title = 'Green Book'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'You were only thinking about yourself back there because you know if I miss a show it''d come out of your pocketbook.' and movie_title = 'Green Book';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Motherfucker! My bad, I am color blind.', 'The Hangover Part III', 2013, 'Comedy', '2010s', 'Leslie Chow', 'Ken Jeong', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Motherfucker! My bad, I am color blind.' and movie_title = 'The Hangover Part III'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Motherfucker! My bad, I am color blind.' and movie_title = 'The Hangover Part III';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Real talent from real life! That''s what audiences want, and I''m going to give it to them!', 'Sing', 2016, 'Comedy', '2010s', 'Buster Moon', 'Matthew McConaughey', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Real talent from real life! That''s what audiences want, and I''m going to give it to them!' and movie_title = 'Sing'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Real talent from real life! That''s what audiences want, and I''m going to give it to them!' and movie_title = 'Sing';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, I do. We are gonna bang!', 'Crazy, Stupid, Love', 2011, 'Comedy', '2010s', 'Hannah Weaver', 'Emma Stone', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, I do. We are gonna bang!' and movie_title = 'Crazy, Stupid, Love'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Oh, I do. We are gonna bang!' and movie_title = 'Crazy, Stupid, Love';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Will you welcome to the stage, the one, the only... Magic Mike!', 'Magic Mike', 2012, 'Comedy', '2010s', 'Dallas', 'Matthew McConaughey', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Will you welcome to the stage, the one, the only... Magic Mike!' and movie_title = 'Magic Mike'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Will you welcome to the stage, the one, the only... Magic Mike!' and movie_title = 'Magic Mike';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'No, it''s just that you have this really convenient subspace highway running through your head that I like to use. It''s, like, 3 miles in 15 seconds.', 'Scott Pilgrim vs. the World', 2010, 'Comedy', '2010s', 'Ramona Victoria Flowers', 'Mary Elizabeth Winstead', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'No, it''s just that you have this really convenient subspace highway running through your head that I like to use. It''s, like, 3 miles in 15 seconds.' and movie_title = 'Scott Pilgrim vs. the World'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'No, it''s just that you have this really convenient subspace highway running through your head that I like to use. It''s, like, 3 miles in 15 seconds.' and movie_title = 'Scott Pilgrim vs. the World';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'But, we fought dinosaurs in the Ice Age! It did not make sense, but it sure was exciting.', 'Ice Age: Continental Drift', 2012, 'Comedy', '2010s', 'Sid', 'John Leguizamo', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'But, we fought dinosaurs in the Ice Age! It did not make sense, but it sure was exciting.' and movie_title = 'Ice Age: Continental Drift'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'But, we fought dinosaurs in the Ice Age! It did not make sense, but it sure was exciting.' and movie_title = 'Ice Age: Continental Drift';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I was on top! Who the fuck is on top their first time!', 'Lady Bird', 2017, 'Comedy', '2010s', 'Christine ''Lady Bird'' McPherson', 'Saoirse Ronan', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I was on top! Who the fuck is on top their first time!' and movie_title = 'Lady Bird'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'I was on top! Who the fuck is on top their first time!' and movie_title = 'Lady Bird';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You should never call a woman a skank. You shouldn''t call a woman anything!', 'Good Boys', 2019, 'Comedy', '2010s', 'Lucas', 'Keith L. Williams', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You should never call a woman a skank. You shouldn''t call a woman anything!' and movie_title = 'Good Boys'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'You should never call a woman a skank. You shouldn''t call a woman anything!' and movie_title = 'Good Boys';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'We were stuck here in Africa, and we were all super-old and wrinkly... Well, I aged well, but the rest of you looked terrible!', 'Madagascar 3: Europe''s Most Wanted', 2012, 'Comedy', '2010s', 'Alex', 'Ben Stiller', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'We were stuck here in Africa, and we were all super-old and wrinkly... Well, I aged well, but the rest of you looked terrible!' and movie_title = 'Madagascar 3: Europe''s Most Wanted'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'We were stuck here in Africa, and we were all super-old and wrinkly... Well, I aged well, but the rest of you looked terrible!' and movie_title = 'Madagascar 3: Europe''s Most Wanted';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Since I don''t have a brain, they come into my stomach, down deep below, and then up again into my mind. Aah!', 'The Croods', 2013, 'Comedy', '2010s', 'Grug Crood', 'Nicolas Cage', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Since I don''t have a brain, they come into my stomach, down deep below, and then up again into my mind. Aah!' and movie_title = 'The Croods'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Since I don''t have a brain, they come into my stomach, down deep below, and then up again into my mind. Aah!' and movie_title = 'The Croods';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You gotta be kidding me! Fuck, he''s dead!', 'The Hangover Part II', 2011, 'Comedy', '2010s', 'Phil Wenneck', 'Bradley Cooper', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You gotta be kidding me! Fuck, he''s dead!' and movie_title = 'The Hangover Part II'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'You gotta be kidding me! Fuck, he''s dead!' and movie_title = 'The Hangover Part II';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I mean I''m the only friend you have in New York. You don''t want to complicate that!', 'Friends with Benefits', 2011, 'Comedy', '2010s', 'Jamie Rellis', 'Mila Kunis', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I mean I''m the only friend you have in New York. You don''t want to complicate that!' and movie_title = 'Friends with Benefits'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'I mean I''m the only friend you have in New York. You don''t want to complicate that!' and movie_title = 'Friends with Benefits';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'It''s coming out of me like lava!', 'Bridesmaids', 2011, 'Comedy', '2010s', 'Megan Price', 'Melissa McCarthy', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'It''s coming out of me like lava!' and movie_title = 'Bridesmaids'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'It''s coming out of me like lava!' and movie_title = 'Bridesmaids';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'So we gonna do this thing, or what? I mean, is this happening?', 'Vice', 2018, 'Comedy', '2010s', 'George W. Bush', 'Sam Rockwell', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'So we gonna do this thing, or what? I mean, is this happening?' and movie_title = 'Vice'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'So we gonna do this thing, or what? I mean, is this happening?' and movie_title = 'Vice';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'And to be honest with you, I''m pretty goddamn disappointed. I''m sorry.', 'The Campaign', 2012, 'Comedy', '2010s', 'Mitch Wilson', 'Jason Sudeikis', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'And to be honest with you, I''m pretty goddamn disappointed. I''m sorry.' and movie_title = 'The Campaign'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'And to be honest with you, I''m pretty goddamn disappointed. I''m sorry.' and movie_title = 'The Campaign';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You''re not going anywhere, you little maggoty creep!', 'Incredibles 2', 2018, 'Comedy', '2010s', 'Violet Parr', 'Sarah Vowell', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You''re not going anywhere, you little maggoty creep!' and movie_title = 'Incredibles 2'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'You''re not going anywhere, you little maggoty creep!' and movie_title = 'Incredibles 2';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Daddy''s really sorry about what he said in the other room, he didn''t mean any of it!', 'The Wolf of Wall Street', 2013, 'Comedy', '2010s', 'Jordan Belfort', 'Leonardo DiCaprio', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Daddy''s really sorry about what he said in the other room, he didn''t mean any of it!' and movie_title = 'The Wolf of Wall Street'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Daddy''s really sorry about what he said in the other room, he didn''t mean any of it!' and movie_title = 'The Wolf of Wall Street';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'What I''m trying to say is... it''s just that, your housekeeper''s voice is quite loud, you know?', 'Parasite', 2019, 'Comedy', '2010s', 'Kim Ki-taek', 'Song Kang-ho', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'What I''m trying to say is... it''s just that, your housekeeper''s voice is quite loud, you know?' and movie_title = 'Parasite'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'What I''m trying to say is... it''s just that, your housekeeper''s voice is quite loud, you know?' and movie_title = 'Parasite';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You know why you don''t know? Cebause you''re just a weak, little BOY!', 'Hotel Transylvania 2', 2015, 'Comedy', '2010s', 'Bela', '{{w|Rob Riggle}}', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You know why you don''t know? Cebause you''re just a weak, little BOY!' and movie_title = 'Hotel Transylvania 2'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'You know why you don''t know? Cebause you''re just a weak, little BOY!' and movie_title = 'Hotel Transylvania 2';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Ten years from now you will be having sex with your wife, and it''ll be in the missionary position. And one of you will be asleep.', 'No Strings Attached', 2011, 'Comedy', '2010s', 'Eli', 'Jake Johnson', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Ten years from now you will be having sex with your wife, and it''ll be in the missionary position. And one of you will be asleep.' and movie_title = 'No Strings Attached'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Ten years from now you will be having sex with your wife, and it''ll be in the missionary position. And one of you will be asleep.' and movie_title = 'No Strings Attached';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I know! I have a stupid sense of humor.', 'Silver Linings Playbook', 2012, 'Comedy', '2010s', 'Tiffany Maxwell', 'Jennifer Lawrence', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I know! I have a stupid sense of humor.' and movie_title = 'Silver Linings Playbook'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'I know! I have a stupid sense of humor.' and movie_title = 'Silver Linings Playbook';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, I''ll help you... with my foot!', 'Toy Story 4', 2019, 'Comedy', '2010s', 'Ducky', '{{w|Keegan-Michael Key}}', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, I''ll help you... with my foot!' and movie_title = 'Toy Story 4'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Oh, I''ll help you... with my foot!' and movie_title = 'Toy Story 4';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I want every detail! Now shitface!', 'Easy A', 2010, 'Comedy', '2010s', 'Rhiannon "Rhi" Abernathy', 'Alyson Michalka', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I want every detail! Now shitface!' and movie_title = 'Easy A'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'I want every detail! Now shitface!' and movie_title = 'Easy A';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Lori, I need to see you in my office.', 'Ted', 2012, 'Comedy', '2010s', 'Rex', 'Joel McHale', '{"funny"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Lori, I need to see you in my office.' and movie_title = 'Ted'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Lori, I need to see you in my office.' and movie_title = 'Ted';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yes! Mine''s shaped like a dead guy!', 'Despicable Me', 2010, 'Comedy', '2010s', 'Edith', 'Dana Gaier', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yes! Mine''s shaped like a dead guy!' and movie_title = 'Despicable Me'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Yes! Mine''s shaped like a dead guy!' and movie_title = 'Despicable Me';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Get the wardrobe off, get your shit and get fucked!', 'Once Upon a Time in Hollywood', 2019, 'Comedy', '2010s', 'Janet Miller', 'Zoë Bell', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Get the wardrobe off, get your shit and get fucked!' and movie_title = 'Once Upon a Time in Hollywood'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Get the wardrobe off, get your shit and get fucked!' and movie_title = 'Once Upon a Time in Hollywood';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Where is the snooze button?!', 'Hotel Transylvania', 2012, 'Comedy', '2010s', 'Wayne the Werewolf', 'Steve Buscemi', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Where is the snooze button?!' and movie_title = 'Hotel Transylvania'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Where is the snooze button?!' and movie_title = 'Hotel Transylvania';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Shut up! You, get over here.', 'Three Billboards Outside Ebbing, Missouri', 2017, 'Comedy', '2010s', 'Mildred Hayes', 'Frances McDormand', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Shut up! You, get over here.' and movie_title = 'Three Billboards Outside Ebbing, Missouri'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Shut up! You, get over here.' and movie_title = 'Three Billboards Outside Ebbing, Missouri';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'We missed out. We didn''t go to parties because we wanted to focus on school and get into good colleges.', 'Booksmart', 2019, 'Comedy', '2010s', 'Molly Davidson', 'Beanie Feldstein', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'We missed out. We didn''t go to parties because we wanted to focus on school and get into good colleges.' and movie_title = 'Booksmart'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'We missed out. We didn''t go to parties because we wanted to focus on school and get into good colleges.' and movie_title = 'Booksmart';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Okay, something that looks nice. You know, anything but roses, okay?', 'Birdman', 2014, 'Comedy', '2010s', 'Riggan Thomson', 'Michael Keaton', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Okay, something that looks nice. You know, anything but roses, okay?' and movie_title = 'Birdman'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Okay, something that looks nice. You know, anything but roses, okay?' and movie_title = 'Birdman';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I do not know of women and their feelings, but I know they nurse their hurts like wailing newborns.', 'The Favourite', 2018, 'Comedy', '2010s', 'Sidney Godolphin', 'James Smith', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I do not know of women and their feelings, but I know they nurse their hurts like wailing newborns.' and movie_title = 'The Favourite'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'I do not know of women and their feelings, but I know they nurse their hurts like wailing newborns.' and movie_title = 'The Favourite';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Holy fuck! Look at your mom bra!', 'Bad Moms', 2016, 'Comedy', '2010s', 'Carla Dunkler', 'Kathryn Hahn', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Holy fuck! Look at your mom bra!' and movie_title = 'Bad Moms'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Holy fuck! Look at your mom bra!' and movie_title = 'Bad Moms';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yeah, that''s why we''re going back on a Friday!', 'The World''s End', 2013, 'Comedy', '2010s', 'Gary King', 'Simon Pegg', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yeah, that''s why we''re going back on a Friday!' and movie_title = 'The World''s End'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Yeah, that''s why we''re going back on a Friday!' and movie_title = 'The World''s End';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'We''re going to wait and we''re going to wait and we''re going to wait until they feel the pain until they start to bleed.', 'The Big Short', 2015, 'Comedy', '2010s', 'Mark Baum', 'Steve Carell', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'We''re going to wait and we''re going to wait and we''re going to wait until they feel the pain until they start to bleed.' and movie_title = 'The Big Short'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'We''re going to wait and we''re going to wait and we''re going to wait until they feel the pain until they start to bleed.' and movie_title = 'The Big Short';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'The car is a total wreck, and I''m a little stiff. But I don''t want to talk about it.', 'American Hustle', 2013, 'Comedy', '2010s', 'Rosalyn Rosenfeld', 'Jennifer Lawrence', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'The car is a total wreck, and I''m a little stiff. But I don''t want to talk about it.' and movie_title = 'American Hustle'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'The car is a total wreck, and I''m a little stiff. But I don''t want to talk about it.' and movie_title = 'American Hustle';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Jesus Mom! Was the whole town trying to seduce you?', 'Nebraska', 2013, 'Comedy', '2010s', 'David Grant', 'Will Forte', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Jesus Mom! Was the whole town trying to seduce you?' and movie_title = 'Nebraska'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Jesus Mom! Was the whole town trying to seduce you?' and movie_title = 'Nebraska';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'All right, well, be that as it may, find him quick and make it snappy.', 'The Grand Budapest Hotel', 2014, 'Comedy', '2010s', 'Dmitri Desgoffe und Taxis', 'Adrien Brody', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'All right, well, be that as it may, find him quick and make it snappy.' and movie_title = 'The Grand Budapest Hotel'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'All right, well, be that as it may, find him quick and make it snappy.' and movie_title = 'The Grand Budapest Hotel';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'So, if you have all this family there, why are we staying in a hotel? Aren''t good Chinese sons supposed to stay with their parents?', 'Crazy Rich Asians', 2018, 'Comedy', '2010s', 'Rachel Chu', 'Constance Wu', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'So, if you have all this family there, why are we staying in a hotel? Aren''t good Chinese sons supposed to stay with their parents?' and movie_title = 'Crazy Rich Asians'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'So, if you have all this family there, why are we staying in a hotel? Aren''t good Chinese sons supposed to stay with their parents?' and movie_title = 'Crazy Rich Asians';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Back there, but the padre''s home with the mumps. Why do you ask?', 'Moonrise Kingdom', 2012, 'Comedy', '2010s', 'Cousin Ben', 'Jason Schwartzman', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Back there, but the padre''s home with the mumps. Why do you ask?' and movie_title = 'Moonrise Kingdom'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Back there, but the padre''s home with the mumps. Why do you ask?' and movie_title = 'Moonrise Kingdom';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Which is completely anachronistic. So if we''re gonna be doing any time period, then the Step King just happened to be wearing Kevlar body armor.', 'Daddy''s Home', 2015, 'Comedy', '2010s', 'Brad Whitaker', 'Will Ferrell', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Which is completely anachronistic. So if we''re gonna be doing any time period, then the Step King just happened to be wearing Kevlar body armor.' and movie_title = 'Daddy''s Home'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Which is completely anachronistic. So if we''re gonna be doing any time period, then the Step King just happened to be wearing Kevlar body armor.' and movie_title = 'Daddy''s Home';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'They have the itinerary. As long as they get to the show on time, I''m not worried about it, and neither should you.', 'Green Book', 2018, 'Comedy', '2010s', '"Doc" Don Shirley', 'Mahershala Ali', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'They have the itinerary. As long as they get to the show on time, I''m not worried about it, and neither should you.' and movie_title = 'Green Book'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'They have the itinerary. As long as they get to the show on time, I''m not worried about it, and neither should you.' and movie_title = 'Green Book';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'We can''t be friends anymore. When we get together, bad things happen and people get hurt.', 'The Hangover Part III', 2013, 'Comedy', '2010s', 'Alan Garner', 'Zach Galifianakis', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'We can''t be friends anymore. When we get together, bad things happen and people get hurt.' and movie_title = 'The Hangover Part III'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'We can''t be friends anymore. When we get together, bad things happen and people get hurt.' and movie_title = 'The Hangover Part III';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Get ready, cause I''m warning you. This stage is about to explode with major piggy power!', 'Sing', 2016, 'Comedy', '2010s', 'Gunter', 'Nick Kroll', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Get ready, cause I''m warning you. This stage is about to explode with major piggy power!' and movie_title = 'Sing'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Get ready, cause I''m warning you. This stage is about to explode with major piggy power!' and movie_title = 'Sing';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'All right! OK, OK, OK!', 'Crazy, Stupid, Love', 2011, 'Comedy', '2010s', 'Hannah Weaver', 'Emma Stone', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'All right! OK, OK, OK!' and movie_title = 'Crazy, Stupid, Love'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'All right! OK, OK, OK!' and movie_title = 'Crazy, Stupid, Love';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I don''t normally like blondes, I know, but she''s really cute.', 'Magic Mike', 2012, 'Comedy', '2010s', 'Joanna', 'Olivia Munn', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I don''t normally like blondes, I know, but she''s really cute.' and movie_title = 'Magic Mike'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'I don''t normally like blondes, I know, but she''s really cute.' and movie_title = 'Magic Mike';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Hi, I was thinking about asking you out, but then I realized how stupid that would be. So, do you want to go out sometime?', 'Scott Pilgrim vs. the World', 2010, 'Comedy', '2010s', 'Scott Pilgrim', 'Michael Cera', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Hi, I was thinking about asking you out, but then I realized how stupid that would be. So, do you want to go out sometime?' and movie_title = 'Scott Pilgrim vs. the World'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Hi, I was thinking about asking you out, but then I realized how stupid that would be. So, do you want to go out sometime?' and movie_title = 'Scott Pilgrim vs. the World';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You know, sometimes, it pays to weigh eleven tons! Bon voyage, Monkey-boy!', 'Ice Age: Continental Drift', 2012, 'Comedy', '2010s', 'Manny', 'Ray Romano', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You know, sometimes, it pays to weigh eleven tons! Bon voyage, Monkey-boy!' and movie_title = 'Ice Age: Continental Drift'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'You know, sometimes, it pays to weigh eleven tons! Bon voyage, Monkey-boy!' and movie_title = 'Ice Age: Continental Drift';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Different things can be sad... it''s not all war!', 'Lady Bird', 2017, 'Comedy', '2010s', 'Christine ''Lady Bird'' McPherson', 'Saoirse Ronan', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Different things can be sad... it''s not all war!' and movie_title = 'Lady Bird'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Different things can be sad... it''s not all war!' and movie_title = 'Lady Bird';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Are you mocking me?! ARE YOU MOCKING ME?!', 'Good Boys', 2019, 'Comedy', '2010s', 'Max Newman', 'Jacob Tremblay', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Are you mocking me?! ARE YOU MOCKING ME?!' and movie_title = 'Good Boys'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Are you mocking me?! ARE YOU MOCKING ME?!' and movie_title = 'Good Boys';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''d never thought I''d say this on American soil, but... the Russki''s right!', 'Madagascar 3: Europe''s Most Wanted', 2012, 'Comedy', '2010s', 'Skipper', 'Tom McGrath', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''d never thought I''d say this on American soil, but... the Russki''s right!' and movie_title = 'Madagascar 3: Europe''s Most Wanted'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'I''d never thought I''d say this on American soil, but... the Russki''s right!' and movie_title = 'Madagascar 3: Europe''s Most Wanted';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'The Sun doesn''t hurt my eyes anymore! Where do you get these great ideas?', 'The Croods', 2013, 'Comedy', '2010s', 'Thunk Crood', 'Clark Duke', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'The Sun doesn''t hurt my eyes anymore! Where do you get these great ideas?' and movie_title = 'The Croods'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'The Sun doesn''t hurt my eyes anymore! Where do you get these great ideas?' and movie_title = 'The Croods';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Stu, shut up. Stu, shut up!', 'The Hangover Part II', 2011, 'Comedy', '2010s', 'Phil Wenneck', 'Bradley Cooper', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Stu, shut up. Stu, shut up!' and movie_title = 'The Hangover Part II'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Stu, shut up. Stu, shut up!' and movie_title = 'The Hangover Part II';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''m not fucking asking you out! I swear to God!', 'Friends with Benefits', 2011, 'Comedy', '2010s', 'Dylan Harper', 'Justin Timberlake', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''m not fucking asking you out! I swear to God!' and movie_title = 'Friends with Benefits'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'I''m not fucking asking you out! I swear to God!' and movie_title = 'Friends with Benefits';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'This is so awkward. I really want you to leave, but I don''t know how to say it without sounding like a dick.', 'Bridesmaids', 2011, 'Comedy', '2010s', 'Ted', 'Jon Hamm', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'This is so awkward. I really want you to leave, but I don''t know how to say it without sounding like a dick.' and movie_title = 'Bridesmaids'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'This is so awkward. I really want you to leave, but I don''t know how to say it without sounding like a dick.' and movie_title = 'Bridesmaids';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''m having a heart attack, you idiot.', 'Vice', 2018, 'Comedy', '2010s', 'Dick Cheney', 'Christian Bale', '{"funny"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''m having a heart attack, you idiot.' and movie_title = 'Vice'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'I''m having a heart attack, you idiot.' and movie_title = 'Vice';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You gotta calm down. You''re going crazy on me.', 'The Campaign', 2012, 'Comedy', '2010s', 'Mitch Wilson', 'Jason Sudeikis', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You gotta calm down. You''re going crazy on me.' and movie_title = 'The Campaign'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'You gotta calm down. You''re going crazy on me.' and movie_title = 'The Campaign';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Do you know you''d have preferred we do nothing?!', 'Incredibles 2', 2018, 'Comedy', '2010s', 'Mr. Incredible', 'Craig T. Nelson', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Do you know you''d have preferred we do nothing?!' and movie_title = 'Incredibles 2'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Do you know you''d have preferred we do nothing?!' and movie_title = 'Incredibles 2';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well, we don''t fuckin'' work for you, man!', 'The Wolf of Wall Street', 2013, 'Comedy', '2010s', 'Chantalle Bodnick', 'Katarina Čas', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well, we don''t fuckin'' work for you, man!' and movie_title = 'The Wolf of Wall Street'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Well, we don''t fuckin'' work for you, man!' and movie_title = 'The Wolf of Wall Street';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Dad, back in the day, people used to buy Christmas Seals, right? Feels like a bygone era.', 'Parasite', 2019, 'Comedy', '2010s', 'Kim Ki-woo', '{{w|Choi Woo-shik}}', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Dad, back in the day, people used to buy Christmas Seals, right? Feels like a bygone era.' and movie_title = 'Parasite'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Dad, back in the day, people used to buy Christmas Seals, right? Feels like a bygone era.' and movie_title = 'Parasite';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I just love your yummy strawberry locks! Zing-zing!', 'Hotel Transylvania 2', 2015, 'Comedy', '2010s', 'Winnie', 'Sandie Sandler', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I just love your yummy strawberry locks! Zing-zing!' and movie_title = 'Hotel Transylvania 2'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'I just love your yummy strawberry locks! Zing-zing!' and movie_title = 'Hotel Transylvania 2';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'It''s like a crime scene in my pants.', 'No Strings Attached', 2011, 'Comedy', '2010s', 'Patrice', 'Greta Gerwig', '{"funny"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'It''s like a crime scene in my pants.' and movie_title = 'No Strings Attached'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'It''s like a crime scene in my pants.' and movie_title = 'No Strings Attached';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Ronnie! What are you doing?', 'Silver Linings Playbook', 2012, 'Comedy', '2010s', 'Veronica', 'Julia Stiles', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Ronnie! What are you doing?' and movie_title = 'Silver Linings Playbook'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Ronnie! What are you doing?' and movie_title = 'Silver Linings Playbook';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'To infinity and my foot!', 'Toy Story 4', 2019, 'Comedy', '2010s', 'Ducky', '{{w|Keegan-Michael Key}}', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'To infinity and my foot!' and movie_title = 'Toy Story 4'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'To infinity and my foot!' and movie_title = 'Toy Story 4';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Jesus tells us to love everyone, even the whores and the homosexuals. But it''s so hard, it''s so hard because they keep doing it, over and over again.', 'Easy A', 2010, 'Comedy', '2010s', 'Marianne Bryant', 'Amanda Bynes', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Jesus tells us to love everyone, even the whores and the homosexuals. But it''s so hard, it''s so hard because they keep doing it, over and over again.' and movie_title = 'Easy A'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Jesus tells us to love everyone, even the whores and the homosexuals. But it''s so hard, it''s so hard because they keep doing it, over and over again.' and movie_title = 'Easy A';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Good morning, Gru! How you doing?', 'Despicable Me', 2010, 'Comedy', '2010s', 'Fred McDade', 'Danny McBride', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Good morning, Gru! How you doing?' and movie_title = 'Despicable Me'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Good morning, Gru! How you doing?' and movie_title = 'Despicable Me';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Hey! You''re a good friend, Cliff.', 'Once Upon a Time in Hollywood', 2019, 'Comedy', '2010s', 'Rick Dalton', 'Leonardo DiCaprio', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Hey! You''re a good friend, Cliff.' and movie_title = 'Once Upon a Time in Hollywood'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Hey! You''re a good friend, Cliff.' and movie_title = 'Once Upon a Time in Hollywood';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'He let me eat his scooter!', 'Hotel Transylvania', 2012, 'Comedy', '2010s', 'Elderly Gremlin', 'Adam Sandler', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'He let me eat his scooter!' and movie_title = 'Hotel Transylvania'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'He let me eat his scooter!' and movie_title = 'Hotel Transylvania';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'No! You, get over here.', 'Three Billboards Outside Ebbing, Missouri', 2017, 'Comedy', '2010s', 'Jason Dixon', 'Sam Rockwell', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'No! You, get over here.' and movie_title = 'Three Billboards Outside Ebbing, Missouri'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'No! You, get over here.' and movie_title = 'Three Billboards Outside Ebbing, Missouri';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You can make yourself cum using only your mind? That''s like the one thing my mind can''t do.', 'Booksmart', 2019, 'Comedy', '2010s', 'Molly Davidson', 'Beanie Feldstein', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You can make yourself cum using only your mind? That''s like the one thing my mind can''t do.' and movie_title = 'Booksmart'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'You can make yourself cum using only your mind? That''s like the one thing my mind can''t do.' and movie_title = 'Booksmart';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well, we hired an understudy. Let''s use the understudy.', 'Birdman', 2014, 'Comedy', '2010s', 'Jake', 'Zach Galifianakis', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well, we hired an understudy. Let''s use the understudy.' and movie_title = 'Birdman'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Well, we hired an understudy. Let''s use the understudy.' and movie_title = 'Birdman';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Obviously you still have some anger issues. I will allow it this once.', 'The Favourite', 2018, 'Comedy', '2010s', 'Abigail Hill', 'Emma Stone', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Obviously you still have some anger issues. I will allow it this once.' and movie_title = 'The Favourite'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Obviously you still have some anger issues. I will allow it this once.' and movie_title = 'The Favourite';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well, he never gets fully hard. So I just have to kinda fold his penis up like a balloon animal and shove it up in my vagina.', 'Bad Moms', 2016, 'Comedy', '2010s', 'Kiki', 'Kristen Bell', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well, he never gets fully hard. So I just have to kinda fold his penis up like a balloon animal and shove it up in my vagina.' and movie_title = 'Bad Moms'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Well, he never gets fully hard. So I just have to kinda fold his penis up like a balloon animal and shove it up in my vagina.' and movie_title = 'Bad Moms';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'It''s only boring ''cause we''re not there!', 'The World''s End', 2013, 'Comedy', '2010s', 'Gary King', 'Simon Pegg', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'It''s only boring ''cause we''re not there!' and movie_title = 'The World''s End'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'It''s only boring ''cause we''re not there!' and movie_title = 'The World''s End';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Let me put it this way: I''m standing in front of a burning house, and I''m offering you fire insurance on it.', 'The Big Short', 2015, 'Comedy', '2010s', 'Jared Vennett', 'Ryan Gosling', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Let me put it this way: I''m standing in front of a burning house, and I''m offering you fire insurance on it.' and movie_title = 'The Big Short'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Let me put it this way: I''m standing in front of a burning house, and I''m offering you fire insurance on it.' and movie_title = 'The Big Short';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I told you not to put metal in the science oven, what did you do that for?', 'American Hustle', 2013, 'Comedy', '2010s', 'Irving Rosenfeld', 'Christian Bale', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I told you not to put metal in the science oven, what did you do that for?' and movie_title = 'American Hustle'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'I told you not to put metal in the science oven, what did you do that for?' and movie_title = 'American Hustle';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Have a drink with your old man. Be somebody!', 'Nebraska', 2013, 'Comedy', '2010s', 'Woody Grant', 'Bruce Dern', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Have a drink with your old man. Be somebody!' and movie_title = 'Nebraska'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Have a drink with your old man. Be somebody!' and movie_title = 'Nebraska';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Talk to the club-footed sister again. And this time, be persuasive.', 'The Grand Budapest Hotel', 2014, 'Comedy', '2010s', 'Dmitri Desgoffe und Taxis', 'Adrien Brody', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Talk to the club-footed sister again. And this time, be persuasive.' and movie_title = 'The Grand Budapest Hotel'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Talk to the club-footed sister again. And this time, be persuasive.' and movie_title = 'The Grand Budapest Hotel';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Wow, I can''t believe this airport has a butterfly garden, and a movie theater. JFK''s just salmonella and despair.', 'Crazy Rich Asians', 2018, 'Comedy', '2010s', 'Rachel Chu', 'Constance Wu', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Wow, I can''t believe this airport has a butterfly garden, and a movie theater. JFK''s just salmonella and despair.' and movie_title = 'Crazy Rich Asians'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Wow, I can''t believe this airport has a butterfly garden, and a movie theater. JFK''s just salmonella and despair.' and movie_title = 'Crazy Rich Asians';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'They''re not listening to me. Let me rephrase it.', 'Moonrise Kingdom', 2012, 'Comedy', '2010s', 'Cousin Ben', 'Jason Schwartzman', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'They''re not listening to me. Let me rephrase it.' and movie_title = 'Moonrise Kingdom'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'They''re not listening to me. Let me rephrase it.' and movie_title = 'Moonrise Kingdom';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'But the Step King blocked it with his shield. And swung his cat o''nine tails into the King''s smug face.', 'Daddy''s Home', 2015, 'Comedy', '2010s', 'Brad Whitaker', 'Will Ferrell', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'But the Step King blocked it with his shield. And swung his cat o''nine tails into the King''s smug face.' and movie_title = 'Daddy''s Home'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'But the Step King blocked it with his shield. And swung his cat o''nine tails into the King''s smug face.' and movie_title = 'Daddy''s Home';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'It doesn''t bother you that your friends - the people closest to you - consider you a liar?', 'Green Book', 2018, 'Comedy', '2010s', '"Doc" Don Shirley', 'Mahershala Ali', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'It doesn''t bother you that your friends - the people closest to you - consider you a liar?' and movie_title = 'Green Book'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'It doesn''t bother you that your friends - the people closest to you - consider you a liar?' and movie_title = 'Green Book';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'That''s wired I have light grey, medium grey and dark grey.', 'The Hangover Part III', 2013, 'Comedy', '2010s', 'Leslie Chow', 'Ken Jeong', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'That''s wired I have light grey, medium grey and dark grey.' and movie_title = 'The Hangover Part III'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'That''s wired I have light grey, medium grey and dark grey.' and movie_title = 'The Hangover Part III';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'This show is not gonna save your theater! Maybe it''s time to just move on.', 'Sing', 2016, 'Comedy', '2010s', 'Eddie Noodleman', 'John C. Reilly', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'This show is not gonna save your theater! Maybe it''s time to just move on.' and movie_title = 'Sing'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'This show is not gonna save your theater! Maybe it''s time to just move on.' and movie_title = 'Sing';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''m going to help you find your manhood. Do you have any idea where you might have lost it?', 'Crazy, Stupid, Love', 2011, 'Comedy', '2010s', 'Jacob Palmer', 'Ryan Gosling', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''m going to help you find your manhood. Do you have any idea where you might have lost it?' and movie_title = 'Crazy, Stupid, Love'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'I''m going to help you find your manhood. Do you have any idea where you might have lost it?' and movie_title = 'Crazy, Stupid, Love';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'How pregnant did you get that girl''s mouth last night?', 'Magic Mike', 2012, 'Comedy', '2010s', 'Michael "Magic Mike" Lane', 'Channing Tatum', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'How pregnant did you get that girl''s mouth last night?' and movie_title = 'Magic Mike'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'How pregnant did you get that girl''s mouth last night?' and movie_title = 'Magic Mike';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You don''t remember? You were supposed to meet me at the bus stop a half-hour ago.', 'Scott Pilgrim vs. the World', 2010, 'Comedy', '2010s', 'Knives Chau', 'Ellen Wong', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You don''t remember? You were supposed to meet me at the bus stop a half-hour ago.' and movie_title = 'Scott Pilgrim vs. the World'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'You don''t remember? You were supposed to meet me at the bus stop a half-hour ago.' and movie_title = 'Scott Pilgrim vs. the World';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Two of you were supposed to be very responsible uncles earlier today!', 'Ice Age: Continental Drift', 2012, 'Comedy', '2010s', 'Manny', 'Ray Romano', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Two of you were supposed to be very responsible uncles earlier today!' and movie_title = 'Ice Age: Continental Drift'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Two of you were supposed to be very responsible uncles earlier today!' and movie_title = 'Ice Age: Continental Drift';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'No. I''m just saying that, if you took up close pictures of my vagina while I was on my period, it would be disturbing but it doesn''t make it wrong.', 'Lady Bird', 2017, 'Comedy', '2010s', 'Christine ''Lady Bird'' McPherson', 'Saoirse Ronan', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'No. I''m just saying that, if you took up close pictures of my vagina while I was on my period, it would be disturbing but it doesn''t make it wrong.' and movie_title = 'Lady Bird'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'No. I''m just saying that, if you took up close pictures of my vagina while I was on my period, it would be disturbing but it doesn''t make it wrong.' and movie_title = 'Lady Bird';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, my God, I just killed a man!', 'Good Boys', 2019, 'Comedy', '2010s', 'Lucas', 'Keith L. Williams', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, my God, I just killed a man!' and movie_title = 'Good Boys'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Oh, my God, I just killed a man!' and movie_title = 'Good Boys';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Man, that is one ugly, mag-ugly lady! That is roach-killing ugly!', 'Madagascar 3: Europe''s Most Wanted', 2012, 'Comedy', '2010s', 'Marty', 'Chris Rock', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Man, that is one ugly, mag-ugly lady! That is roach-killing ugly!' and movie_title = 'Madagascar 3: Europe''s Most Wanted'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Man, that is one ugly, mag-ugly lady! That is roach-killing ugly!' and movie_title = 'Madagascar 3: Europe''s Most Wanted';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Painting is a thing of the past. I call this a Snapshot!', 'The Croods', 2013, 'Comedy', '2010s', 'Grug Crood', 'Nicolas Cage', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Painting is a thing of the past. I call this a Snapshot!' and movie_title = 'The Croods'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Painting is a thing of the past. I call this a Snapshot!' and movie_title = 'The Croods';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well, it used to be just baloney, but now they make you add numbers.', 'The Hangover Part II', 2011, 'Comedy', '2010s', 'Leslie Chow', 'Ken Jeong', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well, it used to be just baloney, but now they make you add numbers.' and movie_title = 'The Hangover Part II'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Well, it used to be just baloney, but now they make you add numbers.' and movie_title = 'The Hangover Part II';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''m your boss! Give me your pants!', 'Friends with Benefits', 2011, 'Comedy', '2010s', 'Dylan Harper', 'Justin Timberlake', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''m your boss! Give me your pants!' and movie_title = 'Friends with Benefits'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'I''m your boss! Give me your pants!' and movie_title = 'Friends with Benefits';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Do you want to tell a cop about it? We''re just like priests except we would tell everybody afterwards.', 'Bridesmaids', 2011, 'Comedy', '2010s', 'Officer Rhodes', 'Chris O''Dowd', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Do you want to tell a cop about it? We''re just like priests except we would tell everybody afterwards.' and movie_title = 'Bridesmaids'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Do you want to tell a cop about it? We''re just like priests except we would tell everybody afterwards.' and movie_title = 'Bridesmaids';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I believe... we can make this work.', 'Vice', 2018, 'Comedy', '2010s', 'Dick Cheney', 'Christian Bale', '{"funny"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I believe... we can make this work.' and movie_title = 'Vice'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'I believe... we can make this work.' and movie_title = 'Vice';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'One time I put a firefly in my butthole.', 'The Campaign', 2012, 'Comedy', '2010s', 'Dylan Huggins', 'Kya Haywood', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'One time I put a firefly in my butthole.' and movie_title = 'The Campaign'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'One time I put a firefly in my butthole.' and movie_title = 'The Campaign';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'We didn''t start this fight!', 'Incredibles 2', 2018, 'Comedy', '2010s', 'Mr. Incredible', 'Craig T. Nelson', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'We didn''t start this fight!' and movie_title = 'Incredibles 2'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'We didn''t start this fight!' and movie_title = 'Incredibles 2';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Get the fuck outta here!', 'The Wolf of Wall Street', 2013, 'Comedy', '2010s', 'Donnie Azoff', 'Jonah Hill', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Get the fuck outta here!' and movie_title = 'The Wolf of Wall Street'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Get the fuck outta here!' and movie_title = 'The Wolf of Wall Street';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'But she''s still working, as if nothing''s wrong - with a kid like Da-song in the house.', 'Parasite', 2019, 'Comedy', '2010s', 'Kim Ki-woo', '{{w|Choi Woo-shik}}', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'But she''s still working, as if nothing''s wrong - with a kid like Da-song in the house.' and movie_title = 'Parasite'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'But she''s still working, as if nothing''s wrong - with a kid like Da-song in the house.' and movie_title = 'Parasite';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I want all the cake! Sharing is for cowards!', 'Hotel Transylvania 2', 2015, 'Comedy', '2010s', 'Kakie the Cake Monster', '{{w|Chris Kattan}}', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I want all the cake! Sharing is for cowards!' and movie_title = 'Hotel Transylvania 2'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'I want all the cake! Sharing is for cowards!' and movie_title = 'Hotel Transylvania 2';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Just shut up and take your Pamprin.', 'No Strings Attached', 2011, 'Comedy', '2010s', 'Patrice', 'Greta Gerwig', '{"funny"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Just shut up and take your Pamprin.' and movie_title = 'No Strings Attached'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Just shut up and take your Pamprin.' and movie_title = 'No Strings Attached';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Hey, Tiffany! This is Pat.', 'Silver Linings Playbook', 2012, 'Comedy', '2010s', 'Ronnie', 'John Ortiz', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Hey, Tiffany! This is Pat.' and movie_title = 'Silver Linings Playbook'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Hey, Tiffany! This is Pat.' and movie_title = 'Silver Linings Playbook';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You''re Bonnie''s toy. You are going to help create happy memories that will last for the rest of her life.', 'Toy Story 4', 2019, 'Comedy', '2010s', 'Woody', 'Tom Hanks', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You''re Bonnie''s toy. You are going to help create happy memories that will last for the rest of her life.' and movie_title = 'Toy Story 4'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'You''re Bonnie''s toy. You are going to help create happy memories that will last for the rest of her life.' and movie_title = 'Toy Story 4';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Looks like someone''s practicing the mundane activity she''ll be saddled with the rest of her pathetic life.', 'Easy A', 2010, 'Comedy', '2010s', 'Olive Penderghast', 'Emma Stone', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Looks like someone''s practicing the mundane activity she''ll be saddled with the rest of her pathetic life.' and movie_title = 'Easy A'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Looks like someone''s practicing the mundane activity she''ll be saddled with the rest of her pathetic life.' and movie_title = 'Easy A';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'He''s gonna kick your butt!', 'Despicable Me', 2010, 'Comedy', '2010s', 'Agnes', 'Elsie Fisher', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'He''s gonna kick your butt!' and movie_title = 'Despicable Me'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'He''s gonna kick your butt!' and movie_title = 'Despicable Me';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Then fucking handle it, Randy!', 'Once Upon a Time in Hollywood', 2019, 'Comedy', '2010s', 'Janet Miller', 'Zoë Bell', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Then fucking handle it, Randy!' and movie_title = 'Once Upon a Time in Hollywood'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Then fucking handle it, Randy!' and movie_title = 'Once Upon a Time in Hollywood';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'This is all your fault!', 'Hotel Transylvania', 2012, 'Comedy', '2010s', 'Mavis Dracula', 'Selena Gomez', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'This is all your fault!' and movie_title = 'Hotel Transylvania'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'This is all your fault!' and movie_title = 'Hotel Transylvania';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'My daughter Angela was murdered 7 months ago. It seems to me the police department is too busy torturing black folk to solve actual crimes.', 'Three Billboards Outside Ebbing, Missouri', 2017, 'Comedy', '2010s', 'Mildred Hayes', 'Frances McDormand', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'My daughter Angela was murdered 7 months ago. It seems to me the police department is too busy torturing black folk to solve actual crimes.' and movie_title = 'Three Billboards Outside Ebbing, Missouri'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'My daughter Angela was murdered 7 months ago. It seems to me the police department is too busy torturing black folk to solve actual crimes.' and movie_title = 'Three Billboards Outside Ebbing, Missouri';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'We are equals. Gigi just keeps Jared around for when she needs a liver.', 'Booksmart', 2019, 'Comedy', '2010s', 'Molly Davidson', 'Beanie Feldstein', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'We are equals. Gigi just keeps Jared around for when she needs a liver.' and movie_title = 'Booksmart'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'We are equals. Gigi just keeps Jared around for when she needs a liver.' and movie_title = 'Booksmart';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Popularity is the slutty little cousin of prestige.', 'Birdman', 2014, 'Comedy', '2010s', 'Mike Shiner', 'Edward Norton', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Popularity is the slutty little cousin of prestige.' and movie_title = 'Birdman'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Popularity is the slutty little cousin of prestige.' and movie_title = 'Birdman';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'As it turns out, I''m capable of much unpleasantness.', 'The Favourite', 2018, 'Comedy', '2010s', 'Abigail Hill', 'Emma Stone', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'As it turns out, I''m capable of much unpleasantness.' and movie_title = 'The Favourite'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'As it turns out, I''m capable of much unpleasantness.' and movie_title = 'The Favourite';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, hey, I know you. You''re that chick that always picks up my kid from school when I forget-slash-don''t want to.', 'Bad Moms', 2016, 'Comedy', '2010s', 'Carla Dunkler', 'Kathryn Hahn', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, hey, I know you. You''re that chick that always picks up my kid from school when I forget-slash-don''t want to.' and movie_title = 'Bad Moms'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Oh, hey, I know you. You''re that chick that always picks up my kid from school when I forget-slash-don''t want to.' and movie_title = 'Bad Moms';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh hoo, steady on, you fucking alky!', 'The World''s End', 2013, 'Comedy', '2010s', 'Gary King', 'Simon Pegg', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh hoo, steady on, you fucking alky!' and movie_title = 'The World''s End'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Oh hoo, steady on, you fucking alky!' and movie_title = 'The World''s End';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Let me ask you this: What company treats its customers that shittily and succeeds?...Fine, okay, Goldman.', 'The Big Short', 2015, 'Comedy', '2010s', 'Mark Baum', 'Steve Carell', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Let me ask you this: What company treats its customers that shittily and succeeds?...Fine, okay, Goldman.' and movie_title = 'The Big Short'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Let me ask you this: What company treats its customers that shittily and succeeds?...Fine, okay, Goldman.' and movie_title = 'The Big Short';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I don''t want another one, want the one that Carmine gave me.', 'American Hustle', 2013, 'Comedy', '2010s', 'Irving Rosenfeld', 'Christian Bale', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I don''t want another one, want the one that Carmine gave me.' and movie_title = 'American Hustle'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'I don''t want another one, want the one that Carmine gave me.' and movie_title = 'American Hustle';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You can all go fuck yourselves!', 'Nebraska', 2013, 'Comedy', '2010s', 'Kate Grant', 'June Squibb', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You can all go fuck yourselves!' and movie_title = 'Nebraska'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'You can all go fuck yourselves!' and movie_title = 'Nebraska';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''m gonna finish your candy ass once and for all.', 'The Grand Budapest Hotel', 2014, 'Comedy', '2010s', 'Dmitri Desgoffe und Taxis', 'Adrien Brody', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''m gonna finish your candy ass once and for all.' and movie_title = 'The Grand Budapest Hotel'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'I''m gonna finish your candy ass once and for all.' and movie_title = 'The Grand Budapest Hotel';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Because I''m not rich? Because I didn''t go to a British boarding school, or wasn''t born into a wealthy family?', 'Crazy Rich Asians', 2018, 'Comedy', '2010s', 'Rachel Chu', 'Constance Wu', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Because I''m not rich? Because I didn''t go to a British boarding school, or wasn''t born into a wealthy family?' and movie_title = 'Crazy Rich Asians'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Because I''m not rich? Because I didn''t go to a British boarding school, or wasn''t born into a wealthy family?' and movie_title = 'Crazy Rich Asians';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Poor Suzy. Why is everything so hard for you?', 'Moonrise Kingdom', 2012, 'Comedy', '2010s', 'Laura Bishop', 'Frances McDormand', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Poor Suzy. Why is everything so hard for you?' and movie_title = 'Moonrise Kingdom'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Poor Suzy. Why is everything so hard for you?' and movie_title = 'Moonrise Kingdom';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Then he grabbed the King''s sword right out of his hand and smashed it over his knee.', 'Daddy''s Home', 2015, 'Comedy', '2010s', 'Brad Whitaker', 'Will Ferrell', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Then he grabbed the King''s sword right out of his hand and smashed it over his knee.' and movie_title = 'Daddy''s Home'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Then he grabbed the King''s sword right out of his hand and smashed it over his knee.' and movie_title = 'Daddy''s Home';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'OK Tony, I need you to stop it with the phony altruism and concern for my career.', 'Green Book', 2018, 'Comedy', '2010s', '"Doc" Don Shirley', 'Mahershala Ali', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'OK Tony, I need you to stop it with the phony altruism and concern for my career.' and movie_title = 'Green Book'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'OK Tony, I need you to stop it with the phony altruism and concern for my career.' and movie_title = 'Green Book';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Now, my next show is gonna be drum-roll, please. A singing competition!', 'Sing', 2016, 'Comedy', '2010s', 'Buster Moon', 'Matthew McConaughey', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Now, my next show is gonna be drum-roll, please. A singing competition!' and movie_title = 'Sing'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Now, my next show is gonna be drum-roll, please. A singing competition!' and movie_title = 'Sing';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, OK. In that case, you''ve got no right to wear New Balance sneakers, ever.', 'Crazy, Stupid, Love', 2011, 'Comedy', '2010s', 'Jacob Palmer', 'Ryan Gosling', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, OK. In that case, you''ve got no right to wear New Balance sneakers, ever.' and movie_title = 'Crazy, Stupid, Love'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Oh, OK. In that case, you''ve got no right to wear New Balance sneakers, ever.' and movie_title = 'Crazy, Stupid, Love';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'OK, well we''re fucking her, not taking her to dinner.', 'Magic Mike', 2012, 'Comedy', '2010s', 'Joanna', 'Olivia Munn', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'OK, well we''re fucking her, not taking her to dinner.' and movie_title = 'Magic Mike'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'OK, well we''re fucking her, not taking her to dinner.' and movie_title = 'Magic Mike';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Like, do I have ulterior motives or something? I''m offended, Kim.', 'Scott Pilgrim vs. the World', 2010, 'Comedy', '2010s', 'Scott Pilgrim', 'Michael Cera', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Like, do I have ulterior motives or something? I''m offended, Kim.' and movie_title = 'Scott Pilgrim vs. the World'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Like, do I have ulterior motives or something? I''m offended, Kim.' and movie_title = 'Scott Pilgrim vs. the World';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'If I do not make it, find me a wife and tell her I love her!', 'Ice Age: Continental Drift', 2012, 'Comedy', '2010s', 'Sid', 'John Leguizamo', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'If I do not make it, find me a wife and tell her I love her!' and movie_title = 'Ice Age: Continental Drift'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'If I do not make it, find me a wife and tell her I love her!' and movie_title = 'Ice Age: Continental Drift';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I hate California, I want to go to the east coast. I want to go where culture is like, New York, or Connecticut or New Hampshire.', 'Lady Bird', 2017, 'Comedy', '2010s', 'Christine ''Lady Bird'' McPherson', 'Saoirse Ronan', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I hate California, I want to go to the east coast. I want to go where culture is like, New York, or Connecticut or New Hampshire.' and movie_title = 'Lady Bird'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'I hate California, I want to go to the east coast. I want to go where culture is like, New York, or Connecticut or New Hampshire.' and movie_title = 'Lady Bird';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Remember the porn from earlier? The guy didn''t even know how to kiss, he was just licking that woman''s asshole.', 'Good Boys', 2019, 'Comedy', '2010s', 'Thor', 'Brady Noon', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Remember the porn from earlier? The guy didn''t even know how to kiss, he was just licking that woman''s asshole.' and movie_title = 'Good Boys'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Remember the porn from earlier? The guy didn''t even know how to kiss, he was just licking that woman''s asshole.' and movie_title = 'Good Boys';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Chimichanga! These pillows are filled with baby birds!', 'Madagascar 3: Europe''s Most Wanted', 2012, 'Comedy', '2010s', 'Skipper', 'Tom McGrath', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Chimichanga! These pillows are filled with baby birds!' and movie_title = 'Madagascar 3: Europe''s Most Wanted'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Chimichanga! These pillows are filled with baby birds!' and movie_title = 'Madagascar 3: Europe''s Most Wanted';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'New is always bad! Never not be afraid.', 'The Croods', 2013, 'Comedy', '2010s', 'Grug Crood', 'Nicolas Cage', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'New is always bad! Never not be afraid.' and movie_title = 'The Croods'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'New is always bad! Never not be afraid.' and movie_title = 'The Croods';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Do you ever do anything that doesn''t end in a stand-off, Chow?', 'The Hangover Part II', 2011, 'Comedy', '2010s', 'Phil Wenneck', 'Bradley Cooper', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Do you ever do anything that doesn''t end in a stand-off, Chow?' and movie_title = 'The Hangover Part II'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Do you ever do anything that doesn''t end in a stand-off, Chow?' and movie_title = 'The Hangover Part II';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I know! I''m not asking you out.', 'Friends with Benefits', 2011, 'Comedy', '2010s', 'Dylan Harper', 'Justin Timberlake', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I know! I''m not asking you out.' and movie_title = 'Friends with Benefits'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'I know! I''m not asking you out.' and movie_title = 'Friends with Benefits';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'At first I did not know it was your diary. I thought it was a very sad handwritten book.', 'Bridesmaids', 2011, 'Comedy', '2010s', 'Brynn', 'Rebel Wilson', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'At first I did not know it was your diary. I thought it was a very sad handwritten book.' and movie_title = 'Bridesmaids'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'At first I did not know it was your diary. I thought it was a very sad handwritten book.' and movie_title = 'Bridesmaids';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''m here to make you not suck.', 'The Campaign', 2012, 'Comedy', '2010s', 'Tim Wattley', 'Dylan McDermott', '{"funny"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''m here to make you not suck.' and movie_title = 'The Campaign'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'I''m here to make you not suck.' and movie_title = 'The Campaign';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Oh, no, what did we do?!', 'Incredibles 2', 2018, 'Comedy', '2010s', 'Mr. Incredible', 'Craig T. Nelson', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Oh, no, what did we do?!' and movie_title = 'Incredibles 2'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Oh, no, what did we do?!' and movie_title = 'Incredibles 2';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'The only thing standing between you and your goal is the bullshit story you keep telling yourself as to why you can''t achieve it.', 'The Wolf of Wall Street', 2013, 'Comedy', '2010s', 'Jordan Belfort', 'Leonardo DiCaprio', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'The only thing standing between you and your goal is the bullshit story you keep telling yourself as to why you can''t achieve it.' and movie_title = 'The Wolf of Wall Street'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'The only thing standing between you and your goal is the bullshit story you keep telling yourself as to why you can''t achieve it.' and movie_title = 'The Wolf of Wall Street';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'But I saw it on the internet. Korea has the #1 rate of TB of all the OECD countries.', 'Parasite', 2019, 'Comedy', '2010s', 'Kim Ki-taek', 'Song Kang-ho', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'But I saw it on the internet. Korea has the #1 rate of TB of all the OECD countries.' and movie_title = 'Parasite'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'But I saw it on the internet. Korea has the #1 rate of TB of all the OECD countries.' and movie_title = 'Parasite';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'The scariest monster of all is diabetes!', 'Hotel Transylvania 2', 2015, 'Comedy', '2010s', 'Kakie the Cake Monster', '{{w|Chris Kattan}}', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'The scariest monster of all is diabetes!' and movie_title = 'Hotel Transylvania 2'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'The scariest monster of all is diabetes!' and movie_title = 'Hotel Transylvania 2';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Can we get through one fucking conversation without you reminding me that my goddamn husband''s dead?', 'Silver Linings Playbook', 2012, 'Comedy', '2010s', 'Tiffany Maxwell', 'Jennifer Lawrence', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Can we get through one fucking conversation without you reminding me that my goddamn husband''s dead?' and movie_title = 'Silver Linings Playbook'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Can we get through one fucking conversation without you reminding me that my goddamn husband''s dead?' and movie_title = 'Silver Linings Playbook';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Forky is the most important toy to Bonnie right now, we all have to make sure nothing happens to him.', 'Toy Story 4', 2019, 'Comedy', '2010s', 'Woody', 'Tom Hanks', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Forky is the most important toy to Bonnie right now, we all have to make sure nothing happens to him.' and movie_title = 'Toy Story 4'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Forky is the most important toy to Bonnie right now, we all have to make sure nothing happens to him.' and movie_title = 'Toy Story 4';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You''re being pretty cavalier about this. Aren''t you supposed to be eternally in love with him and shit?', 'Easy A', 2010, 'Comedy', '2010s', 'Rhiannon "Rhi" Abernathy', 'Alyson Michalka', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You''re being pretty cavalier about this. Aren''t you supposed to be eternally in love with him and shit?' and movie_title = 'Easy A'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'You''re being pretty cavalier about this. Aren''t you supposed to be eternally in love with him and shit?' and movie_title = 'Easy A';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I know how you must be feeling. I too have encountered great disappointment, but in my eyes, you''ll always be one of the greats.', 'Despicable Me', 2010, 'Comedy', '2010s', 'Dr. Nefario', 'Russell Brand', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I know how you must be feeling. I too have encountered great disappointment, but in my eyes, you''ll always be one of the greats.' and movie_title = 'Despicable Me'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'I know how you must be feeling. I too have encountered great disappointment, but in my eyes, you''ll always be one of the greats.' and movie_title = 'Despicable Me';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Cliff! What the fuck, man!', 'Once Upon a Time in Hollywood', 2019, 'Comedy', '2010s', 'Randy Miller', 'Kurt Russell', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Cliff! What the fuck, man!' and movie_title = 'Once Upon a Time in Hollywood'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Cliff! What the fuck, man!' and movie_title = 'Once Upon a Time in Hollywood';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I have red curly hair!', 'Hotel Transylvania', 2012, 'Comedy', '2010s', 'Griffin the Invisible Man', 'David Spade', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I have red curly hair!' and movie_title = 'Hotel Transylvania'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'I have red curly hair!' and movie_title = 'Hotel Transylvania';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Well, I thought it was kind of funny myself, but he wants to press charges, so we''re gonna have to bring you in, I''m afraid.', 'Three Billboards Outside Ebbing, Missouri', 2017, 'Comedy', '2010s', 'William ''Bill'' Willoughby', 'Woody Harrelson', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Well, I thought it was kind of funny myself, but he wants to press charges, so we''re gonna have to bring you in, I''m afraid.' and movie_title = 'Three Billboards Outside Ebbing, Missouri'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Well, I thought it was kind of funny myself, but he wants to press charges, so we''re gonna have to bring you in, I''m afraid.' and movie_title = 'Three Billboards Outside Ebbing, Missouri';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Fake college IDs, so we can get into their 24-hour library.', 'Booksmart', 2019, 'Comedy', '2010s', 'Molly Davidson', 'Beanie Feldstein', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Fake college IDs, so we can get into their 24-hour library.' and movie_title = 'Booksmart'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Fake college IDs, so we can get into their 24-hour library.' and movie_title = 'Booksmart';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Now ask me if the theater critics love him.', 'Birdman', 2014, 'Comedy', '2010s', 'Jake', 'Zach Galifianakis', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Now ask me if the theater critics love him.' and movie_title = 'Birdman'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Now ask me if the theater critics love him.' and movie_title = 'Birdman';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I wish to make a statement to the queen.', 'The Favourite', 2018, 'Comedy', '2010s', 'Robert Harley', 'Nicholas Hoult', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I wish to make a statement to the queen.' and movie_title = 'The Favourite'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'I wish to make a statement to the queen.' and movie_title = 'The Favourite';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Sometimes, I take the balls and shove em up there too because at least, you know, they''re firm.', 'Bad Moms', 2016, 'Comedy', '2010s', 'Kiki', 'Kristen Bell', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Sometimes, I take the balls and shove em up there too because at least, you know, they''re firm.' and movie_title = 'Bad Moms'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Sometimes, I take the balls and shove em up there too because at least, you know, they''re firm.' and movie_title = 'Bad Moms';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Ooh, twice! Get you, fuck machine!', 'The World''s End', 2013, 'Comedy', '2010s', 'Gary King', 'Simon Pegg', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Ooh, twice! Get you, fuck machine!' and movie_title = 'The World''s End'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Ooh, twice! Get you, fuck machine!' and movie_title = 'The World''s End';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Tell me the difference between stupid and illegal and I''ll have my wife''s brother arrested.', 'The Big Short', 2015, 'Comedy', '2010s', 'Jared Vennett', 'Ryan Gosling', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Tell me the difference between stupid and illegal and I''ll have my wife''s brother arrested.' and movie_title = 'The Big Short'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Tell me the difference between stupid and illegal and I''ll have my wife''s brother arrested.' and movie_title = 'The Big Short';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'She was the Picasso of passive-aggressive karate.', 'American Hustle', 2013, 'Comedy', '2010s', 'Irving Rosenfeld', 'Christian Bale', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'She was the Picasso of passive-aggressive karate.' and movie_title = 'American Hustle'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'She was the Picasso of passive-aggressive karate.' and movie_title = 'American Hustle';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''m just telling you the truth!', 'Nebraska', 2013, 'Comedy', '2010s', 'Kate Grant', 'June Squibb', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''m just telling you the truth!' and movie_title = 'Nebraska'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'I''m just telling you the truth!' and movie_title = 'Nebraska';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''ve never trusted that butler. He''s too honest.', 'The Grand Budapest Hotel', 2014, 'Comedy', '2010s', 'J.G. Jopling', 'Willem Dafoe', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''ve never trusted that butler. He''s too honest.' and movie_title = 'The Grand Budapest Hotel'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'I''ve never trusted that butler. He''s too honest.' and movie_title = 'The Grand Budapest Hotel';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''ve just realised: it''s not my job to make you feel more like a man. I can''t make you something you''re not.', 'Crazy Rich Asians', 2018, 'Comedy', '2010s', 'Astrid Young Teo', 'Gemma Chan', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''ve just realised: it''s not my job to make you feel more like a man. I can''t make you something you''re not.' and movie_title = 'Crazy Rich Asians'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'I''ve just realised: it''s not my job to make you feel more like a man. I can''t make you something you''re not.' and movie_title = 'Crazy Rich Asians';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Stop feeling sorry for yourself.', 'Moonrise Kingdom', 2012, 'Comedy', '2010s', 'Laura Bishop', 'Frances McDormand', '{"funny"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Stop feeling sorry for yourself.' and movie_title = 'Moonrise Kingdom'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Stop feeling sorry for yourself.' and movie_title = 'Moonrise Kingdom';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'So the King raised his mighty sword and rained steel down upon the Step King.', 'Daddy''s Home', 2015, 'Comedy', '2010s', 'Dusty Mayron', 'Mark Wahlberg', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'So the King raised his mighty sword and rained steel down upon the Step King.' and movie_title = 'Daddy''s Home'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'So the King raised his mighty sword and rained steel down upon the Step King.' and movie_title = 'Daddy''s Home';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You never win with violence, Tony. You only win when you maintain your dignity.', 'Green Book', 2018, 'Comedy', '2010s', '"Doc" Don Shirley', 'Mahershala Ali', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You never win with violence, Tony. You only win when you maintain your dignity.' and movie_title = 'Green Book'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'You never win with violence, Tony. You only win when you maintain your dignity.' and movie_title = 'Green Book';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'All creatures great and small, welcome to the New Moon Theater!', 'Sing', 2016, 'Comedy', '2010s', 'Buster Moon', 'Matthew McConaughey', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'All creatures great and small, welcome to the New Moon Theater!' and movie_title = 'Sing'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'All creatures great and small, welcome to the New Moon Theater!' and movie_title = 'Sing';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'The skin under your eyes is starting to look like Hugh Hefner''s ball sack.', 'Crazy, Stupid, Love', 2011, 'Comedy', '2010s', 'Jacob Palmer', 'Ryan Gosling', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'The skin under your eyes is starting to look like Hugh Hefner''s ball sack.' and movie_title = 'Crazy, Stupid, Love'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'The skin under your eyes is starting to look like Hugh Hefner''s ball sack.' and movie_title = 'Crazy, Stupid, Love';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'He can''t dance for shit, but that is teachable.', 'Magic Mike', 2012, 'Comedy', '2010s', 'Dallas', 'Matthew McConaughey', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'He can''t dance for shit, but that is teachable.' and movie_title = 'Magic Mike'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'He can''t dance for shit, but that is teachable.' and movie_title = 'Magic Mike';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Hate you. Even I would think twice about dating a 17-year-old.', 'Scott Pilgrim vs. the World', 2010, 'Comedy', '2010s', 'Wallace Wells', 'Kieran Culkin', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Hate you. Even I would think twice about dating a 17-year-old.' and movie_title = 'Scott Pilgrim vs. the World'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Hate you. Even I would think twice about dating a 17-year-old.' and movie_title = 'Scott Pilgrim vs. the World';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Feel alive! No matter how long it takes, I will find you!', 'Ice Age: Continental Drift', 2012, 'Comedy', '2010s', 'Manny', 'Ray Romano', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Feel alive! No matter how long it takes, I will find you!' and movie_title = 'Ice Age: Continental Drift'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Feel alive! No matter how long it takes, I will find you!' and movie_title = 'Ice Age: Continental Drift';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yeah. I''m friends with Jenna and she''s always talking about how great your band is so I wanted to check it out.', 'Lady Bird', 2017, 'Comedy', '2010s', 'Christine ''Lady Bird'' McPherson', 'Saoirse Ronan', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yeah. I''m friends with Jenna and she''s always talking about how great your band is so I wanted to check it out.' and movie_title = 'Lady Bird'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Yeah. I''m friends with Jenna and she''s always talking about how great your band is so I wanted to check it out.' and movie_title = 'Lady Bird';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'No Brixlee, no friends, no hope, parents fighting, trapped in our rooms, all alone, two Taco Tuesdays.', 'Good Boys', 2019, 'Comedy', '2010s', 'Lucas', 'Keith L. Williams', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'No Brixlee, no friends, no hope, parents fighting, trapped in our rooms, all alone, two Taco Tuesdays.' and movie_title = 'Good Boys'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'No Brixlee, no friends, no hope, parents fighting, trapped in our rooms, all alone, two Taco Tuesdays.' and movie_title = 'Good Boys';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'You pillow fight like a bunch of little girls!', 'Madagascar 3: Europe''s Most Wanted', 2012, 'Comedy', '2010s', 'Skipper', 'Tom McGrath', '{"funny","comic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'You pillow fight like a bunch of little girls!' and movie_title = 'Madagascar 3: Europe''s Most Wanted'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'You pillow fight like a bunch of little girls!' and movie_title = 'Madagascar 3: Europe''s Most Wanted';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Okay, smart Guy! Now, what?', 'The Croods', 2013, 'Comedy', '2010s', 'Grug Crood', 'Nicolas Cage', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Okay, smart Guy! Now, what?' and movie_title = 'The Croods'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Okay, smart Guy! Now, what?' and movie_title = 'The Croods';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'When a monkey nibbles on a penis, it''s funny in any language.', 'The Hangover Part II', 2011, 'Comedy', '2010s', 'Alan Garner', 'Zach Galifianakis', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'When a monkey nibbles on a penis, it''s funny in any language.' and movie_title = 'The Hangover Part II'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'When a monkey nibbles on a penis, it''s funny in any language.' and movie_title = 'The Hangover Part II';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Yeah, bro - you''re gay!', 'Friends with Benefits', 2011, 'Comedy', '2010s', 'Dylan Harper', 'Justin Timberlake', '{"funny","sarcastic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Yeah, bro - you''re gay!' and movie_title = 'Friends with Benefits'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Yeah, bro - you''re gay!' and movie_title = 'Friends with Benefits';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I''m thinking tanned gentlemen that swallow fire and wear sarongs.', 'Bridesmaids', 2011, 'Comedy', '2010s', 'Rita', 'Wendi McLendon-Covey', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I''m thinking tanned gentlemen that swallow fire and wear sarongs.' and movie_title = 'Bridesmaids'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'I''m thinking tanned gentlemen that swallow fire and wear sarongs.' and movie_title = 'Bridesmaids';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'So I could see my farts glow.', 'The Campaign', 2012, 'Comedy', '2010s', 'Dylan Huggins', 'Kya Haywood', '{"funny"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'So I could see my farts glow.' and movie_title = 'The Campaign'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'So I could see my farts glow.' and movie_title = 'The Campaign';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'And I went to watch the track meet. Not long after, this thing happened in the parking lot.', 'Incredibles 2', 2018, 'Comedy', '2010s', 'Tony Rydinger', 'Michael Bird', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'And I went to watch the track meet. Not long after, this thing happened in the parking lot.' and movie_title = 'Incredibles 2'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'And I went to watch the track meet. Not long after, this thing happened in the parking lot.' and movie_title = 'Incredibles 2';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I got a couple of mil'' comin'' in like a week. And when it gets in, I''ll give you a call and you come pick it up.', 'The Wolf of Wall Street', 2013, 'Comedy', '2010s', 'Donnie Azoff', 'Jonah Hill', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I got a couple of mil'' comin'' in like a week. And when it gets in, I''ll give you a call and you come pick it up.' and movie_title = 'The Wolf of Wall Street'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'I got a couple of mil'' comin'' in like a week. And when it gets in, I''ll give you a call and you come pick it up.' and movie_title = 'The Wolf of Wall Street';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Acting is one thing. But this family is so gullible, right?', 'Parasite', 2019, 'Comedy', '2010s', 'Kim Ki-taek', 'Song Kang-ho', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Acting is one thing. But this family is so gullible, right?' and movie_title = 'Parasite'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Acting is one thing. But this family is so gullible, right?' and movie_title = 'Parasite';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Blobby, there''s no room. Sorry, man!', 'Hotel Transylvania 2', 2015, 'Comedy', '2010s', 'Dracula', 'Adam Sandler', '{"funny","comic"}', 'easy'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Blobby, there''s no room. Sorry, man!' and movie_title = 'Hotel Transylvania 2'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Blobby, there''s no room. Sorry, man!' and movie_title = 'Hotel Transylvania 2';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Listen, I haven''t dated since before my marriage so I don''t really remember how this works.', 'Silver Linings Playbook', 2012, 'Comedy', '2010s', 'Tiffany Maxwell', 'Jennifer Lawrence', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Listen, I haven''t dated since before my marriage so I don''t really remember how this works.' and movie_title = 'Silver Linings Playbook'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Listen, I haven''t dated since before my marriage so I don''t really remember how this works.' and movie_title = 'Silver Linings Playbook';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'I know, this is a little strange, but we all have to make sure nothing happens to Forky.', 'Toy Story 4', 2019, 'Comedy', '2010s', 'Woody', 'Tom Hanks', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'I know, this is a little strange, but we all have to make sure nothing happens to Forky.' and movie_title = 'Toy Story 4'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'I know, this is a little strange, but we all have to make sure nothing happens to Forky.' and movie_title = 'Toy Story 4';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Does it ever bother you that your boyfriend is 22 years old and still in high school?', 'Easy A', 2010, 'Comedy', '2010s', 'Olive Penderghast', 'Emma Stone', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Does it ever bother you that your boyfriend is 22 years old and still in high school?' and movie_title = 'Easy A'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Does it ever bother you that your boyfriend is 22 years old and still in high school?' and movie_title = 'Easy A';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Hello, Fred. FYI, your dog has been leaving little bombs all over my yard and I don''t appreciate it.', 'Despicable Me', 2010, 'Comedy', '2010s', 'Gru', 'Steve Carell', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Hello, Fred. FYI, your dog has been leaving little bombs all over my yard and I don''t appreciate it.' and movie_title = 'Despicable Me'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Hello, Fred. FYI, your dog has been leaving little bombs all over my yard and I don''t appreciate it.' and movie_title = 'Despicable Me';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'No, I''m not. I need to see something official that verifies that you''re eighteen, which you don''t have because you''re not.', 'Once Upon a Time in Hollywood', 2019, 'Comedy', '2010s', 'Cliff Booth', 'Brad Pitt', '{"funny"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'No, I''m not. I need to see something official that verifies that you''re eighteen, which you don''t have because you''re not.' and movie_title = 'Once Upon a Time in Hollywood'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'No, I''m not. I need to see something official that verifies that you''re eighteen, which you don''t have because you''re not.' and movie_title = 'Once Upon a Time in Hollywood';
+
+insert into public.quotes (quote_text, movie_title, year, genre, decade, "character", actor, tone_tags, difficulty_hint)
+select 'Couldn''t wait for this weekend. Always great to be out of the shadows for a couple days.', 'Hotel Transylvania', 2012, 'Comedy', '2010s', 'Wayne the Werewolf', 'Steve Buscemi', '{"funny","sarcastic"}', 'medium'
+where not exists (
+  select 1 from public.quotes
+  where quote_text = 'Couldn''t wait for this weekend. Always great to be out of the shadows for a couple days.' and movie_title = 'Hotel Transylvania'
+);
+
+update public.quotes
+set genre = 'Comedy', decade = '2010s'
+where quote_text = 'Couldn''t wait for this weekend. Always great to be out of the shadows for a couple days.' and movie_title = 'Hotel Transylvania';
