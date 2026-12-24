@@ -38,6 +38,18 @@ export function QuoteCard({ quote }: QuoteCardProps) {
           </dt>
           <dd className="mt-1 text-foreground">{quote.year}</dd>
         </div>
+        <div>
+          <dt className="text-xs font-medium uppercase tracking-wide text-muted">
+            Genre
+          </dt>
+          <dd className="mt-1 text-foreground">{quote.genre}</dd>
+        </div>
+        <div>
+          <dt className="text-xs font-medium uppercase tracking-wide text-muted">
+            Decade
+          </dt>
+          <dd className="mt-1 text-foreground">{quote.decade}</dd>
+        </div>
       </dl>
     </article>
   );

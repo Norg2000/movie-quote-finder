@@ -6,7 +6,7 @@ This repository currently contains **Phase 1**:
 
 - Homepage with a search bar
 - Quote search with exact and basic fuzzy matching
-- Search results that show the quote, movie, year, character, and actor
+- Search results that show the quote, movie, year, genre, decade, character, and actor
 - Daily quiz with five levels: Easy, Medium, Hard, Extra Hard, Genius
 - Quiz archive for the last 14 days, with answers
 
@@ -55,7 +55,7 @@ supabase/seed.sql     Optional sample quote insert
 
 ## Search tips
 
-Try a few remembered words, such as `bigger boat` or `shall not pass`. Search also looks at movie titles, characters, and actors. A small typo like `biger boat` can still match.
+Try a few remembered words, such as `bigger boat` or `shall not pass`. Search also looks at movie titles, characters, actors, genres, and decades. A small typo like `biger boat` can still match.
 
 ## Supabase (optional for Phase 1)
 

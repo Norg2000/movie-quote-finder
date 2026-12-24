@@ -4,7 +4,7 @@ import type { Quote } from "@/lib/types";
  * Quote search.
  *
  * Matching happens in two passes:
- * 1. Exact / substring match on the quote, movie, character, or actor
+ * 1. Exact / substring match on the quote, movie, character, actor, genre, or decade
  * 2. Fuzzy match so common typos still find a line
  *
  * Results are sorted from strongest match to weakest.
@@ -86,7 +86,7 @@ function wordsAreClose(queryWord: string, candidateWord: string): boolean {
   return damerauLevenshtein(queryWord, candidateWord) <= allowedEdits;
 }
 
-/** Build one searchable string from every attributed field. */
+/** Fields that already supported typo-tolerant search. */
 function quoteSearchBlob(quote: Quote): string {
   return normalizeText(
     [
@@ -100,6 +100,17 @@ function quoteSearchBlob(quote: Quote): string {
 }
 
 /**
+ * Genre and decade are searchable, but they stay out of the fuzzy pass.
+ * Decade labels such as "1930s" and "1940s" differ by one character, so a
+ * typo match would pull in the wrong decade.
+ */
+function quoteCatalogBlob(quote: Quote): string {
+  return normalizeText(
+    [quoteSearchBlob(quote), quote.genre, quote.decade].join(" "),
+  );
+}
+
+/**
  * Score one quote against a query.
  * Higher is better. Zero means "no match".
  */
@@ -107,8 +118,10 @@ function scoreQuote(query: string, quote: Quote): number {
   const normalizedQuery = normalizeText(query);
   const quoteText = normalizeText(quote.quoteText);
   const blob = quoteSearchBlob(quote);
+  const catalogBlob = quoteCatalogBlob(quote);
   const queryWords = tokenize(query);
   const blobWords = tokenize(blob);
+  const catalogWords = tokenize(catalogBlob);
 
   if (!normalizedQuery || queryWords.length === 0) return 0;
 
@@ -118,16 +131,17 @@ function scoreQuote(query: string, quote: Quote): number {
   // Next: the query appears inside the quote as a phrase.
   if (quoteText.includes(normalizedQuery)) return 86;
 
-  // Movie, character, or actor contains the typed phrase.
-  if (blob.includes(normalizedQuery)) return 74;
+  // Movie, character, actor, genre, or decade contains the typed phrase.
+  if (catalogBlob.includes(normalizedQuery)) return 74;
 
   // Every query word appears somewhere in the quote metadata.
   const allWordsPresent = queryWords.every((word) =>
-    blobWords.some((candidate) => candidate === word || candidate.startsWith(word)),
+    catalogWords.some((candidate) => candidate === word || candidate.startsWith(word)),
   );
   if (allWordsPresent) return 62;
 
   // Fuzzy fallback: most query words are close to some word in the quote.
+  // Genre and decade stay exact so nearby decade labels do not match.
   const closeMatches = queryWords.filter((word) =>
     blobWords.some((candidate) => wordsAreClose(word, candidate)),
   ).length;

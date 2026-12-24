@@ -16,7 +16,7 @@ export default function HomePage() {
         </h1>
         <p className="max-w-2xl text-lg leading-8 text-muted">
           Search a few words from a movie quote. Results always show the movie,
-          year, character, and actor.
+          year, genre, decade, character, and actor.
         </p>
         <SearchForm autoFocus />
         <div className="flex flex-wrap gap-2">
