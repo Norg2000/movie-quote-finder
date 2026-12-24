@@ -43,7 +43,7 @@ async function ProfileDashboard() {
 
   const { data: profile } = await supabase
     .from("profiles")
-    .select("username, streak_count, rank")
+    .select("streak_count, rank")
     .eq("id", user.id)
     .maybeSingle();
 
@@ -68,7 +68,7 @@ async function ProfileDashboard() {
           Your progress
         </p>
         <h1 className="mt-2 text-3xl font-semibold tracking-tight sm:text-4xl">
-          {profile?.username ?? "Profile"}
+          Profile
         </h1>
         <p className="mt-3 text-muted">{user.email}</p>
       </div>

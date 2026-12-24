@@ -39,7 +39,6 @@ export async function signUpWithPassword(
 
   const email = readField(formData, "email");
   const password = readField(formData, "password");
-  const username = readField(formData, "username");
 
   if (!email || !password) {
     return { error: "Enter an email and a password." };
@@ -56,7 +55,6 @@ export async function signUpWithPassword(
     email,
     password,
     options: {
-      data: username ? { username } : undefined,
       emailRedirectTo: `${origin}/auth/callback`,
     },
   });
