@@ -56,7 +56,7 @@ function pickDistractors(
 
 /** Later comedy batches used these id prefixes. The earlier library is the well-known set. */
 function isWellKnownQuote(quote: Quote): boolean {
-  return !/^(c49|cq2|cq5)-/.test(quote.id);
+  return !/^(c49|cq2|cq5|cq9)-/.test(quote.id);
 }
 
 const WELL_KNOWN_QUOTES = SAMPLE_QUOTES.filter(isWellKnownQuote);
