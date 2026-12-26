@@ -54,12 +54,53 @@ function pickDistractors(
   return shuffle(unique, rng).slice(0, count);
 }
 
-/** Quotes tagged for a difficulty, falling back to the full list if needed. */
+/** Later comedy batches used these id prefixes. The earlier library is the well-known set. */
+function isWellKnownQuote(quote: Quote): boolean {
+  return !/^(c49|cq2|cq5)-/.test(quote.id);
+}
+
+const WELL_KNOWN_QUOTES = SAMPLE_QUOTES.filter(isWellKnownQuote);
+const EASY_QUOTES = WELL_KNOWN_QUOTES.filter(
+  (quote) => quote.difficultyHint === "easy",
+);
+
+/** Quotes for one quiz level. Easy stays on famous lines; later levels get broader. */
 function quotesForDifficulty(difficulty: Difficulty): Quote[] {
-  const matching = SAMPLE_QUOTES.filter(
-    (quote) => quote.difficultyHint === difficulty,
-  );
-  return matching.length >= 4 ? matching : SAMPLE_QUOTES;
+  if (difficulty === "easy") {
+    return EASY_QUOTES.length >= 4 ? EASY_QUOTES : WELL_KNOWN_QUOTES;
+  }
+
+  if (difficulty === "medium") {
+    const broader = SAMPLE_QUOTES.filter((quote) => {
+      const famousEasy = EASY_QUOTES.some((easy) => easy.id === quote.id);
+      const characterGivesAwayMovie = quote.movieTitle
+        .toLowerCase()
+        .includes(quote.character.toLowerCase());
+      return !famousEasy && !characterGivesAwayMovie;
+    });
+    return broader.length >= 4 ? broader : SAMPLE_QUOTES;
+  }
+
+  if (difficulty === "extra_hard" || difficulty === "genius") {
+    const harder = SAMPLE_QUOTES.filter((quote) => {
+      const famousEasy = EASY_QUOTES.some((easy) => easy.id === quote.id);
+      const longEnough =
+        difficulty !== "genius" || quote.quoteText.split(/\s+/).length >= 6;
+      return !famousEasy && longEnough;
+    });
+    return harder.length >= 4 ? harder : SAMPLE_QUOTES;
+  }
+
+  return SAMPLE_QUOTES;
+}
+
+/** Nearby years make the Hard question harder than a plain decade guess. */
+function nearbyYears(year: number): string[] {
+  const years: string[] = [];
+  for (let offset = 1; offset <= 8; offset += 1) {
+    years.push(String(year - offset), String(year + offset));
+  }
+  return years;
 }
 
 /** Hide one meaningful word for the Genius fill-in-the-blank question. */
@@ -106,7 +147,7 @@ function buildQuestion(
     const options = withOptions(
       correctAnswer,
       pickDistractors(
-        SAMPLE_QUOTES.map((item) => item.movieTitle),
+        EASY_QUOTES.map((item) => item.movieTitle),
         correctAnswer,
         3,
         rng,
@@ -117,7 +158,7 @@ function buildQuestion(
       id,
       quizId,
       difficulty,
-      questionText: `Which movie is this line from?\n“${quote.quoteText}”`,
+      questionText: `${quote.character} says this well-known line in a ${quote.decade} film.\nWhich movie is it?\n“${quote.quoteText}”`,
       correctAnswer,
       options,
       quoteId: quote.id,
@@ -126,21 +167,25 @@ function buildQuestion(
 
   if (difficulty === "medium") {
     const correctAnswer = quote.character;
+    const sameMovie = SAMPLE_QUOTES.filter(
+      (item) => item.movieTitle === quote.movieTitle,
+    ).map((item) => item.character);
+    const characterPool =
+      new Set(sameMovie).size >= 4
+        ? sameMovie
+        : SAMPLE_QUOTES.filter((item) => item.decade === quote.decade).map(
+            (item) => item.character,
+          );
     const options = withOptions(
       correctAnswer,
-      pickDistractors(
-        SAMPLE_QUOTES.map((item) => item.character),
-        correctAnswer,
-        3,
-        rng,
-      ),
+      pickDistractors(characterPool, correctAnswer, 3, rng),
       rng,
     );
     return {
       id,
       quizId,
       difficulty,
-      questionText: `Who says this line?\n“${quote.quoteText}”`,
+      questionText: `This line is from ${quote.movieTitle}, a ${quote.decade} film.\nWho says it?\n“${quote.quoteText}”`,
       correctAnswer,
       options,
       quoteId: quote.id,
@@ -149,17 +194,16 @@ function buildQuestion(
 
   if (difficulty === "hard") {
     const correctAnswer = String(quote.year);
-    const yearPool = SAMPLE_QUOTES.map((item) => String(item.year));
     const options = withOptions(
       correctAnswer,
-      pickDistractors(yearPool, correctAnswer, 3, rng),
+      pickDistractors(nearbyYears(quote.year), correctAnswer, 3, rng),
       rng,
     );
     return {
       id,
       quizId,
       difficulty,
-      questionText: `What year was ${quote.movieTitle} released?\nHint: “${quote.quoteText}”`,
+      questionText: `${quote.character} says this in ${quote.movieTitle}.\nWhat year was the movie released?\n“${quote.quoteText}”`,
       correctAnswer,
       options,
       quoteId: quote.id,
@@ -168,21 +212,19 @@ function buildQuestion(
 
   if (difficulty === "extra_hard") {
     const correctAnswer = quote.actor;
+    const actorPool = SAMPLE_QUOTES.filter(
+      (item) => item.decade === quote.decade,
+    ).map((item) => item.actor);
     const options = withOptions(
       correctAnswer,
-      pickDistractors(
-        SAMPLE_QUOTES.map((item) => item.actor),
-        correctAnswer,
-        3,
-        rng,
-      ),
+      pickDistractors(actorPool, correctAnswer, 3, rng),
       rng,
     );
     return {
       id,
       quizId,
       difficulty,
-      questionText: `Which actor delivered this line as ${quote.character}?\n“${quote.quoteText}”`,
+      questionText: `In ${quote.movieTitle} (${quote.year}), ${quote.character} says:\n“${quote.quoteText}”\nWhich actor played ${quote.character}?`,
       correctAnswer,
       options,
       quoteId: quote.id,
@@ -209,7 +251,7 @@ function buildQuestion(
     id,
     quizId,
     difficulty,
-    questionText: `Complete the quote from ${quote.movieTitle}:\n“${prompt}”`,
+    questionText: `${quote.character} says this in ${quote.movieTitle} (${quote.year}).\nComplete the line:\n“${prompt}”`,
     correctAnswer: normalizedMissing,
     options,
     quoteId: quote.id,
@@ -220,12 +262,19 @@ function buildQuestion(
 export function getQuizForDate(date: string): Quiz {
   const rng = createRng(hashString(`movie-quote-finder:${date}`));
   const usedQuoteIds = new Set<string>();
+  const usedMovies = new Set<string>();
 
   const questions = DIFFICULTY_ORDER.map((difficulty) => {
     const pool = shuffle(quotesForDifficulty(difficulty), rng);
     const quote =
-      pool.find((item) => !usedQuoteIds.has(item.id)) ?? pool[0] ?? SAMPLE_QUOTES[0];
+      pool.find(
+        (item) => !usedQuoteIds.has(item.id) && !usedMovies.has(item.movieTitle),
+      ) ??
+      pool.find((item) => !usedQuoteIds.has(item.id)) ??
+      pool[0] ??
+      SAMPLE_QUOTES[0];
     usedQuoteIds.add(quote.id);
+    usedMovies.add(quote.movieTitle);
     return buildQuestion(date, difficulty, quote, rng);
   });
 

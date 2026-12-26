@@ -20,8 +20,8 @@ export default function QuizPage() {
           Daily quiz
         </h1>
         <p className="mt-3 max-w-2xl leading-7 text-muted">
-          Start with Easy and finish with Genius. Each question shows its level
-          before you answer.
+          Easy starts with a well-known line. Each later level adds a harder
+          question, and every question includes a short setup.
         </p>
       </div>
 
