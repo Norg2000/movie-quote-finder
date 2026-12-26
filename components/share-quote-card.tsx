@@ -26,11 +26,11 @@ export function ShareQuoteCard({ quote }: ShareQuoteCardProps) {
     const context = canvas.getContext("2d");
     if (!context) return;
 
-    context.fillStyle = "#0b0f14";
+    context.fillStyle = "#111111";
     context.fillRect(0, 0, canvas.width, canvas.height);
-    context.fillStyle = "#151b23";
+    context.fillStyle = "#1c1c1c";
     context.fillRect(48, 48, 1104, 534);
-    context.fillStyle = "#f4f7fb";
+    context.fillStyle = "#f5f5f5";
     context.font = "42px Georgia, serif";
 
     const words = `“${quote.quoteText}”`.split(" ");
@@ -51,7 +51,7 @@ export function ShareQuoteCard({ quote }: ShareQuoteCardProps) {
       context.fillText(line, 96, 180 + index * 58);
     });
 
-    context.fillStyle = "#b7c2ce";
+    context.fillStyle = "#e5e5e5";
     context.font = "28px Georgia, serif";
     context.fillText(`${quote.character} · ${quote.movieTitle}`, 96, 520);
 
